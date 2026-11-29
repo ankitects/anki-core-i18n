@@ -253,13 +253,29 @@ deck-config-stop-timer-on-answer-tooltip =
 
 deck-config-seconds-to-show-question = Jautājuma rādīšanas laiks sekundēs
 deck-config-seconds-to-show-question-tooltip-3 = Kad ir aktivizēta automātiskā pāreja, norāda sekunžu skaitu, cik jāgaida pirms jautājuma darbības izpildes. Iestatiet uz 0, lai atspējotu.
+deck-config-seconds-to-show-answer = Atbildes rādīšanas laiks sekundēs
+deck-config-seconds-to-show-answer-tooltip-2 = Kad ir aktivizēta automātiskā pāreja, norāda sekunžu skaitu, cik jāgaida pirms atbildes darbības izpildes. Iestatiet uz 0, lai atspējotu.
 deck-config-question-action-show-answer = Parādīt atbildi
+deck-config-question-action-show-reminder = Rādīt atgādinājumu
+deck-config-question-action = Jautājuma darbība
+deck-config-question-action-tool-tip = Darbība, kas tiks veikta pēc jautājuma parādīšanas un noteiktā laika izbeigšanās.
+deck-config-answer-action = Atbildes darbība
+deck-config-answer-action-tooltip-2 = Darbība, kas tiks veikta pēc atbildes parādīšanas un noteiktā laika izbeigšanās.
+deck-config-wait-for-audio-tooltip-2 = Pagaidīt audio atskaņošanas beigas pirms jautājuma vai atbildes darbības automātiskas izpildes.
 
 ## Audio section
 
+deck-config-audio-title = Audio
+deck-config-disable-autoplay = Neatskaņot audio automātiski
+deck-config-disable-autoplay-tooltip =
+    Kad šis iestatījums ir iespējots, „Anki” automātiski neatskaņos audio. 
+    To var atskaņot manuāli, noklikšķinot vai pieskaroties audio ikonai, vai arī izmantojot darbību „Atkārtot”.
+deck-config-skip-question-when-replaying = Izlaist jautājumu, atkārtoti atskaņojot atbildi
+deck-config-always-include-question-audio-tooltip = Vai, izmantojot darbību „Atkārtot” kartiņas atbildes pusē, jāiekļauj arī jautājuma audio.
 
 ## Advanced section
 
+deck-config-advanced-title = Papildu
 deck-config-new-interval-tooltip = Reizinātājs, kas tiek pielietots pārskatīšanas starplaikam, kad tiek atbildēts ar "Vēlreiz".
 deck-config-minimum-interval-tooltip = Mazākais pieļaujamais pārskatāmajai kartītei piešķiramais starplaiks pēc atbildēšanas ar "Vēlreiz".
 deck-config-custom-scheduling-tooltip = Ietekmē visu krājumu. Jāizmanto uz savu atbildību.
