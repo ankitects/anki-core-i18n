@@ -276,12 +276,25 @@ deck-config-always-include-question-audio-tooltip = Vai, izmantojot darbību „
 ## Advanced section
 
 deck-config-advanced-title = Papildu
+deck-config-maximum-interval-tooltip =
+    Maksimālais dienu skaits, cik ilgi atkārtošanas kartiņa gaidīs. Kad atkārtojumi
+    ir sasnieguši limitu, „Grūti”, „Labi”  un „Viegli”  visi nodrošinās vienādu aizkavi. 
+    Jo īsāku šo laiku iestatīsiet, jo lielāks būs jūsu darba apjoms.
+deck-config-starting-ease-tooltip = Sākotnējais vieguma reizinātājs jaunajām kartiņām. Pēc noklusējuma poga „Labi”  tikko apgūtai kartiņai nākamo atkārtojumu aizkavēs 2,5 reizes vairāk nekā iepriekšējā aizkave.
+deck-config-easy-bonus-tooltip = Papildu reizinātājs, kas tiek piemērots atkārtošanas kartiņas intervālam, kad to novērtējat ar „Viegli”.
+deck-config-interval-modifier-tooltip =
+    Šis reizinātājs tiek piemērots visiem atkārtojumiem, un ar nelielām
+    korekcijām var panākt, lai „Anki” savā plānošanā būtu piesardzīgāks vai
+    agresīvāks. Pirms šīs opcijas maiņas, lūdzu, iepazīstieties ar rokasgrāmatu.
+deck-config-hard-interval-tooltip = Reizinātājs, kas tiek piemērots atkārtošanas intervālam, kad atbildat ar „Grūti”.
 deck-config-new-interval-tooltip = Reizinātājs, kas tiek pielietots pārskatīšanas starplaikam, kad tiek atbildēts ar "Vēlreiz".
 deck-config-minimum-interval-tooltip = Mazākais pieļaujamais pārskatāmajai kartītei piešķiramais starplaiks pēc atbildēšanas ar "Vēlreiz".
+deck-config-custom-scheduling = Pielāgota plānošana
 deck-config-custom-scheduling-tooltip = Ietekmē visu krājumu. Jāizmanto uz savu atbildību.
 
 ## Easy Days section.
 
+deck-config-easy-days-title = Vieglās dienas
 deck-config-easy-days-monday = Pirmdiena
 deck-config-easy-days-tuesday = Otrdiena
 deck-config-easy-days-wednesday = Trešdiena
@@ -289,20 +302,40 @@ deck-config-easy-days-thursday = Ceturtdiena
 deck-config-easy-days-friday = Piektdiena
 deck-config-easy-days-saturday = Sestdiena
 deck-config-easy-days-sunday = Svētdiena
+deck-config-easy-days-normal = Normāli
+deck-config-easy-days-reduced = Samazināti
+deck-config-easy-days-minimum = Minimums
+deck-config-easy-days-no-normal-days = Vismaz viena diena ir jāiestata uz „{ deck-config-easy-days-normal }”.
+deck-config-easy-days-change = Esošie atkārtojumi netiks pārplānoti, ja vien FSRS iestatījumos nav iespējots „{ deck-config-reschedule-cards-on-change }”.
 
 ## Adding/renaming
 
+deck-config-add-group = Pievienot iestatījumu kopu
+deck-config-name-prompt = Nosaukt
+deck-config-rename-group = Pārsaukt iestatījumu kopu
+deck-config-clone-group = Klonēt iestatījumu kopu
 
 ## Removing
 
+deck-config-remove-group = Noņemt iestatījumu kopu
+deck-config-will-require-full-sync =
+    Pieprasītās izmaiņas prasīs vienvirziena sinhronizāciju. Ja esat veicis izmaiņas
+    citā ierīcē un vēl neesat tās sinhronizējis ar šo ierīci, lūdzu, izdariet to pirms
+    turpināšanas.
+deck-config-confirm-remove-name = Vai noņemt „{ $name }”?
 
 ## Other Buttons
 
 deck-config-save-button = Saglabāt
+deck-config-save-to-all-subdecks = Saglabāt visās apakškavās
+deck-config-save-and-optimize = Optimizēt visas iestatījumu kopas
+deck-config-revert-button-tooltip = Vai atgriezt šo iestatījumu uz noklusējuma vērtību?
 
 ## These strings are shown via the Description button at the bottom of the
 ## overview screen.
 
+deck-config-description-new-handling2 = Uztvert kā „Markdown”
+deck-config-description-new-handling-hint = Uztver ievadīto tekstu kā „Markdown” un attīra HTML ievadi. Kad iespējots, apraksts tiks parādīts arī apsveikuma ekrānā. Programmā „Anki” 2.1.40 un vecākās versijās „Markdown” tiks parādīts kā vienkāršs teksts.
 
 ## Warnings shown to the user
 
@@ -311,6 +344,12 @@ deck-config-daily-limit-will-be-capped =
         [zero] Vecākkavai ir { $cards } kartīšu ierobežojums, kas aizvietos šo ierobežojumu.
         [one] Vecākkavai ir { $cards } kartītes ierobežojums, kas aizvietos šo ierobežojumu.
        *[other] Vecākkavai ir { $cards } kartīšu ierobežojums, kas aizvietos šo ierobežojumu.
+    }
+deck-config-reviews-too-low =
+    { $cards ->
+        [zero] Ja katru dienu pievienojat { $cards } jaunu kartiņu, Jūsu atkārtojumu limitam jābūt vismaz { $expected }.
+        [one] Ja katru dienu pievienojat { $cards } jaunu kartiņu, Jūsu atkārtojumu limitam jābūt vismaz { $expected }.
+       *[other] Ja katru dienu pievienojat { $cards } jaunas kartiņas, Jūsu atkārtojumu limitam jābūt vismaz { $expected }.
     }
 deck-config-relearning-steps-above-minimum-interval = Mazākajam pieļaujamajam misēkļu starplaikam ir jābūt vismaz tikpat ilgam kā pēdējam pārapguves solim.
 
