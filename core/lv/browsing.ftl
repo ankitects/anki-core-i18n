@@ -41,6 +41,22 @@ browsing-current-note-type = Pašreizējais piezīmes veids:
 browsing-delete-notes = Izdzēst piezīmes
 browsing-duplicate = dublēt
 browsing-ease = Vienkāršība
+# Button that clears the browse search
+browsing-empty-clear-search = tīrīt meklēšanu
+# Title when the collection has no cards
+# $notes-mode is "yes" when browsing notes instead of cards
+browsing-empty-collection-title =
+    { $notes-mode ->
+        [yes] Vēl nav piezīmju
+       *[other] Vēl nav kartīšu
+    }
+# Title when a valid search matches nothing
+# $notes-mode is "yes" when browsing notes instead of cards
+browsing-empty-no-match-title =
+    { $notes-mode ->
+        [yes] Neviena piezīme neatbilst šim meklējumam
+       *[other] Neviena kartīte neatbilst šim meklējumam
+    }
 browsing-enter-tags-to-add = Ievadīt pievienojamās birkas:
 browsing-enter-tags-to-delete = Ievadīt izdzēšamās birkas:
 browsing-filtered = (filtrēts)
@@ -83,7 +99,17 @@ browsing-reposition = Pārvietot...
 browsing-reposition-new-cards = Pārvietot jaunās kartītes
 browsing-reschedule = Pārplānot
 browsing-search-bar-hint = Meklēt kartītes/piezīmes (jāievada teksts, tad jāspiež "Enter")
+browsing-search-facet-starters = Filtrēt pēc
 browsing-search-in = Meklēt:
+browsing-search-quick = Ātrie filtri
+browsing-search-quick-flagged = Ar karodziņu
+browsing-search-quick-leeches = Dēles
+browsing-search-recent = Nesenie
+# Shown above browse results when the current search is invalid
+browsing-search-results-unchanged = Rezultāti netiks atjaunināti, kamēr meklējums nebūs derīgs
+browsing-search-suggestions = Ieteikumi
+browsing-search-syntax-mode = Sintakses režīms
+browsing-search-text-match = Meklēt „{ $query }”
 browsing-search-within-formatting-slow = Meklēšana formatēšanas ietvaros (lēni)
 browsing-select-deck = Atlasītā kava
 browsing-selected-notes-only = Tikai atlasītās piezīmes
@@ -162,6 +188,22 @@ browsing-sidebar-due-today = Līdz
 browsing-sidebar-untagged = Bez birkas
 browsing-sidebar-overdue = Nokavētās
 browsing-row-deleted = (izdzēstās)
+# Compact due text in browse card rows when a card is overdue or due today
+browsing-due-now = Tagad
+# Status chip label in browse card rows
+browsing-leech = Dēle
+browsing-more-tags =
+    { $count ->
+        [zero] Vēl { $count } birku
+        [one] Vēl { $count } birka
+       *[other] Vēl { $count } birkas
+    }
+browsing-leech-lapses =
+    { $count ->
+        [zero] Dēle, { $count } neveiksmju
+        [one] Dēle, { $count } neveiksme
+       *[other] Dēle, { $count } neveiksmes
+    }
 browsing-removed-unused-tags-count =
     { $count ->
         [zero] Noņemtas { $count } neizmantotu birku.
