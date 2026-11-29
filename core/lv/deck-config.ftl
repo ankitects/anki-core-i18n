@@ -335,7 +335,10 @@ deck-config-revert-button-tooltip = Vai atgriezt šo iestatījumu uz noklusējum
 ## overview screen.
 
 deck-config-description-new-handling2 = Uztvert kā „Markdown”
-deck-config-description-new-handling-hint = Uztver ievadīto tekstu kā „Markdown” un attīra HTML ievadi. Kad iespējots, apraksts tiks parādīts arī apsveikuma ekrānā. Programmā „Anki” 2.1.40 un vecākās versijās „Markdown” tiks parādīts kā vienkāršs teksts.
+deck-config-description-new-handling-hint =
+    Uztver ievadīto tekstu kā „Markdown” un attīra HTML ievadi. Kad iespējots,
+    apraksts tiks parādīts arī apsveikuma ekrānā. Programmā „Anki” 2.1.40 un
+    vecākās versijās „Markdown” tiks parādīts kā vienkāršs teksts.
 
 ## Warnings shown to the user
 
@@ -351,13 +354,52 @@ deck-config-reviews-too-low =
         [one] Ja katru dienu pievienojat { $cards } jaunu kartiņu, Jūsu atkārtojumu limitam jābūt vismaz { $expected }.
        *[other] Ja katru dienu pievienojat { $cards } jaunas kartiņas, Jūsu atkārtojumu limitam jābūt vismaz { $expected }.
     }
+deck-config-learning-step-above-graduating-interval = Absolvēšanas intervālam jābūt vismaz tikpat garam kā Jūsu pēdējam mācīšanās solim.
+deck-config-good-above-easy = Vieglajam intervālam jābūt vismaz tikpat garam kā absolvēšanas intervālam.
 deck-config-relearning-steps-above-minimum-interval = Mazākajam pieļaujamajam misēkļu starplaikam ir jābūt vismaz tikpat ilgam kā pēdējam pārapguves solim.
+deck-config-maximum-answer-secs-above-recommended = „Anki” var efektīvāk plānot Jūsu atkārtojumus, ja katrs jautājums ir īss.
+deck-config-too-short-maximum-interval = Maksimālais intervāls, kas ir mazāks par 6 mēnešiem, nav ieteicams.
+deck-config-ignore-before-info = (Aptuveni) { $included }/{ $totalCards } kartiņas tiks izmantotas, lai optimizētu FSRS parametrus.
 
 ## Selecting a deck
 
+deck-config-which-deck = Kurai kavai Jūs vēlaties rādīt opcijas?
 
 ## Messages related to the FSRS scheduler
 
+deck-config-updating-cards = Atjaunina kartiņas: { $current_cards_count }/{ $total_cards_count }…
+deck-config-invalid-parameters = Ievadītie FSRS parametri ir nederīgi. Atstājiet šo lauku tukšu, lai tiktu izmantotas noklusējuma vērtības.
+deck-config-placeholder-parameters =
+    Noklusējuma parametri
+    (Laiku pa laikam nospiediet „{ deck-config-optimize-button }”, lai ļautu FSRS labāk pielāgoties Jūsu atmiņai)
+deck-config-manual-parameter-edit-warning =
+    Parametri ir jāmaina tikai, izmantojot optimizēšanas pogu. 
+    Ļoti ieteicams tos manuāli nerediģēt.
+deck-config-not-enough-history = Nav pietiekamas atkārtojumu vēstures šīs darbības veikšanai.
+deck-config-must-have-400-reviews =
+    { $count ->
+        [zero] Atrasts tikai { $count } atkārtojumu. Lai veiktu šo darbību, Jums ir jābūt vismaz 400 atkārtojumiem.
+        [one] Atrasts tikai { $count } atkārtojums. Lai veiktu šo darbību, Jums ir jābūt vismaz 400 atkārtojumiem.
+       *[other] Atrasti tikai { $count } atkārtojumi. Lai veiktu šo darbību, Jums ir jābūt vismaz 400 atkārtojumiem.
+    }
+# Numbers that control how aggressively the FSRS algorithm schedules cards
+deck-config-weights = FSRS parametri
+deck-config-compute-optimal-weights = Optimizēt FSRS parametrus
+deck-config-optimize-button = Optimizēt pašreizējo iestatījumu kopu
+# Indicates that a given function or label, provided via the "text" variable, operates slowly.
+deck-config-slow-suffix = { $text } (lēni)
+deck-config-compute-button = Aprēķināt
+deck-config-ignore-before = Ignorēt jau atkārtotās kartiņas
+deck-config-time-to-optimize = Ir jau pagājis kāds laiks – ieteicams izmantot pogu „Optimizēt visas iestatījumu kopas”.
+deck-config-evaluate-button = Izvērtēt
+deck-config-desired-retention = Vēlamā noturība
+deck-config-historical-retention = Vēsturiskā noturība
+deck-config-smaller-is-better = Mazākas vērtības norāda uz labāku pielāgošanos Jūsu atkārtojumu vēsturei.
+deck-config-steps-too-large-for-fsrs = Kad ir iespējots FSRS, 1 dienas vai garāki mācīšanās soļi nav ieteicami.
+deck-config-get-params = Iegūt parametrus
+deck-config-complete = { $num }% pabeigts(i).
+deck-config-iterations = Iterācija: { $count }…
+deck-config-reschedule-cards-on-change = Veicot izmaiņas, pārplānot kartiņas
 deck-config-fsrs-tooltip =
     Ietekmē visu krājumu.
     
@@ -371,6 +413,7 @@ deck-config-desired-retention-tooltip =
     kartītes, tādējādi vairāk tiks aizmirsts. Vēlams ievērot piesardzību, kad šo pielāgo, -
     lielākas vērtības ievērojami palielinās noslogojumu, un mazākas vērtības var būt
     nomācošas, kad tiek aizmirsts daudz vielas.
+deck-config-desired-retention-tooltip2 = Informācijas lodziņā sniegtās darba apjoma vērtības ir aptuvens novērtējums. Lielākai precizitātei izmantojiet simulatoru.
 deck-config-historical-retention-tooltip =
     Kad trūkst daļa no pārskatīšanas vēstures, FSRS ir nepieciešams aizpildīt robus. Pēc noklusējuma tas
     pieņems, ka, kad tika veiktas vecās pārskatīšanas, Tu atcerējies 90% no vielas. Ja prātā tika paturēts
@@ -384,6 +427,11 @@ deck-config-historical-retention-tooltip =
     
     Pēdējais iemesls ir diezgan rets, tā ka, ja vien neizmanto pirmo, visdrīzāk nav nepieciešams pielāgot
     šo iespēju.
+deck-config-weights-tooltip2 =
+    FSRS parametri ietekmē to, kā tiek plānotas kartiņas. „Anki” sāks darbu ar
+    noklusējuma parametriem. Jūs varat izmantot zemāk esošo iespēju
+    parametru optimizēšanai, lai tie pēc iespējas labāk atbilstu Jūsu sniegumam
+    kavās, kurās tiek izmantota šī iestatījumu kopa.
 deck-config-reschedule-cards-on-change-tooltip =
     Ietekmē visu krājumu, un netiek saglabāts.
     
@@ -395,6 +443,11 @@ deck-config-reschedule-cards-warning =
     Atkarībā no vēlamā saglabāšanas laika tas var beigties ar liela daudzuma kartīšu laika pienākšanu, tādēļ nav ieteicams, kad pirmoreiz notiek pārslēgšanāš no SM-2.
     
     Šī iespēja ir jāizmanto piesardzīgi, jo tā pievienos jaunu pārskatīšanas ierakstu katrai kartītei un palielinās krājuma izmēru.
+deck-config-ignore-before-tooltip-2 =
+    Ja šī opcija ir iestatīta, kartiņas, kas atkārtotas pirms norādītā datuma, tiks
+    ignorētas, optimizējot FSRS parametrus. Tas var būt noderīgi, ja Jūs esat
+    importējis kāda cita plānošanas datus vai esat mainījis to, kā izmantojat
+    atbilžu pogas.
 deck-config-fsrs-params-no-reviews = Nav atrasta neviena pārskatīšana. Lūgums pārbaudīt, ka šis priekšiestatījums ir piešķirts visām optimizējamajām kavām (tajā skaitā apakškavām), un mēģināt vēlreiz.
 deck-config-answer-again = Atbildēt vēlreiz
 deck-config-suspend-leeches = Atlikt izsūcošās kartītes
