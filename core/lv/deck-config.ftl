@@ -137,17 +137,17 @@ deck-config-bury-priority-tooltip =
 deck-config-ordering-title = Attēlošanas secība
 deck-config-new-gather-priority = Jauno kāršu vākšanas secība
 deck-config-new-gather-priority-tooltip-3 =
-    „Klājs”: Savāc kartītes no katra apakšklāja secībā, sākot no augšas. Kartītes no katra apakšklāja tiek savāktas augošā pozīcijā. Ja ir sasniegts izvēlētā klāja dienas limits, savākšana var apstāties pirms visu apakšklāju pārbaudes. Šī secība ir ātrākā lielās kolekcijās, un tā ļauj jums noteikt prioritāti apakšklājiem, kas atrodas tuvāk augšai.
+    „Kava”: Savāc kartiņas no katras apakškavas secībā, sākot no augšas. Kartiņas no katras apakškavas tiek savāktas augošā pozīcijā. Ja ir sasniegts izvēlētās kavas dienas limits, savākšana var apstāties pirms visu apakškavu pārbaudes. Šī secība ir ātrākā lielās kolekcijās, un tā ļauj jums noteikt prioritāti apakškavām, kas atrodas tuvāk augšai.
     
-    „Klājs, pēc tam nejaušas piezīmes”: Līdzīgi kā „nejaušas piezīmes”, bet iet cauri apakšklājiem secībā, tāpat kā „klājs”, katrā apakšklājā nejauši izvēloties piezīmes un savācot visas ar tām saistītās kartītes.
+    „Kava, pēc tam nejaušas piezīmes”: Līdzīgi kā „Nejaušas piezīmes”, bet iet cauri apakškavām secībā, tāpat kā „Kava”, katrā apakškavā nejauši izvēloties piezīmes un savācot visas ar tām saistītās kartiņas.
     
-    „Augoša pozīcija”: Savāc kartītes pēc augošas pozīcijas (izpildes numura), kas parasti nozīmē, ka vispirms tiek ņemtas senāk pievienotās kartītes.
+    „Augoša pozīcija”: Savāc kartiņas pēc augošas pozīcijas (izpildes numura), kas parasti nozīmē, ka vispirms tiek ņemtas senāk pievienotās kartiņas.
     
-    „Dilstoša pozīcija”: Savāc kartītes pēc dilstošas pozīcijas (izpildes numura), kas parasti nozīmē, ka vispirms tiek ņemtas nesenāk pievienotās kartītes.
+    „Dilstoša pozīcija”: Savāc kartiņas pēc dilstošas pozīcijas (izpildes numura), kas parasti nozīmē, ka vispirms tiek ņemtas nesenāk pievienotās kartiņas.
     
-    „Nejaušas piezīmes”: Nejauši izvēlas piezīmes, pēc tam savāc visas to kartītes.
+    „Nejaušas piezīmes”: Nejauši izvēlas piezīmes, pēc tam savāc visas to kartiņas.
     
-    „Nejaušas kartīņas”: Savāc kartītes nejaušā secībā.
+    „Nejaušas kartiņas”: Savāc kartiņas nejaušā secībā.
 deck-config-new-card-sort-order = Jauna kāršu šķirošanas secība
 deck-config-new-card-sort-order-tooltip-2 =
     `Kartes tips, tad savākšanas secība`: parāda kartes pēc kartes tipa numura.
@@ -168,6 +168,19 @@ deck-config-new-card-sort-order-tooltip-2 =
     ¶
     `Nejauši`: Parāda kartes nejaušā secībā.
 deck-config-new-review-priority = Jauna/pārskatīta kārtība
+deck-config-new-review-priority-tooltip = Kad rādīt jaunās kartītes attiecībā pret atkārtošanas kartītēm.
+deck-config-interday-step-priority = Starpdienu mācīšanās/atkārtošanas secība
+deck-config-interday-step-priority-tooltip =
+    Kad rādīt mācīšanās un pārmācīšanās kartiņas, kas šķērso dienas robežu.
+    
+    Atkārtošanas limits vienmēr vispirms tiek piemērots starpdienu mācīšanās kartiņām un pēc tam atkārtošanas kartiņām. Šī opcija kontrolēs secību, kādā tiek rādītas savāktās kartiņas, taču starpdienu mācīšanās kartiņas vienmēr tiks savāktas pirmās.
+deck-config-review-sort-order = Atkārtošanas kārtošanas secība
+deck-config-review-sort-order-tooltip =
+    Noklusējuma secība piešķir prioritāti kartiņām, kuras ir gaidījušas visilgāk, tāpēc,
+    ja jums ir uzkrājušies neizpildīti atkārtojumi, vispirms parādīsies tās, kuras gaidījušas visilgāk. 
+    Ja jums ir liela neizpildīto atkārtojumu kaudze, kuras novēršana prasīs vairāk nekā dažas dienas, 
+    vai arī vēlaties redzēt kartiņas apakškavu secībā, iespējams, jums labāk patiks alternatīvās kārtošanas secības.
+deck-config-display-order-will-use-current-deck = „Anki” izmantos rādīšanas secību no izvēlētā mācību kavas, nevis no tā iespējamajām apakškavām.
 
 ## Gather order and sort order of cards – Combobox entries
 
@@ -183,12 +196,63 @@ deck-config-new-gather-priority-position-highest-first = Dilstoša pozīcija
 deck-config-new-gather-priority-random-notes = Nejaušas piezīmes
 # Gather new cards randomly.
 deck-config-new-gather-priority-random-cards = Nejaušas kārtis
+# Sort the cards first by their type, in ascending order (alphabetically), then randomized within each type.
+deck-config-sort-order-card-template-then-random = Vispirms kartiņu veida, pēc tam nejauši
+# Sort the notes first randomly, then the cards by their type, in ascending order (alphabetically), within each note.
+deck-config-sort-order-random-note-then-template = Vispirms nejauša piezīme, pēc tam kartiņu veida
+# Sort the cards randomly.
+deck-config-sort-order-random = Nejauši
+# Sort the cards first by their type, in ascending order (alphabetically), then by the order they were gathered, in ascending order (oldest to newest).
+deck-config-sort-order-template-then-gather = Vispirms kartiņu veida, pēc tam savākšanas secībā
+# Sort the cards by the order they were gathered, in ascending order (oldest to newest).
+deck-config-sort-order-gather = Savākšanas secība
+# How new cards or interday learning cards are mixed with review cards.
+deck-config-review-mix-mix-with-reviews = Savākt ar atkārtojumiem
+# How new cards or interday learning cards are mixed with review cards.
+deck-config-review-mix-show-after-reviews = Rādīt pēc atkārtojumiem
+# How new cards or interday learning cards are mixed with review cards.
+deck-config-review-mix-show-before-reviews = Rādīt pirms atkārtojumiem
+# Sort the cards first by due date, in ascending order (oldest due date to newest), then randomly within the same due date.
+deck-config-sort-order-due-date-then-random = Vispirms izpildes datuma, pēc tam nejauši
+# Sort the cards first by due date, in ascending order (oldest due date to newest), then by deck within the same due date.
+deck-config-sort-order-due-date-then-deck = Vispirms izpildes datuma, pēc tam kavas
+# Sort the cards first by deck, then by due date in ascending order (oldest due date to newest) within the same deck.
+deck-config-sort-order-deck-then-due-date = Vispirms kavas, pēc tam izpildes datuma
+# Sort the cards by the interval, in ascending order (shortest to longest).
+deck-config-sort-order-ascending-intervals = Intervāli augošā secībā
+# Sort the cards by the interval, in descending order (longest to shortest).
+deck-config-sort-order-descending-intervals = Intervāli dilstošā secībā
+# Sort the cards by ease, in ascending order (lowest to highest ease).
+deck-config-sort-order-ascending-ease = Vieglums augošā secībā
+# Sort the cards by ease, in descending order (highest to lowest ease).
+deck-config-sort-order-descending-ease = Vieglums dilstošā secībā
+# Sort the cards by difficulty, in ascending order (easiest to hardest).
+deck-config-sort-order-ascending-difficulty = Vieglākās kartiņas vispirms
+# Sort the cards by difficulty, in descending order (hardest to easiest).
+deck-config-sort-order-descending-difficulty = Grūtākās kartiņas vispirms
+# Sort the cards by retrievability percentage, in ascending order (0% to 100%, least retrievable to most easily retrievable).
+deck-config-sort-order-retrievability-ascending = Apgūstamība augošā secībā
+# Sort the cards by retrievability percentage, in descending order (100% to 0%, most easily retrievable to least retrievable).
+deck-config-sort-order-retrievability-descending = Apgūstamība dilstošā secībā
 
 ## Timer section
 
+deck-config-timer-title = Taimeri
+deck-config-maximum-answer-secs = Maksimālais atbildes laiks sekundēs
+deck-config-maximum-answer-secs-tooltip =
+    Maksimālais sekunžu skaits, kas tiek reģistrēts vienam atkārtojumam. Ja atbilde 
+    pārsniedz šo laiku (piemēram, ja esat aizgājuši no ekrāna), pavadītais laiks tiks 
+    reģistrēts kā jūsu noteiktais limits.
+deck-config-show-answer-timer-tooltip = Mācīšanās ekrānā rādīt taimeri, kas uzskaita laiku, ko pavadāt, mācoties katru kartiņu.
+deck-config-stop-timer-on-answer = Apturēt ekrāna taimeri pēc atbildes
+deck-config-stop-timer-on-answer-tooltip =
+    Vai apturēt ekrāna taimeri, kad tiek parādīta atbilde. 
+    Tas neietekmē statistiku.
 
 ## Auto Advance section
 
+deck-config-seconds-to-show-question = Jautājuma rādīšanas laiks sekundēs
+deck-config-seconds-to-show-question-tooltip-3 = Kad ir aktivizēta automātiskā pāreja, norāda sekunžu skaitu, cik jāgaida pirms jautājuma darbības izpildes. Iestatiet uz 0, lai atspējotu.
 deck-config-question-action-show-answer = Parādīt atbildi
 
 ## Audio section
