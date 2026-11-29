@@ -136,21 +136,18 @@ deck-config-bury-priority-tooltip =
 
 deck-config-ordering-title = Attēlošanas secība
 deck-config-new-gather-priority = Jauno kāršu vākšanas secība
-deck-config-new-gather-priority-tooltip-2 =
-    „Kava”: secīgi iegūst kartītes no katras apakškavas, sākot no augšas. Kartītes no katras apakškavas tiek
-    iegūtas augošā secībā. Ja tiek sasniegts izvēlētās kavas dienas ierobežojums, iegūšana var tikt
-    pārtraukta, pirms ir pārbaudītas visas apakškavas. Šī secība ir ātrāka lielos krājumos, un
-    ļauj noteikt lielāku svarīgumu apakškavām, kas atrodas tuvāk augšai.
+deck-config-new-gather-priority-tooltip-3 =
+    „Klājs”: Savāc kartītes no katra apakšklāja secībā, sākot no augšas. Kartītes no katra apakšklāja tiek savāktas augošā pozīcijā. Ja ir sasniegts izvēlētā klāja dienas limits, savākšana var apstāties pirms visu apakšklāju pārbaudes. Šī secība ir ātrākā lielās kolekcijās, un tā ļauj jums noteikt prioritāti apakšklājiem, kas atrodas tuvāk augšai.
     
-    „Augošs novietojums”: iegūst kartītes augošā secībā (līdz #), kas parasti nozīmē,
-    ka pirmās ir senāk pievienotās.
+    „Klājs, pēc tam nejaušas piezīmes”: Līdzīgi kā „nejaušas piezīmes”, bet iet cauri apakšklājiem secībā, tāpat kā „klājs”, katrā apakšklājā nejauši izvēloties piezīmes un savācot visas ar tām saistītās kartītes.
     
-    „Dilstošs novietojums”: iegūst kartītes dilstošā secībā (līdz #), kas parasti nozīmē,
-    ka pirmās ir nesenāk pievienotās.
+    „Augoša pozīcija”: Savāc kartītes pēc augošas pozīcijas (izpildes numura), kas parasti nozīmē, ka vispirms tiek ņemtas senāk pievienotās kartītes.
     
-    „Nejaušās piezīmes”: atlasa piezīmes nejauši, pēc tam iegūst tās visas kārtis.
+    „Dilstoša pozīcija”: Savāc kartītes pēc dilstošas pozīcijas (izpildes numura), kas parasti nozīmē, ka vispirms tiek ņemtas nesenāk pievienotās kartītes.
     
-    „Nejaušas kartītes”: iegūst kartītes nejaušā secībā.
+    „Nejaušas piezīmes”: Nejauši izvēlas piezīmes, pēc tam savāc visas to kartītes.
+    
+    „Nejaušas kartīņas”: Savāc kartītes nejaušā secībā.
 deck-config-new-card-sort-order = Jauna kāršu šķirošanas secība
 deck-config-new-card-sort-order-tooltip-2 =
     `Kartes tips, tad savākšanas secība`: parāda kartes pēc kartes tipa numura.
