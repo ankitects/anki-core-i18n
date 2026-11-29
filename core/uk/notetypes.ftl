@@ -4,8 +4,8 @@ notetypes-change-note-type-ctrlandn = Змінити тип нотатки (Ctrl
 
 ## Default field names in newly created note types
 
-notetypes-front-field = Передня сторона
-notetypes-back-field = Зворотна сторона
+notetypes-front-field = Перед
+notetypes-back-field = Зворот
 notetypes-add-reverse-field = Додати зворотну сторону
 notetypes-text-field = Текст
 notetypes-back-extra-field = Додатково
