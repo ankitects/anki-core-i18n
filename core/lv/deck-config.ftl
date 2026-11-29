@@ -448,6 +448,36 @@ deck-config-ignore-before-tooltip-2 =
     ignorētas, optimizējot FSRS parametrus. Tas var būt noderīgi, ja Jūs esat
     importējis kāda cita plānošanas datus vai esat mainījis to, kā izmantojat
     atbilžu pogas.
+deck-config-compute-optimal-weights-tooltip2 =
+    Kad Jūs nospiedīsiet pogu „Optimizēt”, FSRS analizēs Jūsu atkārtojumu
+    vēsturi un ģenerēs parametrus, kas ir optimāli Jūsu atmiņai un saturam, ko
+    Jūs mācāties. Ja Jūsu kavas ļoti atšķiras pēc subjektīvās grūtības pakāpes,
+    ieteicams tām piešķirt atsevišķas iestatījumu kopas, jo vieglo kavu un grūto
+    kavu parametri būs atšķirīgi. Jums nav bieži jāoptimizē parametri – pietiek ar
+    vienu reizi dažos mēnešos.
+    
+    Pēc noklusējuma parametri tiks aprēķināti, izmantojot visu to kavu
+    atkārtojumu vēsturi, kuras izmanto pašreizējo iestatījumu kopu. Ja vēlaties
+    mainīt, kuras kartiņas tiek izmantotas parametru optimizēšanai, pirms
+    parametru aprēķināšanas pēc izvēles varat pielāgot meklēšanas filtru.
+deck-config-please-save-your-changes-first = Lūdzu, vispirms saglabājiet savas izmaiņas.
+deck-config-workload-factor-change =
+    Aptuvenais darba apjoms: { $factor }x
+    (salīdzinot ar { $previousDR }% vēlamo noturību)
+deck-config-workload-factor-unchanged = Jo augstāka ir Jūsu vēlamā noturība, jo biežāk Jums tiks rādītas kartiņas.
+deck-config-desired-retention-too-low = Jūsu vēlamā noturība ir ļoti zema, kas var novest pie ļoti gariem intervāliem.
+deck-config-desired-retention-too-high = Jūsu vēlamā noturība ir ļoti augsta, kas var novest pie ļoti īsiem intervāliem.
+deck-config-percent-of-reviews =
+    { $reviews ->
+        [zero] { $pct }% no { $reviews } atkārtojumiem
+        [one] { $pct }% no { $reviews } atkārtojuma
+       *[other] { $pct }% no { $reviews } atkārtojumiem
+    }
+deck-config-percent-input = { $pct }%
+# This message appears during FSRS parameter optimization.
+deck-config-checking-for-improvement = Meklē uzlabojumus…
+deck-config-optimizing-preset = Optimizē iestatījumu kopu { $current_count }/{ $total_count }…
+deck-config-fsrs-must-be-enabled = Vispirms jābūt iespējotam FSRS.
 deck-config-fsrs-params-no-reviews = Nav atrasta neviena pārskatīšana. Lūgums pārbaudīt, ka šis priekšiestatījums ir piešķirts visām optimizējamajām kavām (tajā skaitā apakškavām), un mēģināt vēlreiz.
 deck-config-answer-again = Atbildēt vēlreiz
 deck-config-suspend-leeches = Atlikt izsūcošās kartītes
