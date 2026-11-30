@@ -21,8 +21,45 @@ editing-double-click-to-collapse = veiciet dubultklikšķi, lai sakļautu
 editing-edit-current = Rediģēt pašreizējo
 editing-edit-html = Rediģēt HTML
 editing-fields = Lauciņi
+editing-float-left = Izvietot pa kreisi
+editing-float-right = Izvietot pa labi
+editing-float-none = Neizvietot
+editing-indent = Palielināt atkāpi
+editing-italic-text = Slīpraksts
+editing-jump-to-tags-with-ctrlandshiftandt = Pāriet uz birkām, nospiežot Ctrl+Shift+T/⌘+⇧+T
+editing-justify = Taisnot
+editing-latex = „LaTeX”
+editing-latex-equation = „LaTeX” vienādojums
+editing-latex-math-env = „LaTeX” matemātiskā vide
+editing-mathjax-block = „MathJax” bloks
+editing-mathjax-chemistry = „MathJax” ķīmija
+editing-mathjax-inline = „MathJax” tekstā
+editing-mathjax-placeholder = Nospiediet „{ $accept }”, lai akceptētu, vai „{ $newline }” jaunai rindai.
+editing-media = Multivide
+editing-open-image = Atvērt attēlu
+editing-show-in-folder = Rādīt mapē
+editing-ordered-list = Numurēts saraksts
+editing-outdent = Samazināt atkāpi
 editing-paste = Ielīmēt
 editing-record-audio = Ierakstīt audio
+editing-remove-formatting = Noņemt formatējumu
+editing-restore-original-size = Atjaunot sākotnējo izmēru
+editing-select-remove-formatting = Atlasiet noņemamo formatējumu
+editing-show-duplicates = Rādīt duplikātus
+editing-subscript = Apakšraksts
+editing-superscript = Augšraksts
+editing-tags = Birkas
+editing-tag-count =
+    { $count ->
+        [zero] { $count } birku
+        [one] { $count } birka
+       *[other] { $count } birkas
+    }
+editing-tags-add = Pievienot birku
+editing-tags-copy = Kopēt birkas
+editing-tags-remove = Noņemt birkas
+editing-tags-select-all = Atlasīt visas birkas
+editing-text-color = Teksta krāsa
 editing-to-make-a-cloze-deletion-on = Lai izveidotu aizpildes izdzēšanu esošai piezīmei, vispirms ir nepieciešams to mainīt uz aizpildes veidu ar "Piezīmes>Mainīt piezīmes veidu"
 editing-collapse = Sakļaut
 editing-collapse-field = Sakļaut lauku
