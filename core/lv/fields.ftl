@@ -1,4 +1,14 @@
-fields-delete-field-from = Izdzēst lauku no { $val }?
-fields-reverse-text-direction-rtl = Apvērsts teksta virziens (RTL)
+fields-add-field = Pievienot lauciņu
+fields-delete-field-from = Vai dzēst lauciņu no „{ $val }”?
+fields-editing-font = Rediģēšanas fonts
+fields-field = Lauciņš:
+fields-field-name = Lauciņa nosaukums:
+fields-description = Apraksts
+fields-description-placeholder = Teksts, ko rādīt laukā, kad tas ir tukšs.
+fields-fields-for = „{ $val }” lauciņi
+fields-font = Fonts:
+fields-new-position-1 = Jauna pozīcija (1…{ $val }):
+fields-notes-require-at-least-one-field = Piezīmēm ir nepieciešams vismaz viens lauciņš.
+fields-reverse-text-direction-rtl = Apvērst teksta virzien (RTL)
 fields-collapse-by-default = Sakļauts pēc noklusējuma
 fields-field-is-required = Šis lauks ir nepieciešams, un to nevar izdzēst.
