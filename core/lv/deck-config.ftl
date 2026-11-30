@@ -481,11 +481,40 @@ deck-config-fsrs-must-be-enabled = Vispirms jābūt iespējotam FSRS.
 deck-config-fsrs-params-optimal = FSRS parametri pašlaik ir optimāli. Tas ir normāli, kad parametri ir labi pielāgoti Jūsu atkārtojumu vēsturei. Jūs varat mēģināt optimizēt vēlreiz, kad būsiet veicis vairāk atkārtojumu.
 deck-config-fsrs-confirm-save-and-optimize = Šī darbība saglabās arī citas Jūsu veiktās izmaiņas. Vai esat pārliecināts?
 deck-config-fsrs-params-no-reviews = Nav atrasta neviena pārskatīšana. Lūgums pārbaudīt, ka šis priekšiestatījums ir piešķirts visām optimizējamajām kavām (tajā skaitā apakškavām), un mēģināt vēlreiz.
+deck-config-wait-for-audio = Gaida audio
+deck-config-show-reminder = Rādīt atgādinājumu
 deck-config-answer-again = Atbildēt vēlreiz
+deck-config-answer-hard = Atbildēt „Grūti”
+deck-config-answer-good = Atbildēt „Labi”
+deck-config-days-to-simulate = Simulējamās dienas
+deck-config-desired-retention-below-optimal = Jūsu vēlamā noturība ir zemāka par optimālo. Ieteicams to palielināt.
+# Description of the y axis in the FSRS simulation
+# diagram (Deck options -> FSRS) showing the total number of
+# cards that can be recalled or retrieved on a specific date.
+deck-config-fsrs-simulator-experimental = FSRS simulators (eksperimentāls)
+deck-config-fsrs-simulate-desired-retention-experimental = FSRS vēlamās noturības simulators (eksperimentāls)
+deck-config-fsrs-simulate-save-preset = Pēc optimizēšanas, lūdzu, pirms simulatora palaišanas, saglabājiet savas kavas iestatījumu kopu.
+deck-config-fsrs-desired-retention-help-me-decide-experimental = Palīdzi man izlemt (eksperimentāls)
+deck-config-additional-new-cards-to-simulate = Papildu jaunās kartiņas simulēšanai
+deck-config-simulate = Simulēt
+deck-config-clear-last-simulate = Notīrīt pēdējo simulāciju
+deck-config-fsrs-simulator-radio-count = Atkārtojumi
+deck-config-advanced-settings = Papildu iestatījumi
+deck-config-smooth-graph = Gluds grafiks
 deck-config-suspend-leeches = Atlikt izsūcošās kartītes
+deck-config-save-options-to-preset = Saglabāt izmaiņas iestatījumu kopā
+deck-config-save-options-to-preset-confirm = Vai pārrakstīt opcijas Jūsu pašreizējā iestatījumu kopā ar iespējām, kas šobrīd ir iestatītas simulatorā?
+# Radio button in the FSRS simulation diagram (Deck options -> FSRS) selecting
+# to show the total number of cards that can be recalled or retrieved on a
+# specific date.
+deck-config-fsrs-simulator-radio-memorized = Iegaumētie
+deck-config-fsrs-simulator-radio-efficiency = Efektivitāte
+deck-config-fsrs-simulator-ratio-tooltip2 = { $time } iegaumētu kartiņu stundā
 
 ## Messages related to the FSRS scheduler’s health check. The health check determines whether the correlation between FSRS predictions and your memory is good or bad. It can be optionally triggered as part of the "Optimize" function.
 
+# Checkbox
+deck-config-health-check = Pārbaudīt veselību optimizēšanas laikā
 
 ## NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 
