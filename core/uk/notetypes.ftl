@@ -4,17 +4,17 @@ notetypes-change-note-type-ctrlandn = Змінити тип нотатки (Ctrl
 
 ## Default field names in newly created note types
 
-notetypes-front-field = Перед
-notetypes-back-field = Зворот
-notetypes-add-reverse-field = Додати зворотну сторону
+notetypes-front-field = Передня сторона
+notetypes-back-field = Зворотна сторона
+notetypes-add-reverse-field = Додати обернену картку
 notetypes-text-field = Текст
 notetypes-back-extra-field = Додатково
 
 ## Default note type names
 
 notetypes-basic-name = Базовий
-notetypes-basic-reversed-name = Базовий (зі зворотною карткою)
-notetypes-basic-optional-reversed-name = Базовий (з необов'язковою зворотною карткою)
+notetypes-basic-reversed-name = Базовий (зі оберненою карткою)
+notetypes-basic-optional-reversed-name = Базовий (з необов'язковою оберненою карткою)
 notetypes-basic-type-answer-name = Базовий (з вдрукуванням відповіді)
 notetypes-cloze-name = Закритий текст
 
