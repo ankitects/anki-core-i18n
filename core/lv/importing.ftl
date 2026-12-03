@@ -1,11 +1,11 @@
 importing-failed-debug-info = Importēšana neizdevās. Atkļūdošanas informācija:
-importing-aborted = Pārtraukts: „{ $val }”
-importing-added-duplicate-with-first-field = Pievienots dublikāts ar pirmo lauciņu: „{ $val }”
-importing-all-supported-formats = Visi atbalstītie formāti „{ $val }”
+importing-aborted = Pārtraukts(i) { $val }
+importing-added-duplicate-with-first-field = Pievienots(i) { $val } dublikāts(i) ar pirmo lauciņu
+importing-all-supported-formats = Visi atbalstītie formāti ({ $val })
 importing-allow-html-in-fields = Atļaut HTML lauciņos
 importing-anki-files-are-from-a-very = „.anki” faili ir no ļoti vecas „Anki” versijas. Jūs varat tos importēt ar paplašinājumu 175027074 vai ar „Anki” 2.0, kas pieejama „Anki” tīmekļa vietnē.
 importing-anki2-files-are-not-directly-importable = „.anki2” faili nav tieši importējami — lūdzu, tā vietā importējiet saņemto „.apkg” vai „.zip” failu.
-importing-appeared-twice-in-file = Failā divreiz parādījās „{ $val }”
+importing-appeared-twice-in-file = Failā divreiz parādījās { $val }
 importing-by-default-anki-will-detect-the = Pēc noklusējuma „Anki” noteiks atdalītājrakstzīmi starp laukiem, piemēram, tabulatoru, komatu utt. Ja „Anki” šo rakstzīmi nosaka nepareizi, varat to ievadīt šeit. Tabulatora apzīmēšanai izmantojiet „\t”.
 importing-cannot-merge-notetypes-of-different-kinds =
     Aizpildes piezīmju veidus nevar apvienot ar parastajiem piezīmju veidiem.
@@ -13,15 +13,15 @@ importing-cannot-merge-notetypes-of-different-kinds =
 importing-change = Mainīt
 importing-colon = Kols
 importing-comma = Komats
-importing-empty-first-field = Pirmais lauciņš „{ $val }” ir tukšs
+importing-empty-first-field = Pirmais lauciņš ir tukšs: { $val }
 importing-field-separator = Lauciņu atdalītājs
 importing-field-separator-guessed = Lauciņu atdalītājs (minēts)
 importing-field-mapping = Lauciņu sasaiste
 importing-field-of-file-is = Faila lauciņš „<b>{ $val }</b>” ir:
-importing-fields-separated-by = Lauciņi atdalīti ar „{ $val }”
+importing-fields-separated-by = Lauciņi atdalīti ar { $val }
 importing-file-must-contain-field-column = Failā jābūt vismaz vienai kolonnai, ko var sasaistīt ar piezīmes lauciņu.
 importing-file-version-unknown-trying-import-anyway = Nezināma faila versija, tomēr tāpat mēģina importēt.
-importing-first-field-matched = Pirmais atbilstošais lauciņš: „{ $val }”
+importing-first-field-matched = Pirmais atbilstošais lauciņš: { $val }
 importing-identical = Identiski
 importing-ignore-field = Ignorēt lauciņu
 importing-ignore-lines-where-first-field-matches = Ignorēt rindas, kurās pirmais lauciņš sakrīt ar esošo piezīmi
@@ -30,9 +30,9 @@ importing-import-even-if-existing-note-has = Importēt pat tad, ja esošajai pie
 importing-import-options = Importēšanas iestatījumi
 importing-importing-complete = Importēšana pabeigta.
 importing-invalid-file-please-restore-from-backup = Nederīgs fails. Lūdzu, atjaunojiet no rezerves kopijas.
-importing-map-to = Sasaistīt ar „{ $val }”
+importing-map-to = Sasaistīt ar { $val }
 importing-map-to-tags = Sasaistīt ar birkām
-importing-mapped-to = sasaistīts ar „<b>{ $val }</b>”
+importing-mapped-to = sasaistīts ar <b>{ $val }</b>
 importing-mapped-to-tags = sasaistīts ar „<b>Birkām</b>”
 # the action of combining two existing note types to create a new one
 importing-merge-notetypes = Apvienot piezīmju veidus
@@ -45,7 +45,12 @@ importing-merge-notetypes-help =
     Brīdinājums: Tas prasīs vienvirziena sinhronizāciju un var atzīmēt esošās piezīmes kā izmainītas.
 importing-mnemosyne-20-deck-db = „Mnemosyne 2.0” kava (*.db)
 importing-multicharacter-separators-are-not-supported-please = Vairāku rakstzīmju atdalītāji nav atbalstīti. Lūdzu, ievadiet tikai vienu rakstzīmi.
-importing-notes-skipped-as-theyre-already-in = Piezīmes izlaistas, jo krājumā jau ir atjauninātas kopijas: { $val }
+importing-new-deck-will-be-created = Tiks izveidota jauna kava „{ $name }”
+importing-notes-added-from-file = No faila pievienota(s) { $val } piezīme(s)
+importing-notes-found-in-file = Failā atrasta(s) { $val } piezīmes
+importing-notes-skipped-as-theyre-already-in = Izlaista(s) { $val } piezīme(s), jo kolekcijā jau ir aktuālākās kopijas
+importing-notes-skipped-update-due-to-notetype = Netika atjaunināta(s) { $val } piezīme(s), jo kopš pirmās importēšanas piezīmju veids tika mainīts
+importing-notes-updated-as-file-had-newer = { $val } piezīmes tika atjauninātas, jo failam bija jaunāka versija
 importing-include-reviews-help =
     Ja iespējots, tiks ievietotas arī visas iepriekšējās pārskatīšanas, kuras kopīgotājs iekļāva.
     Pretējā gadījumā visas kartītes tiks ievietotas kā jaunas, un visas "leech" vai "marked"
