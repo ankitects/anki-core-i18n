@@ -85,15 +85,75 @@ importing-this-file-does-not-appear-to = Šis fails nešķiet derīgs „.apkg�
 importing-this-will-delete-your-existing-collection = Tas izdzēsīs esošo kolekciju un aizstās to ar datiem no faila, kuru importējat. Vai vēlaties turpināt?
 importing-unable-to-import-from-a-readonly = Nevar importēt no tikai lasāma faila.
 importing-unknown-file-format = Nezināms faila formāts.
-importing-update-notes-help =
-    Kad atjaunināt esošu krājuma piezīmi. Pēc noklusējuma tas tiek darīts,
-    ja atbilstoša ievietotā piezīme ir labota nesenāk.
-importing-update-notetypes-help =
-    Kad krājumā atjaunināt esošu piezīmju veidu. Pēc noklusējum tas tiek darīts,
-    ja atbilstošais ievietotais piezīmju veids tika nesen izmainīts. Izmaiņas veidnes tekstā
-    un izskata pielāgojumos vienmēr var ievietot, bet shēmas izmaiņām (piem., ir mainījies lauku
-    skaits vai secība) ir nepieciešams iespējot arī "{ importing-merge-notetypes }".
-importing-failed-to-import-media-file = Neizdevāš ievietot informācijas nesēju datni: { $debugInfo }
+importing-update-existing-notes-when-first-field = Atjaunināt esošās piezīmes, ja pirmais lauciņš sakrīt
+importing-updated = Atjauninātas
+importing-update-if-newer = Ja jaunāka versija
+importing-update-always = Vienmēr
+importing-update-never = Nekad
+importing-update-notes = Atjaunināt piezīmes
+importing-update-notes-help = Kad atjaunināt esošo piezīmi Jūsu kolekcijā. Pēc noklusējuma to dara tikai tad, ja importētā piezīme ir jaunāka.
+importing-update-notetypes = Atjaunināt piezīmju veidus
+importing-update-notetypes-help = Kad atjaunināt esošo piezīmju veidu savā kolekcijā. Pēc noklusējuma to dara tikai tad, ja atbilstošais importētais piezīmju veids ir jaunāks. Izmaiņas veidnes tekstā un noformējumā vienmēr var importēt, bet, ja ir mainījusies shēma (piemēram, lauciņu skaits vai secība), būs jāiespējo arī opcija „{ importing-merge-notetypes }”.
+importing-note-added =
+    { $count ->
+        [zero] Pievienotas { $count } piezīmes.
+        [one] Pievienota { $count } piezīme.
+       *[other] Pievienotas { $count } piezīmes.
+    }
+importing-note-imported =
+    { $count ->
+        [zero] Importētas { $count } piezīmes.
+        [one] Importēta { $count } piezīme.
+       *[other] Importētas { $count } piezīmes.
+    }
+importing-note-unchanged =
+    { $count ->
+        [zero] Nav mainītas { $count } piezīmes.
+        [one] Nav mainīta { $count } piezīme.
+       *[other] Nav mainītas { $count } piezīmes.
+    }
+importing-note-updated =
+    { $count ->
+        [zero] Atjauninātas { $count } piezīmes.
+        [one] Atjaunināta { $count } piezīme.
+       *[other] Atjauninātas { $count } piezīmes.
+    }
+importing-processed-media-file =
+    { $count ->
+        [zero] Importēti { $count } multivides faili.
+        [one] Importēts { $count } multivides fails.
+       *[other] Importēti { $count } multivides faili.
+    }
+importing-importing-file = Notiek faila importēšana…
+importing-extracting = Notiek datu izgūšana…
+importing-gathering = Notiek datu vākšana…
+importing-failed-to-import-media-file = Neizdevās importēt multivides failu: „{ $debugInfo }”
+importing-processed-notes =
+    { $count ->
+        [zero] Apstrādātas { $count } piezīmes…
+        [one] Apstrādāta { $count } piezīme…
+       *[other] Apstrādātas { $count } piezīmes…
+    }
+importing-processed-cards =
+    { $count ->
+        [zero] Apstrādātas { $count } kartiņas…
+        [one] Apstrādāta { $count } kartiņa…
+       *[other] Apstrādātas { $count } kartiņas…
+    }
+importing-existing-notes = Esošās piezīmes
+# "Existing notes: Duplicate" (verb)
+importing-duplicate = Dublēt
+# "Existing notes: Preserve" (verb)
+importing-preserve = Paturēt
+# "Existing notes: Update" (verb)
+importing-update = Atjauninat
+importing-tag-all-notes = Pievienot birku visām piezīmēm
+importing-tag-updated-notes = Pievienot birku atjauninātajām piezīmēm
+importing-file = Fails
+# "Match scope: notetype / notetype and deck". Controls how duplicates are matched.
+importing-match-scope = Atbilstības tvērums
+# Used with the 'match scope' option
+importing-notetype-and-deck = Piezīmju veids un kava
 importing-existing-notes-skipped =
     { $count ->
         [zero] Krājumā jau ir { $count } piezīmju
