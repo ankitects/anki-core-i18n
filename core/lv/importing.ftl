@@ -96,9 +96,9 @@ importing-update-notetypes = Atjaunināt piezīmju veidus
 importing-update-notetypes-help = Kad atjaunināt esošo piezīmju veidu savā kolekcijā. Pēc noklusējuma to dara tikai tad, ja atbilstošais importētais piezīmju veids ir jaunāks. Izmaiņas veidnes tekstā un noformējumā vienmēr var importēt, bet, ja ir mainījusies shēma (piemēram, lauciņu skaits vai secība), būs jāiespējo arī opcija „{ importing-merge-notetypes }”.
 importing-note-added =
     { $count ->
-        [zero] Pievienotas { $count } piezīmes.
-        [one] Pievienota { $count } piezīme.
-       *[other] Pievienotas { $count } piezīmes.
+        [zero] Pievienots { $count } piezīmju
+        [one] Pievienota { $count } piezīme
+       *[other] Pievienotas { $count } piezīmes
     }
 importing-note-imported =
     { $count ->
