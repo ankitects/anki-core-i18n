@@ -1,9 +1,16 @@
 importing-failed-debug-info = Importēšana neizdevās. Atkļūdošanas informācija:
 importing-aborted = Pārtraukts: „{ $val }”
 importing-added-duplicate-with-first-field = Pievienots dublikāts ar pirmo lauciņu: „{ $val }”
+importing-all-supported-formats = Visi atbalstītie formāti „{ $val }”
+importing-allow-html-in-fields = Atļaut HTML lauciņos
+importing-anki-files-are-from-a-very = „.anki” faili ir no ļoti vecas „Anki” versijas. Jūs varat tos importēt ar paplašinājumu 175027074 vai ar „Anki” 2.0, kas pieejama „Anki” tīmekļa vietnē.
+importing-anki2-files-are-not-directly-importable = „.anki2” faili nav tieši importējami — lūdzu, tā vietā importējiet saņemto „.apkg” vai „.zip” failu.
+importing-appeared-twice-in-file = Failā divreiz parādījās „{ $val }”
+importing-by-default-anki-will-detect-the = Pēc noklusējuma „Anki” noteiks atdalītājrakstzīmi starp laukiem, piemēram, tabulatoru, komatu utt. Ja „Anki” šo rakstzīmi nosaka nepareizi, varat to ievadīt šeit. Tabulatora apzīmēšanai izmantojiet „\t”.
 importing-cannot-merge-notetypes-of-different-kinds =
     Aizpildes piezīmju veidus nevar apvienot ar parastajiem piezīmju veidiem.
-    Joprojām var ievietot datni ar atspējotu "{ importing-merge-notetypes }".
+    Jūs joprojām varat importēt failu, ja ir iespējots iestatījums „{ importing-merge-notetypes }”.
+importing-change = Mainīt
 importing-notes-skipped-as-theyre-already-in = Piezīmes izlaistas, jo krājumā jau ir atjauninātas kopijas: { $val }
 importing-include-reviews-help =
     Ja iespējots, tiks ievietotas arī visas iepriekšējās pārskatīšanas, kuras kopīgotājs iekļāva.
