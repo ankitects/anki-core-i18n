@@ -11,6 +11,14 @@ importing-cannot-merge-notetypes-of-different-kinds =
     Aizpildes piezīmju veidus nevar apvienot ar parastajiem piezīmju veidiem.
     Jūs joprojām varat importēt failu, ja ir iespējots iestatījums „{ importing-merge-notetypes }”.
 importing-change = Mainīt
+importing-colon = Kols
+importing-comma = Komats
+importing-empty-first-field = Pirmais lauciņš „{ $val }” ir tukšs
+importing-field-separator = Lauciņu atdalītājs
+importing-field-separator-guessed = Lauciņu atdalītājs (minēts)
+importing-field-mapping = Lauciņu kartēšana
+importing-field-of-file-is = Faila lauciņš „<b>{ $val }</b>” ir:
+importing-fields-separated-by = Lauciņi atdalīti ar „{ $val }”
 importing-notes-skipped-as-theyre-already-in = Piezīmes izlaistas, jo krājumā jau ir atjauninātas kopijas: { $val }
 importing-include-reviews-help =
     Ja iespējots, tiks ievietotas arī visas iepriekšējās pārskatīšanas, kuras kopīgotājs iekļāva.
