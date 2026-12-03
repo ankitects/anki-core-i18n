@@ -51,13 +51,40 @@ importing-notes-found-in-file = Failā atrasta(s) { $val } piezīmes
 importing-notes-skipped-as-theyre-already-in = Izlaista(s) { $val } piezīme(s), jo kolekcijā jau ir aktuālākās kopijas
 importing-notes-skipped-update-due-to-notetype = Netika atjaunināta(s) { $val } piezīme(s), jo kopš pirmās importēšanas piezīmju veids tika mainīts
 importing-notes-updated-as-file-had-newer = { $val } piezīmes tika atjauninātas, jo failam bija jaunāka versija
+importing-include-reviews = Iekļaut atkārtojumus
+importing-also-import-progress = Importēt jebkādu mācīšanās progresu
+importing-with-deck-configs = Importēt jebkādas kavu iestatījumu kopas
+importing-updates = Atjauninājumi
 importing-include-reviews-help =
-    Ja iespējots, tiks ievietotas arī visas iepriekšējās pārskatīšanas, kuras kopīgotājs iekļāva.
-    Pretējā gadījumā visas kartītes tiks ievietotas kā jaunas, un visas "leech" vai "marked"
-    birkas tiks noņemtas.
-importing-packaged-anki-deckcollection-apkg-colpkg-zip = Anki kavas/krājuma pakotne (*.apkg, *.colpakg, *.zip)
-importing-this-file-does-not-appear-to = Nešķiet, ka šī datne ir derīga .apkg datne. Ja šī kļūda ir par datni, kas lejupielādēta no AnkiWeb, ir iespējams, ka lejupielāde neizdevās. Lūgums mēģināt vēlreiz, un, ja sarežģījums turpinās, lūgums mēģināt vēlreiz ar citu pārlūku.
-importing-this-will-delete-your-existing-collection = Tas izdzēsīs esošo krājumu un aizvietos to ar datiem no datnes, kura tiek ievietota. Turpināt?
+    Ja iespējots, tiks arī importēti visi iepriekšējie atkārtojumi, ko ir iekļāvis kavas kopīgotājs.
+    Pretējā gadījumā visas kartiņas tiks importētas kā jaunas, un jebkuras „dēles” vai „atzīmētās” birkas tiks noņemtas.
+importing-with-deck-configs-help =
+    Ja iespējots, tiks arī importētas visas kavas iespējas, kuras kavas kopīgotājs ir iekļāvis.
+    Pretējā gadījumā visām kavām tiks piešķirts noklusējuma priekšiestatījums.
+importing-packaged-anki-deckcollection-apkg-colpkg-zip = Iepakota „Anki” kava/kolekcija („.apkg”, „.colpkg”, „.zip”)
+# the '|' character
+importing-pipe = Stabiņš
+# Warning displayed when the csv import preview table is clipped (some columns were hidden)
+# $count is intended to be a large number (1000 and above)
+importing-preview-truncated =
+    { $count ->
+        [zero] Tiek parādītas tikai pirmās { $count } kolonnas. Ja tas nešķiet pareizi, mēģiniet nomainīt lauciņu atdalītāju.
+        [one] Tiek parādīta tikai pirmā { $count } kolonna. Ja tas nešķiet pareizi, mēģiniet nomainīt lauciņu atdalītāju.
+       *[other] Tiek parādītas tikai pirmās { $count } kolonnas. Ja tas nešķiet pareizi, mēģiniet nomainīt lauciņu atdalītāju.
+    }
+importing-rows-had-num1d-fields-expected-num2d = „{ $row }” saturēja { $found } lauciņi, lai gan bija gaidīti { $expected }
+importing-selected-file-was-not-in-utf8 = Izvēlētais fails nav „UTF-8” formātā. Lūdzu, skatiet rokasgrāmatas importēšanas sadaļu.
+importing-semicolon = Semikols
+importing-skipped = Izlaists(i)
+importing-tab = Tabulators
+importing-tag-modified-notes = Pievienot birku izmainītajām piezīmēm:
+importing-text-separated-by-tabs-or-semicolons = Teksts, kas atdalīts ar tabulatoriem vai semikoliem (*)
+importing-the-first-field-of-the-note = Pirmajam piezīmju veida lauciņam ir jābūt sasaistītam.
+importing-the-provided-file-is-not-a = Norādītais fails nav derīgs „.apkg” formāta fails.
+importing-this-file-does-not-appear-to = Šis fails nešķiet derīgs „.apkg” fails. Ja šo kļūdu saņemat failam, kas lejupielādēts no „AnkiWeb”, iespējams, ka Jūsu lejupielāde neizdevās. Lūdzu, mēģiniet vēlreiz, un, ja problēma joprojām pastāv, lūdzu, mēģiniet vēlreiz ar citu pārlūkprogrammu.
+importing-this-will-delete-your-existing-collection = Tas izdzēsīs esošo kolekciju un aizstās to ar datiem no faila, kuru importējat. Vai vēlaties turpināt?
+importing-unable-to-import-from-a-readonly = Nevar importēt no tikai lasāma faila.
+importing-unknown-file-format = Nezināms faila formāts.
 importing-update-notes-help =
     Kad atjaunināt esošu krājuma piezīmi. Pēc noklusējuma tas tiek darīts,
     ja atbilstoša ievietotā piezīme ir labota nesenāk.
