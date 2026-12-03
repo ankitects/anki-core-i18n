@@ -102,27 +102,27 @@ importing-note-added =
     }
 importing-note-imported =
     { $count ->
-        [zero] Importētas { $count } piezīmes.
+        [zero] Importēts { $count } piezīmju.
         [one] Importēta { $count } piezīme.
        *[other] Importētas { $count } piezīmes.
     }
 importing-note-unchanged =
     { $count ->
-        [zero] Nav mainītas { $count } piezīmes.
-        [one] Nav mainīta { $count } piezīme.
-       *[other] Nav mainītas { $count } piezīmes.
+        [zero] Nemainīts { $count } piezīmju
+        [one] Nemainīta { $count } piezīme
+       *[other] Nemainītas { $count } piezīmes
     }
 importing-note-updated =
     { $count ->
-        [zero] Atjauninātas { $count } piezīmes.
-        [one] Atjaunināta { $count } piezīme.
-       *[other] Atjauninātas { $count } piezīmes.
+        [zero] Atjaunināts { $count } piezīmju
+        [one] Atjaunināta { $count } piezīme
+       *[other] Atjauninātas { $count } piezīmes
     }
 importing-processed-media-file =
     { $count ->
-        [zero] Importēti { $count } multivides faili.
-        [one] Importēts { $count } multivides fails.
-       *[other] Importēti { $count } multivides faili.
+        [zero] Importēts { $count } multivides failu
+        [one] Importēts { $count } multivides fails
+       *[other] Importēti { $count } multivides faili
     }
 importing-importing-file = Notiek faila importēšana…
 importing-extracting = Notiek datu izgūšana…
@@ -130,13 +130,13 @@ importing-gathering = Notiek datu vākšana…
 importing-failed-to-import-media-file = Neizdevās importēt multivides failu: „{ $debugInfo }”
 importing-processed-notes =
     { $count ->
-        [zero] Apstrādātas { $count } piezīmes…
+        [zero] Apstrādāts { $count } piezīmju…
         [one] Apstrādāta { $count } piezīme…
        *[other] Apstrādātas { $count } piezīmes…
     }
 importing-processed-cards =
     { $count ->
-        [zero] Apstrādātas { $count } kartiņas…
+        [zero] Apstrādāts { $count } kartiņu…
         [one] Apstrādāta { $count } kartiņa…
        *[other] Apstrādātas { $count } kartiņas…
     }
@@ -156,22 +156,22 @@ importing-match-scope = Atbilstības tvērums
 importing-notetype-and-deck = Piezīmju veids un kava
 importing-cards-added =
     { $count ->
-        [zero] Pievienotas { $count } kartiņas.
+        [zero] Pievienots { $count } kartiņu.
         [one] Pievienota { $count } kartiņa.
        *[other] Pievienotas { $count } kartiņas.
     }
 importing-file-empty = Jūsu izvēlētais fails ir tukšs.
 importing-notes-added =
     { $count ->
-        [zero] Importētas { $count } jaunas piezīmes.
+        [zero] Importēts { $count } jaunu piezīmju.
         [one] Importēta { $count } jauna piezīme.
        *[other] Importētas { $count } jaunas piezīmes.
     }
 importing-notes-updated =
     { $count ->
-        [zero] { $count } piezīmes tika izmantotas, lai atjauninātu esošās.
-        [one] { $count } piezīme tika izmantota, lai atjauninātu esošās.
-       *[other] { $count } piezīmes tika izmantotas, lai atjauninātu esošās.
+        [zero] Izmantots { $count } piezīmju, lai atjauninātu esošās.
+        [one] Izmantota { $count } piezīme, lai atjauninātu esošās.
+       *[other] Izmantotas { $count } piezīmes, lai atjauninātu esošās.
     }
 importing-existing-notes-skipped =
     { $count ->
@@ -181,18 +181,59 @@ importing-existing-notes-skipped =
     }
 importing-notes-failed =
     { $count ->
-        [zero] Nevarēja ievietot { $count } piezīmju
-        [one] Nevarēja ievietot { $count } piezīmi
-       *[other] Nevarēja ievietot { $count } piezīmes
+        [zero] Neizdevās importēt { $count } piezīmju.
+        [one] Neizdevās importēt { $count } piezīmi.
+       *[other] Nevarēja importēt { $count } piezīmes.
     }
-importing-existing-note-skipped = Piezīme tika izlaista, jo krājumā jau tāda ir atjaunināta
+importing-conflicting-notes-skipped =
+    { $count ->
+        [zero] Netika importēts { $count } piezīmju, jo ir mainījies to piezīmes tips.
+        [one] Netika importēta { $count } piezīme, jo ir mainījies tās piezīmes tips.
+       *[other] Netika importētas { $count } piezīmes, jo ir mainījies to piezīmes tips.
+    }
+importing-conflicting-notes-skipped2 =
+    { $count ->
+        [zero] Netika importēts { $count } piezīmju, jo ir mainījies to piezīmes tips un nav iespējota opcija „{ importing-merge-notetypes }”.
+        [one] Netika importēta { $count } piezīme, jo ir mainījies tās piezīmes tips un nav iespējota opcija „{ importing-merge-notetypes }”.
+       *[other] Netika importētas { $count } piezīmes, jo ir mainījies to piezīmes tips un nav iespējota opcija „{ importing-merge-notetypes }”.
+    }
+importing-import-log = Importēšanas reģistrs
+importing-no-notes-in-file = Failā nav atrasta neviena piezīme.
+importing-notes-found-in-file2 =
+    { $notes ->
+        [zero] Failā atrasts { $notes } piezīmju. No tām:
+        [one] Failā atrasta { $notes } piezīme. No tās:
+       *[other] Failā atrastas { $notes } piezīmes. No tām:
+    }
+importing-show = Rādīt
+importing-details = Sīkāka informācija
+importing-status = Stāvoklis
+importing-duplicate-note-added = Pievienota duplikāta piezīme
+importing-added-new-note = Pievienota jauna piezīme
+importing-existing-note-skipped = Piezīme izlaista, jo kolekcijā jau atrodas tās aktuālā kopija.
+importing-note-skipped-update-due-to-notetype = Piezīme netika atjaunināta, jo kopš tās sākotnējās importēšanas ir mainīts piezīmes veids
+importing-note-skipped-update-due-to-notetype2 = Piezīme netika atjaunināta, jo kopš tās sākotnējās importēšanas ir mainīts piezīmes veids un nav iespējota opcija „{ importing-merge-notetypes }”
+importing-note-updated-as-file-had-newer = Piezīme tika atjaunināta, jo failā atradās jaunāka versija
+importing-note-skipped-due-to-missing-notetype = Piezīme tika izlaista, jo trūka tās piezīmes veida
+importing-note-skipped-due-to-missing-deck = Piezīme tika izlaista, jo trūka tās kavas
+importing-note-skipped-due-to-empty-first-field = Piezīme tika izlaista, jo tās pirmais lauks ir tukšs
 importing-field-separator-help =
-    Rakstzīme, kas teksta datnē atdala laukus. Var izmantot priekšskatījumu, lai pārbaudītu,
-    vai lauki tiek pareizi atdalīti.
+    Rakstzīme, kas tekstā atdala lauciņus. Varat izmantot priekšskatījumu, lai pārbaudītu, vai lauciņi ir atdalīti pareizi.
     
-    Lūgums ņemt vērā, ka, ja šī rakstzīme tiek izmantota jebkurā laukā, tam ir jābūt
-    atdalītam atbilstoši CSV standartam. Tādas izklājlapu lietotnes kā LibreOffice
-    to izdarīs automātiski.
+    Lūdzu, ņemiet vērā, ka tad, ja šī rakstzīme parādās pašā lauciņā, lauciņš ir jānorobežo pēdiņās atbilstoši „CSV” standartam. Izklājlapu programmas, piemēram, LibreOffice, to paveiks automātiski.
+    
+    To nevar mainīt, ja tekstfails pieprasa izmantot konkrētu atdalītāju, izmantojot faila galveni. Ja faila galvenes nav, Anki mēģinās uzminēt, kāds ir atdalītājs.
+importing-allow-html-in-fields-help =
+    Iespējojiet šo opciju, ja fails satur „HTML” formatējumu. Piemēram, ja failā ir
+    virkne „&lt;br&gt;”. Jūsu kartiņā tā parādīsies kā rindiņas pārtraukums.
+    Savukārt, ja šī opcija ir atspējota, tiks attēlotas tiešās rakstzīmes.
+importing-notetype-help =
+    Jaunimportētajām piezīmēm būs šis piezīmes veids, un tiks atjauninātas tikai
+    tās esošās piezīmes, kurām ir šis piezīmes veids.
+    
+    Ar kartēšanas rīku varat izvēlēties, kuri faila lauciņi atbilst kuriem piezīmes
+    veida lauciņiem.
+importing-deck-help = Importētās kartiņas tiks ievietotas šajā kavā.
 
 ## NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 
