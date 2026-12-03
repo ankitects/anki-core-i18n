@@ -154,6 +154,25 @@ importing-file = Fails
 importing-match-scope = Atbilstības tvērums
 # Used with the 'match scope' option
 importing-notetype-and-deck = Piezīmju veids un kava
+importing-cards-added =
+    { $count ->
+        [zero] Pievienotas { $count } kartiņas.
+        [one] Pievienota { $count } kartiņa.
+       *[other] Pievienotas { $count } kartiņas.
+    }
+importing-file-empty = Jūsu izvēlētais fails ir tukšs.
+importing-notes-added =
+    { $count ->
+        [zero] Importētas { $count } jaunas piezīmes.
+        [one] Importēta { $count } jauna piezīme.
+       *[other] Importētas { $count } jaunas piezīmes.
+    }
+importing-notes-updated =
+    { $count ->
+        [zero] { $count } piezīmes tika izmantotas, lai atjauninātu esošās.
+        [one] { $count } piezīme tika izmantota, lai atjauninātu esošās.
+       *[other] { $count } piezīmes tika izmantotas, lai atjauninātu esošās.
+    }
 importing-existing-notes-skipped =
     { $count ->
         [zero] Krājumā jau ir { $count } piezīmju
