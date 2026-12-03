@@ -16,9 +16,16 @@ importing-comma = Komats
 importing-empty-first-field = Pirmais lauciņš „{ $val }” ir tukšs
 importing-field-separator = Lauciņu atdalītājs
 importing-field-separator-guessed = Lauciņu atdalītājs (minēts)
-importing-field-mapping = Lauciņu kartēšana
+importing-field-mapping = Lauciņu sasaiste
 importing-field-of-file-is = Faila lauciņš „<b>{ $val }</b>” ir:
 importing-fields-separated-by = Lauciņi atdalīti ar „{ $val }”
+importing-file-must-contain-field-column = Failā jābūt vismaz vienai kolonnai, ko var sasaistīt ar piezīmes lauciņu.
+importing-file-version-unknown-trying-import-anyway = Nezināma faila versija, tomēr tāpat mēģina importēt.
+importing-first-field-matched = Pirmais atbilstošais lauciņš: „{ $val }”
+importing-identical = Identiski
+importing-ignore-field = Ignorēt lauciņu
+importing-ignore-lines-where-first-field-matches = Ignorēt rindas, kurās pirmais lauciņš sakrīt ar esošo piezīmi
+importing-ignored = <ignorēts>
 importing-notes-skipped-as-theyre-already-in = Piezīmes izlaistas, jo krājumā jau ir atjauninātas kopijas: { $val }
 importing-include-reviews-help =
     Ja iespējots, tiks ievietotas arī visas iepriekšējās pārskatīšanas, kuras kopīgotājs iekļāva.
