@@ -26,6 +26,25 @@ importing-identical = Identiski
 importing-ignore-field = Ignorēt lauciņu
 importing-ignore-lines-where-first-field-matches = Ignorēt rindas, kurās pirmais lauciņš sakrīt ar esošo piezīmi
 importing-ignored = <ignorēts>
+importing-import-even-if-existing-note-has = Importēt pat tad, ja esošajai piezīmei ir tāds pats pirmais lauciņš
+importing-import-options = Importēšanas iestatījumi
+importing-importing-complete = Importēšana pabeigta.
+importing-invalid-file-please-restore-from-backup = Nederīgs fails. Lūdzu, atjaunojiet no rezerves kopijas.
+importing-map-to = Sasaistīt ar „{ $val }”
+importing-map-to-tags = Sasaistīt ar birkām
+importing-mapped-to = sasaistīts ar „<b>{ $val }</b>”
+importing-mapped-to-tags = sasaistīts ar „<b>Birkām</b>”
+# the action of combining two existing note types to create a new one
+importing-merge-notetypes = Apvienot piezīmju veidus
+importing-merge-notetypes-help =
+    Ja atzīmēts, un Jūs vai kavas autors esat mainījis piezīmju veida shēmu, „Anki” apvienos abas versijas, nevis abas paturēs.
+    
+    Piezīmju veida shēmas maiņa nozīmē lauciņu vai veidņu pievienošanu, noņemšanu vai pārkārtošanu, vai kārtošanas lauciņa maiņu.
+    Pretēji tam, esošas veidnes priekšpuses maiņa nav uzskatāma par shēmas maiņu.
+    
+    Brīdinājums: Tas prasīs vienvirziena sinhronizāciju un var atzīmēt esošās piezīmes kā izmainītas.
+importing-mnemosyne-20-deck-db = „Mnemosyne 2.0” kava (*.db)
+importing-multicharacter-separators-are-not-supported-please = Vairāku rakstzīmju atdalītāji nav atbalstīti. Lūdzu, ievadiet tikai vienu rakstzīmi.
 importing-notes-skipped-as-theyre-already-in = Piezīmes izlaistas, jo krājumā jau ir atjauninātas kopijas: { $val }
 importing-include-reviews-help =
     Ja iespējots, tiks ievietotas arī visas iepriekšējās pārskatīšanas, kuras kopīgotājs iekļāva.
