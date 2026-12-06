@@ -6,16 +6,16 @@
 
 search-invalid-search = Nederīga meklēšana: „{ $reason }”
 search-misplaced-and = Atrasts „and”, bet tas nesavieno divus meklēšanas terminus. Ja vēlaties meklēt pašu vārdu, ievietojiet to dubultpēdiņās: "and".
-search-misplaced-or = tika atrasts `or`, bet tas nesavieno divas meklēšanas vārdkopas. Ja ir vēlēšanās meklēt pašu vārdu, tas ir jāievieto divkāršajās pēdiņās: `"or"`.
+search-misplaced-or = Atrasts „or”, bet tas nesavieno divus meklēšanas terminus. Ja vēlaties meklēt pašu vārdu, ievietojiet to dubultpēdiņās: "or".
 # Here, the ellipsis "..." may be localised.
-search-empty-group = tika atrasta kopa `(...)`, bet starp iekavām nav nekā, ko meklēt. Ja ir vēlēšanās meklēt burtiskas iekavas, tās ir jāievieto divkāršajās pēdiņās: `"()"`.
-search-unopened-group = tika atrasta aizverošā iekava `)`, bet pirms tās nav atverošās iekavas `(`. Ja ir vēlēšanās meklēt burtisku `)`, tā ir jāievieto divkāršajās pēdiņās vai pirms tās jāizmanto atpakaļslīpsvītra: `")"` vai `\)`.
-search-unclosed-group = tika atrasta atverošā iekava `(`, bet nebija tai sekojošas aizverošās iekavas `)`. Ja ir vēlēšanās meklēt burtisku `(`, tā ir jāiekļauj pēdiņās vai pirms tās ir jāpievieno atpakaļslīpsvītra: `"("` vai `\(`.
-search-empty-quote = tika atrasts pēdiņu pāris `""`, bet starp tām nekā nebija, ko meklēt. Ja ir vēlēšanās meklēt burtiskas pēdiņas, pirms tām jāizmanto atpakaļslīpsvītras: `\"\"`.
-search-unclosed-quote = tika atrasta atverošās pēdiņas `"`, bet nebija otra pāra, kas tās noslēgtu. Ja ir vēlēšanās meklēt burtisku `"`, priekšā jāpievieno atpakaļslīpsvītra: `\"`.
-search-missing-key = tika atrasts kols `:`, bet pirms tā nebija neviena atslēgvārda. Ja ir vēlēšanās meklēt burtisku `:`, pirms tā ir jāizmanto atpakaļslīpsvītra: `\:`.
-search-unknown-escape = izvairīšanās virkne `{ $val }` ir nezināma. Ja ir vēlēšanās meklēt burtisku atpakaļslīpsvītru `\`, pirms tās ir jāpievieno vēl viena: `\\`.
-search-invalid-argument = `{ $term }` tika sniegts nederīga mainīgā vērtība "`{ $argument }`".
+search-empty-group = Atrasta grupa „(…)”, bet starp iekavām nav nekā, ko meklēt. Ja vēlaties meklēt pašas iekavas, ievietojiet tās dubultpēdiņās: "( )".
+search-unopened-group = Atrasta aizverošā iekava „)”, bet pirms tās nebija atverošās iekavas „(”. Ja vēlaties meklēt pašu iekavu „)”, ievietojiet to dubultpēdiņās vai ielieciet pirms tās pretējo slīpsvītru: ")" vai \).
+search-unclosed-group = Atrasta atverošā iekava „(”, bet pēc tās nebija aizverošās iekavas „)”. Ja vēlaties meklēt pašu iekavu „(”, ievietojiet to dubultpēdiņās vai ielieciet pirms tās pretējo slīpsvītru: "(" vai \(.
+search-empty-quote = Atrasts dubultpēdiņu pāris "", bet starp tām nav nekā, ko meklēt. Ja vēlaties meklēt pašas dubultpēdiņas, ielieciet pirms tām pretējās slīpsvītras: \"\".
+search-unclosed-quote = Atrasta atverošā dubultpēdiņa ", bet tai nesekoja aizverošā dubultpēdiņa. Ja vēlaties meklēt pašu dubultpēdiņu ", ielieciet pirms tās pretējo slīpsvītru: \".
+search-missing-key = Atrasts kols „:”, bet pirms tā nebija atslēgvārda. Ja vēlaties meklēt pašu kolu „:”, ielieciet pirms tā pretējo slīpsvītru: \:.
+search-unknown-escape = Aizbēgšanas secība „{ $val }” nav definēta. Ja vēlaties meklēt pašu pretējo slīpsvītru „\”, ielieciet pirms tās vēl vienu: „\\”.
+search-invalid-argument = „{ $term }” tika norādīts nederīgs arguments „{ $argument }”.
 search-invalid-flag-2 = aiz `flag:` ir jābūt derīgam karoga skaitlim: `1` (sarkans), `2` (oranžs), `3` (zaļš), `4` (zils), `5` (rozā), `6` (tirkīza), `7` (violets) vai `0` (nav karoga).
 search-invalid-prop-operator = aiz `prop:{ $val }` ir jābūt kādam no šiem salīdzinātājiem: `=`, `!=`, `<`, `>`, `<=` vai `>=`.
 search-invalid-other = lūgums pārbaudīt, vai nav rakstības kļūdu.
