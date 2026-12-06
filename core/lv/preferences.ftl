@@ -36,9 +36,21 @@ preferences-legacy-timezone-handling = Mantotā laika joslu apstrāde (ar kļūd
 preferences-default-search-text = Noklusējuma meklēšanas teksts
 preferences-default-search-text-example = piem., „deck:current”
 preferences-theme = Motīvs
+preferences-theme-follow-system = Sekot sistēmai
+preferences-theme-light = Gaišais
+preferences-theme-dark = Tumšais
+preferences-v3-scheduler = „V3” plānotājs
+preferences-updates = Atjauninājumi
+preferences-check-for-updates = Pārbaudīt, vai nav programmu atjauninājumu
+preferences-check-for-addon-updates = Pārbaudīt, vai nav papildinājumu atjauninājumu
+preferences-ignore-accents-in-search = Meklēšanā ignorēt diakritiskās zīmes (lēnāk)
 preferences-backup-explanation =
-    Anki laiku pa laikam veic krājuma rezerves kopēšanu. Pēc tam, kad rezerves kopijas ir vecākas nekā 2 dienas,
-    Anki sāks noņemt dažas no tām, lai atbrīvotu vietu diskā.
+    „Anki” regulāri veido kolekcijas rezerves kopijas. Kad tās ir vecākas par 2
+    dienām, „Anki” sāks daļu no tām dzēst, lai atbrīvotu vietu diskā.
+preferences-daily-backups = Saglabājamo dienas rezerves kopiju skaits:
+preferences-weekly-backups = Saglabājamo nedēļas rezerves kopiju skaits:
+preferences-monthly-backups = Saglabājamo mēneša rezerves kopiju skaits:
+preferences-minutes-between-backups = Minūtes starp automātiskajām rezerves kopijām:
 preferences-import-export = Ievietot/Izgūt
 
 ## URL scheme related
