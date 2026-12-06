@@ -2,13 +2,53 @@
 statistics-due-date = Termiņš
 # The count of cards waiting to be reviewed
 statistics-due-count = Jāatkārto
+# Shown in the Due column of the Browse screen when the card is a new card
+statistics-due-for-new-card = Jauna nr.{ $number }
 
 ## eg 16.8s (3.6 cards/minute)
 
+statistics-cards-per-min = { $cards-per-minute } kartiņas minūtē
+statistics-average-answer-time = { $average-seconds } sek. ({ statistics-cards-per-min })
 
 ## A span of time studying took place in, for example
 ## "(studied 30 cards) in 3 minutes"
 
+statistics-in-time-span-seconds =
+    { $amount ->
+        [zero] { $amount } sekundēs
+        [one] { $amount } sekundē
+       *[other] { $amount } sekundēs
+    }
+statistics-in-time-span-minutes =
+    { $amount ->
+        [zero] { $amount } minūtēs
+        [one] { $amount } minūtē
+       *[other] { $amount } minūtēs
+    }
+statistics-in-time-span-hours =
+    { $amount ->
+        [zero] { $amount } minūtēs
+        [one] { $amount } minūtē
+       *[other] { $amount } minūtēs
+    }
+statistics-in-time-span-days =
+    { $amount ->
+        [zero] { $amount } dienās
+        [one] { $amount } dienā
+       *[other] { $amount } dienās
+    }
+statistics-in-time-span-months =
+    { $amount ->
+        [zero] { $amount } menešos
+        [one] { $amount } menesī
+       *[other] { $amount } menešos
+    }
+statistics-in-time-span-years =
+    { $amount ->
+        [zero] { $amount } gados
+        [one] { $amount } gadā
+       *[other] { $amount } gados
+    }
 
 ##
 
