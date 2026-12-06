@@ -1,4 +1,11 @@
 profiles-anki-could-not-read-your-profile = „Anki” nevarēja nolasīt profila datus. Logu izmēri un sinhronizēšanas pieteikšanās dati nav saglabājušies.
-profiles-anki-could-not-rename-your-profile = Anki nevarēja pārdēvēt Tavu profilu, jo Anki nevarēja pārdēvēt diskā esošo profila mapi. Lūgums nodrošināt, ka ir tiesības rakstīt Dokumenti/Anki un neviena cita programma nepiekļūst profila mapēm, tad jāmēģina vēlreiz.
-profiles-please-remove-the-folder-and = Lūgums noņemt mapi { $val } un mēģināt vēlreiz.
+profiles-anki-could-not-rename-your-profile = „Anki” nevarēja pārdēvēt profilu, jo neizdevās pārdēvēt profila mapi diskā. Lūdzu, pārliecinieties, ka Jums ir atļauja veikt ierakstus mapē „Documents/Anki” un citas programmas neizmanto Jūsu profila mapes, pēc tam mēģiniet vēlreiz.
+profiles-folder-already-exists = Mape jau pāstāv.
+profiles-open = Atvērt
+profiles-open-backup = Atvērt rezerves kopiju…
+profiles-please-remove-the-folder-and = Lūdzu, dzēsiet mapi „{ $val }” un mēģiniet vēlreiz.
+profiles-profile-corrupt = Profils ir bojāts
+profiles-profiles = Profili
+profiles-quit = Aizvērt
+profiles-user-1 = 1. lietotājs
 profiles-backup-creation-failed = Rezerves kopijas izveidošana neizdevās: { $reason }
