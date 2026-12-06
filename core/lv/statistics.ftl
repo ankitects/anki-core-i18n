@@ -49,6 +49,37 @@ statistics-in-time-span-years =
         [one] { $amount } gadā
        *[other] { $amount } gados
     }
+# Shown at the bottom of the deck list, and in the statistics screen.
+# eg "Studied 3 cards in 13 seconds today (4.33s/card)."
+# The { statistics-in-time-span-seconds } part should be pasted in from the English
+# version unmodified.
+statistics-studied-today =
+    { $unit ->
+        [seconds]
+            Šodien apgūtas { statistics-cards }
+            { statistics-in-time-span-seconds }
+            ({ $secs-per-card } sek. uz kartiņu)
+        [minutes]
+            Šodien apgūtas { statistics-cards }
+            { statistics-in-time-span-minutes }
+            ({ $secs-per-card } sek. uz kartiņu)
+        [hours]
+            Šodien apgūtas { statistics-cards }
+            { statistics-in-time-span-hours }
+            ({ $secs-per-card } sek. uz kartiņu)
+        [days]
+            Šodien apgūtas { statistics-cards }
+            { statistics-in-time-span-days }
+            ({ $secs-per-card } sek. uz kartiņu)
+        [months]
+            Šodien apgūtas { statistics-cards }
+            { statistics-in-time-span-months }
+            ({ $secs-per-card } sek. uz kartiņu)
+       *[years]
+            Šodien apgūtas { statistics-cards }
+            { statistics-in-time-span-years }
+            ({ $secs-per-card } sek. uz kartiņu)
+    }
 
 ##
 
