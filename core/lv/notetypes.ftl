@@ -1,15 +1,27 @@
+notetypes-notetype = Piezīmju veids
+notetypes-choose-note-type = Izvēlieties piezīmju veidu
+notetypes-change-note-type-ctrlandn = Mainīt piezīmju veidu (Ctrl+N/⌘+N)
+
 ## Default field names in newly created note types
 
-notetypes-add-reverse-field = Pievienot apvērsto
+notetypes-front-field = Priekšpuse
+notetypes-back-field = Aizmugure
+notetypes-add-reverse-field = Pievienot apgriezto kartiņu
+notetypes-text-field = Teksts
+notetypes-back-extra-field = Aizmugures papildlauciņš
 
 ## Default note type names
 
-notetypes-basic-reversed-name = Pamata (un apvērstā kartīte)
-notetypes-basic-optional-reversed-name = Pamata (izvēles apvērstā kartīte)
-notetypes-cloze-name = Aizpilde
+notetypes-basic-name = Vienkāršais
+notetypes-basic-reversed-name = Vienkāršais (ar apgriezto kartiņu)
+notetypes-basic-optional-reversed-name = Vienkāršais (ar iespējamu apgriezto kartiņu)
+notetypes-basic-type-answer-name = Vienkāršais (ar atbildes ievadīšanu)
+notetypes-cloze-name = Aizklātais teksts
 
 ## Default card template names
 
+notetypes-card-1-name = 1. kartiņa
+notetypes-card-2-name = 2. kartiņa
 notetypes-delete-this-note-type-and-all = Izdzēst šo piezīmju viedu un visas tā kartītes?
 notetypes-delete-this-unused-note-type = Izdzēst šo neizmantoto piezīmju veidu?
 
