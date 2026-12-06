@@ -3,6 +3,12 @@
 ## represent the card will be due in 4 days, "3m" for 3 minutes, and
 ## "5mo" for 5 months.
 
+scheduling-answer-button-time-seconds = { $amount } sek.
+scheduling-answer-button-time-minutes = { $amount } min
+scheduling-answer-button-time-hours = { $amount } st.
+scheduling-answer-button-time-days = { $amount } d.
+scheduling-answer-button-time-months = { $amount } mēn.
+scheduling-answer-button-time-years = { $amount } g.
 
 ## A span of time, such as the delay until a card is shown again, the
 ## amount of time taken to answer a card, and so on. It is used by itself,
@@ -48,6 +54,35 @@ scheduling-time-span-years =
 
 ## Shown in the "Congratulations!" message after study finishes.
 
+# eg "The next learning card will be ready in 5 minutes."
+scheduling-next-learn-due =
+    { $unit ->
+        [seconds]
+            { $amount ->
+                [zero] Nākamā apgūstamā kartiņa būs gatava pēc { $amount } sekundēm.
+                [one] Nākamā apgūstamā kartiņa būs gatava pēc { $amount } sekundes.
+               *[other] Nākamā apgūstamā kartiņa būs gatava pēc { $amount } sekundēm.
+            }
+        [minutes]
+            { $amount ->
+                [zero] Nākamā apgūstamā kartiņa būs gatava pēc { $amount } minūtēm.
+                [one] Nākamā apgūstamā kartiņa būs gatava pēc { $amount } minūtes.
+               *[other] Nākamā apgūstamā kartiņa būs gatava pēc { $amount } minūtēm.
+            }
+       *[hours]
+            { $amount ->
+                [zero] Nākamā apgūstamā kartiņa būs gatava pēc { $amount } stundām.
+                [one] Nākamā apgūstamā kartiņa būs gatava pēc { $amount } stundas.
+               *[other] Nākamā apgūstamā kartiņa būs gatava pēc { $amount } stundām.
+            }
+    }
+scheduling-learn-remaining =
+    { $remaining ->
+        [zero] Vēlāk šodien būs atkārtojamas { $remaining } apgūstamās kartiņas.
+        [one] Vēlāk šodien būs atkārtojamas { $remaining } apgūstama kartiņa.
+       *[other] Vēlāk šodien būs atkārtojamas { $remaining } apgūstamās kartiņas.
+    }
+scheduling-congratulations-finished = Apsveicam! Pagaidām esat pabeidzis šo kavu.
 
 ## Scheduler upgrade
 
