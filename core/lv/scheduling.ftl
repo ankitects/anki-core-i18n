@@ -83,9 +83,24 @@ scheduling-learn-remaining =
        *[other] Vēlāk šodien būs atkārtojamas { $remaining } apgūstamās kartiņas.
     }
 scheduling-congratulations-finished = Apsveicam! Pagaidām esat pabeidzis šo kavu.
+scheduling-today-review-limit-reached = Šodienas atkārtojumu limits ir sasniegts, bet joprojām ir kartiņas, kuras jāatkārto. Lai optimizētu atmiņu, apsveriet iespēju palielināt dienas limitu iestatījumos.
+scheduling-today-new-limit-reached =
+    Ir pieejamas vēl jaunas kartiņas, taču dienas limits ir sasniegts. Limitu varat
+    palielināt iestatījumos, bet, lūdzu, ņemiet vērā, ka, jo vairāk jaunu kartiņu
+    ieviesīsiet, jo lielāka būs īstermiņa atkārtojumu slodze.
+scheduling-buried-cards-found = Viena vai vairākas kartiņas tika apraktas un tiks parādītas rīt. Ja vēlaties tās tagad redzēt, varat „{ $unburyThem }”.
+# used in scheduling-buried-cards-found
+# "... you can unbury them if you wish to see..."
+scheduling-unbury-them = atrakt tās
+scheduling-how-to-custom-study = Ja vēlaties mācīties ārpus parastā plāna, varat izmantot „{ $customStudy }” iespēju.
+# used in scheduling-how-to-custom-study
+# "... you can use the custom study feature."
+scheduling-custom-study = pielāgotā mācīšanās
 
 ## Scheduler upgrade
 
+scheduling-update-soon = „Anki” 2.1 versijā ir ieviests jauns plānotājs, kas novērš vairākas problēmas, kādas bija iepriekšējās „Anki” versijās. Ieteicams pāriet uz to.
+scheduling-update-done = Plānotājs veiksmīgi atjaunināts.
 scheduling-update-required =
     Krājumu ir nepieciešams jaunināt V2 plānotājam.
     Lūgums pirms turpināšanas atlasīt { scheduling-update-more-info-button }.
