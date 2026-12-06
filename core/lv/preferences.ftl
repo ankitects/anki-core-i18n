@@ -28,7 +28,14 @@ preferences-some-settings-will-take-effect-after = Daži iestatījumi stāsies s
 preferences-tab-synchronisation = Sinhronizācija
 preferences-synchronize-audio-and-images-too = Sinhronizēt arī attēlus un audio
 preferences-login-successful-sync-now = Pieteikšanās izdevās. Vai vēlaties saglabāt iestatījumus un sinhronizēt tagad?
+preferences-timebox-time-limit = Laika ierobežojums
 preferences-user-interface-size = Lietotāja saskarnes izmērs
+preferences-when-adding-default-to-current-deck = Pievienojot, pēc noklusējuma izmantot pašreizējo kavu
+preferences-you-can-restore-backups-via-fileswitch = Rezerves kopijas varat atjaunot sadaļā „Fails” > „Mainīt profilu”.
+preferences-legacy-timezone-handling = Mantotā laika joslu apstrāde (ar kļūdām, bet nepieciešama „AnkiDroid” ≤ 2.14)
+preferences-default-search-text = Noklusējuma meklēšanas teksts
+preferences-default-search-text-example = piem., „deck:current”
+preferences-theme = Motīvs
 preferences-backup-explanation =
     Anki laiku pa laikam veic krājuma rezerves kopēšanu. Pēc tam, kad rezerves kopijas ir vecākas nekā 2 dienas,
     Anki sāks noņemt dažas no tām, lai atbrīvotu vietu diskā.
