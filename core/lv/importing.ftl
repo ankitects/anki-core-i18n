@@ -68,9 +68,9 @@ importing-pipe = Stabiņš
 # $count is intended to be a large number (1000 and above)
 importing-preview-truncated =
     { $count ->
-        [zero] Tiek parādītas tikai pirmās { $count } kolonnas. Ja tas nešķiet pareizi, mēģiniet nomainīt lauciņu atdalītāju.
-        [one] Tiek parādīta tikai pirmā { $count } kolonna. Ja tas nešķiet pareizi, mēģiniet nomainīt lauciņu atdalītāju.
-       *[other] Tiek parādītas tikai pirmās { $count } kolonnas. Ja tas nešķiet pareizi, mēģiniet nomainīt lauciņu atdalītāju.
+        [zero] Tiek rādītas tikai pirmās { $count } kolonnas. Ja tas šķiet nepareizi, pamēģiniet mainīt lauciņu atdalītāju.
+        [one] Tiek rādīta tikai pirmā { $count } kolonna. Ja tas šķiet nepareizi, pamēģiniet mainīt lauciņu atdalītāju.
+       *[other] Tiek rādītas tikai pirmās { $count } kolonnas. Ja tas šķiet nepareizi, pamēģiniet mainīt lauciņu atdalītāju.
     }
 importing-rows-had-num1d-fields-expected-num2d = „{ $row }” saturēja { $found } lauciņi, lai gan bija gaidīti { $expected }
 importing-selected-file-was-not-in-utf8 = Izvēlētais fails nav „UTF-8” formātā. Lūdzu, skatiet rokasgrāmatas importēšanas sadaļu.
@@ -234,8 +234,22 @@ importing-notetype-help =
     Ar kartēšanas rīku varat izvēlēties, kuri faila lauciņi atbilst kuriem piezīmes
     veida lauciņiem.
 importing-deck-help = Importētās kartiņas tiks ievietotas šajā kavā.
+importing-existing-notes-help =
+    Ko darīt, ja importētā piezīme sakrīt ar kādu jau esošu piezīmi.
+    
+    - „{ importing-update }”: atjaunināt esošo piezīmi.
+    - „{ importing-preserve }”: nedarīt neko.
+    - „{ importing-duplicate }”: izveidot jaunu piezīmi.
+importing-match-scope-help = Tiks pārbaudītas tikai tās esošās piezīmes, kurām ir tāds pats piezīmes veids. To var papildus ierobežot tikai līdz piezīmēm ar kartiņām tajā pašā kavā.
+importing-tag-all-notes-help = Šīs birkas tiks pievienotas gan jaunimportētajām, gan atjauninātajām piezīmēm.
+importing-tag-updated-notes-help = Šīs birkas tiks pievienotas visām atjauninātajām piezīmēm.
+importing-overview = Pārskats
 
 ## NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 
 importing-importing-collection = Ievieto krājumu...
-importing-supermemo-xml-export-xml = Supermemo XML izgūšana (*.xml)
+importing-unable-to-import-filename = ...
+importing-notes-that-could-not-be-imported = ...
+importing-added = Pievienota...
+importing-pauker-18-lesson-paugz = ...
+importing-supermemo-xml-export-xml = Supermemo XML izgūšana (*.xml)...
