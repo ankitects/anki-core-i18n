@@ -51,10 +51,55 @@ preferences-daily-backups = Saglabājamo dienas rezerves kopiju skaits:
 preferences-weekly-backups = Saglabājamo nedēļas rezerves kopiju skaits:
 preferences-monthly-backups = Saglabājamo mēneša rezerves kopiju skaits:
 preferences-minutes-between-backups = Minūtes starp automātiskajām rezerves kopijām:
-preferences-import-export = Ievietot/Izgūt
+preferences-reduce-motion = Mazināt kustības
+preferences-reduce-motion-tooltip = Atspējot dažādas saskarnes animācijas un pārejas
+preferences-custom-sync-url = Pašmitināts sinhronizēšanas serveris
+preferences-custom-sync-url-disclaimer = Pieredzējušiem lietotājiem: lūdzu, skatiet rokasgrāmatu
+preferences-hide-top-bar-during-review = Atkārtošanas laikā slēpt augšējo joslu
+preferences-hide-bottom-bar-during-review = Atkārtošanas laikā slēpt apakšējo joslu
+preferences-always = Vienmēr
+preferences-full-screen-only = Tikai pilnekrāna režīmā
+preferences-appearance = Izskats
+preferences-general = Vispārīgi
+preferences-style = Noformējums
+preferences-review = Atkārtošana
+preferences-answer-keys = Atbilžu taustiņi
+preferences-distractions = Traucēkļi
+preferences-minimalist-mode = Minimālistiskais režīms
+preferences-minimalist-mode-tooltip = Padarīt saskarni kompaktāku un vienkāršāku
+preferences-editing = Rediģēšana
+preferences-browsing = Pārlūkošana
+preferences-default-deck = Noklusējuma kava
+preferences-account = „AnkiWeb” konts
+preferences-note = Piezīme
+preferences-scheduler = Plānotājs
+preferences-user-interface = Saskarne
+preferences-import-export = Importēt/Eksportēt
+preferences-network-timeout = Tīkla noildze
+preferences-reset-window-sizes = Atiestatīt logu izmērus
+preferences-reset-window-sizes-complete = Atiestatīti logu izmēri un novietojumi
+preferences-shortcut-placeholder = Ievadiet neizmantotu īsinājumtaustiņu vai atstājiet tukšu, lai atspējotu.
+preferences-third-party-services = Ārējie pakalpojumi
+preferences-ankihub-not-logged-in = Pašlaik neesat pieteicies pakalpojumā „AnkiHub”.
+preferences-ankiweb-intro = „AnkiWeb” ir bezmaksas pakalpojums, kas ļauj sinhronizēt kartiņu datus visās Jūsu ierīcēs un sniedz iespēju atgūt datus, ja kāda ierīce salūzt vai pazūd.
+preferences-ankihub-intro = „AnkiHub” piedāvā kopīgu kavu rediģēšanu un papildu rīkus mācībām. Lai piekļūtu noteiktām iespējām, nepieciešams maksas abonements.
+preferences-third-party-description = Ārējie pakalpojumi nav saistīti ar „Anki” un „Anki” tos neapstiprina. Šo pakalpojumu izmantošanai var būt nepieciešama samaksa.
+preferences-experimental-features-tab = Eksperimentālās iespējas
 
 ## URL scheme related
 
+preferences-url-schemes = Tīmekļa adrešu shēmas
+preferences-url-scheme-prompt = Atļautās tīmekļa adrešu shēmas (atdalītas ar atstarpi):
+preferences-url-scheme-warning =
+    Bloķēts mēģinājums atvērt „{ $link }”, kas var radīt drošības risku.
+    
+    Ja uzticaties kavas autoram un vēlaties turpināt, varat pievienot „{ $scheme }” atļauto tīmekļa adrešu shēmu sarakstam.
+preferences-url-scheme-allow-once = Atļaut vienreiz
+preferences-url-scheme-always-allow = Vienmēr atļaut
 
 ## NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 
+preferences-basic = ...
+preferences-reviewer = ...
+preferences-media = ...
+preferences-not-logged-in = ...
