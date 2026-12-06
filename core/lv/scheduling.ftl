@@ -101,14 +101,33 @@ scheduling-custom-study = pielāgotā mācīšanās
 
 scheduling-update-soon = „Anki” 2.1 versijā ir ieviests jauns plānotājs, kas novērš vairākas problēmas, kādas bija iepriekšējās „Anki” versijās. Ieteicams pāriet uz to.
 scheduling-update-done = Plānotājs veiksmīgi atjaunināts.
+scheduling-update-button = Atjauninat
+scheduling-update-later-button = Vēlāk
+scheduling-update-more-info-button = Uzzināt vairāk
 scheduling-update-required =
-    Krājumu ir nepieciešams jaunināt V2 plānotājam.
-    Lūgums pirms turpināšanas atlasīt { scheduling-update-more-info-button }.
+    Krājumu ir nepieciešams jaunināt uz „V2” plānotāju.
+    Pirms turpināšanas, lūdzu, noklikšķiniet uz „{ scheduling-update-more-info-button }”.
 
 ## Other scheduling strings
 
-scheduling-lapses = Misēkļi
-scheduling-lapses2 = misēkļi
+scheduling-always-include-question-side-when-replaying = Vienmēr iekļaut jautājuma pusi, atkārtoti atskaņojot audio
+scheduling-at-least-one-step-is-required = Ir nepieciešams vismaz viens solis
+scheduling-automatically-play-audio = Automātiski atskaņot audio
+scheduling-bury-related-new-cards-until-the = Saistītās jaunās kartiņas aprakt līdz nākamajai dienai
+scheduling-bury-related-reviews-until-the-next = Aprakt saistītos atkārtojumus līdz nākamajai dienai
+scheduling-days = dienas
+scheduling-description = Apraksts
+scheduling-easy-bonus = Vieglo kartiņu bonuss
+scheduling-easy-interval = Vieglo kartiņu intervāls
+scheduling-end = (beigas)
+scheduling-general = Vispārīgi
+scheduling-graduating-interval = Apguves pabeigšanas intervāls
+scheduling-hard-interval = Grūto kartiņu intervāls
+scheduling-ignore-answer-times-longer-than = Ignorēt atbildes laikus, kas ilgāki par
+scheduling-interval-modifier = Intervāla reizinātājs
+scheduling-lapses = Kļūdas
+scheduling-lapses2 = kļūdas
+scheduling-learning = Mācīšanās
 scheduling-leech-action = Izsūcošo kartīšu darbība
 scheduling-leech-threshold = Izsūcošo kartīšu slieksnis
 scheduling-reset-counts = Atiestatīt atkārtojumu un misēkļu skaitu
