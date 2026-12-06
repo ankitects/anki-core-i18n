@@ -4,8 +4,8 @@
 ## It's ok to change quotes outside of backticks however, eg:
 ## "`{ $context }`" => 「`{ $context }`」
 
-search-invalid-search = Nederīga meklēšana: { $reason }
-search-misplaced-and = tika atrasts `and`, bet tas nesavieno divas meklēšanas vārdkopas. Ja ir vēlēšanās meklēt pašu vārdu, tas ir jāievieto divkāršajās pēdiņās: `"and"`.
+search-invalid-search = Nederīga meklēšana: „{ $reason }”
+search-misplaced-and = Atrasts „and”, bet tas nesavieno divus meklēšanas terminus. Ja vēlaties meklēt pašu vārdu, ievietojiet to dubultpēdiņās: "and".
 search-misplaced-or = tika atrasts `or`, bet tas nesavieno divas meklēšanas vārdkopas. Ja ir vēlēšanās meklēt pašu vārdu, tas ir jāievieto divkāršajās pēdiņās: `"or"`.
 # Here, the ellipsis "..." may be localised.
 search-empty-group = tika atrasta kopa `(...)`, bet starp iekavām nav nekā, ko meklēt. Ja ir vēlēšanās meklēt burtiskas iekavas, tās ir jāievieto divkāršajās pēdiņās: `"()"`.

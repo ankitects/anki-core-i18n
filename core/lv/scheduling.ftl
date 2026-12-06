@@ -158,3 +158,38 @@ scheduling-steps-in-minutes = Mācību soļi (minūtēs)
 scheduling-steps-must-be-numbers = Mācību soļi var būt tikai skaitļi.
 scheduling-tag-only = Tikai pievienot birku
 scheduling-the-default-configuration-cant-be-removed = Noklusējuma iestatījumu grupa nevar tikt dzēsta.
+scheduling-your-changes-will-affect-multiple-decks = Jūsu izmaiņas ietekmēs vairākas kavas. Ja vēlaties mainīt tikai pašreizējo kavu, lūdzu, vispirms pievienojiet jaunu iestatījumu grupu.
+scheduling-deck-updated =
+    { $count ->
+        [zero] Atjauninātas { $count } kavas.
+        [one] Atjaunināta { $count } kava.
+       *[other] Atjauninātas { $count } kavas.
+    }
+scheduling-set-due-date-prompt =
+    { $cards ->
+        [zero] Pēc cik dienām rādīt kartiņas?
+        [one] Pēc cik dienām rādīt kartiņu?
+       *[other] Pēc cik dienām rādīt kartiņas?
+    }
+scheduling-set-due-date-prompt-hint =
+    0 = šodien
+    1! = rīt + maina intervālu uz 1
+    3–7 = nejauša izvēle starp 3 un 7 dienām
+scheduling-set-due-date-done =
+    { $cards ->
+        [zero] Iestatīts termiņš { $cards } kartiņām.
+        [one] Iestatīts termiņš { $cards } kartiņai.
+       *[other] Iestatīts termiņš { $cards } kartiņām.
+    }
+scheduling-graded-cards-done =
+    { $cards ->
+        [zero] Novērtētas { $cards } kartiņas.
+        [one] Novērtēta { $cards } kartiņa.
+       *[other] Novērtētas { $cards } kartiņas.
+    }
+scheduling-forgot-cards =
+    { $cards ->
+        [zero] Atiestatītas { $cards } kartiņas.
+        [one] Atiestatīta { $cards } kartiņa.
+       *[other] Atiestatītas { $cards } kartiņas.
+    }
