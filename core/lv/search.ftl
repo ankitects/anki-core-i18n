@@ -16,17 +16,22 @@ search-unclosed-quote = Atrasta atverošā dubultpēdiņa ", bet tai nesekoja ai
 search-missing-key = Atrasts kols „:”, bet pirms tā nebija atslēgvārda. Ja vēlaties meklēt pašu kolu „:”, ielieciet pirms tā pretējo slīpsvītru: \:.
 search-unknown-escape = Aizbēgšanas secība „{ $val }” nav definēta. Ja vēlaties meklēt pašu pretējo slīpsvītru „\”, ielieciet pirms tās vēl vienu: „\\”.
 search-invalid-argument = „{ $term }” tika norādīts nederīgs arguments „{ $argument }”.
-search-invalid-flag-2 = aiz `flag:` ir jābūt derīgam karoga skaitlim: `1` (sarkans), `2` (oranžs), `3` (zaļš), `4` (zils), `5` (rozā), `6` (tirkīza), `7` (violets) vai `0` (nav karoga).
-search-invalid-prop-operator = aiz `prop:{ $val }` ir jābūt kādam no šiem salīdzinātājiem: `=`, `!=`, `<`, `>`, `<=` vai `>=`.
-search-invalid-other = lūgums pārbaudīt, vai nav rakstības kļūdu.
+search-invalid-flag-2 = Aiz „flag:” ir jābūt derīgam karodziņa numuram: „1” (sarkans), „2” (oranžs), „3” (zaļš), „4” (zils), „5” (rozā), „6” (tirkīza), „7” (violets) vai „0” (bez karodziņa).
+search-invalid-prop-operator = Aiz „prop:{ $val }” ir jābūt vienam no šiem salīdzināšanas operatoriem: „=”, „!=”, „<”, „>”, „<=” vai „>=”.
+search-invalid-other = lūdzu, pārbaudiet, vai nav pareizrakstības kļūdu.
 
 ## eg. expected a number in "due>5x", but found "5x"
 
+search-invalid-number = „{ $context }” bija jābūt skaitlim, bet tā vietā bija „{ $provided }”.
+search-invalid-whole-number = „{ $context }” bija jābūt veselam skaitlim, bet tā vietā bija „{ $provided }”.
+search-invalid-positive-whole-number = „{ $context }” bija jābūt pozitīvam veselam skaitlim, bet tā vietā bija „{ $provided }”.
+search-invalid-negative-whole-number = „{ $context }” bija jābūt veselam skaitlim, kas mazāks vai vienāds ar „0”, bet tā vietā bija „{ $provided }”.
+search-invalid-answer-button = „{ $context }” bija jābūt atbildes pogai no 1 līdz 4, bet tā vietā bija „{ $provided }”.
 
 ## Column labels in browse screen
 
-search-note-modified = Piezīme mainīta
-search-card-modified = Karte mainīta
+search-note-modified = Piezīme ir izmainīta
+search-card-modified = Kartiņa ir izmainīta
 
 ##
 

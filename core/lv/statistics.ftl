@@ -1,3 +1,8 @@
+# The date a card will be ready to review
+statistics-due-date = Termiņš
+# The count of cards waiting to be reviewed
+statistics-due-count = Jāatkārto
+
 ## eg 16.8s (3.6 cards/minute)
 
 
@@ -12,9 +17,9 @@ statistics-today-again-count = Vēlreiz skaits:
 statistics-counts-suspended-cards = Atliktas
 statistics-counts-separate-suspended-buried-cards = Atdalīt atliktās/paslēptās kartītes
 
-## True Retention represents your actual retention rate from past reviews, in
-## comparison to the "desired retention" parameter of FSRS, which forecasts
-## future retention. True Retention is the percentage of all reviewed cards
+## Retention represents your actual retention from past reviews, in
+## comparison to the "desired retention" setting of FSRS, which forecasts
+## future retention. Retention is the percentage of all reviewed cards
 ## that were marked as "Hard," "Good," or "Easy" within a specific time period.
 ##
 ## Most of these strings are used as column / row headings in a table.
