@@ -83,10 +83,46 @@ statistics-studied-today =
 
 ##
 
+statistics-cards =
+    { $cards ->
+        [zero] { $cards } kartiņas
+        [one] { $cards } kartiņa
+       *[other] { $cards } kartiņas
+    }
+statistics-notes =
+    { $notes ->
+        [zero] { $notes } piezīmes
+        [one] { $notes } piezīme
+       *[other] { $notes } piezīmes
+    }
+# a count of how many cards have been answered, eg "Total: 34 reviews"
+statistics-reviews =
+    { $reviews ->
+        [zero] { $reviews } atkārtojumi
+        [one] { $reviews } atkārtojums
+       *[other] { $reviews } atkārtojumi
+    }
+# This fragment of the tooltip in the FSRS simulation
+# diagram (Deck options -> FSRS) shows the total number of
+# cards that can be recalled or retrieved on a specific date.
+statistics-memorized = Iegaumētas { $memorized } kartiņas
 statistics-today-title = Šodien
-statistics-today-again-count = Vēlreiz skaits:
-statistics-counts-suspended-cards = Atliktas
-statistics-counts-separate-suspended-buried-cards = Atdalīt atliktās/paslēptās kartītes
+statistics-today-again-count = „Atkal” skaits:
+statistics-today-type-counts = Mācīšanās: { $learnCount }, Atkārtojumi: { $reviewCount }, Aizmirstās: { $relearnCount }, Filtrētas: { $filteredCount }
+statistics-today-no-cards = Šodien nav apgūta neviena kartiņa.
+statistics-today-no-mature-cards = Šodien nav apgūta neviena nobriedusi kartiņa.
+statistics-today-correct-mature = Pareizo atbilžu īpatsvars uz nobriedušām kartiņām: { $correct }/{ $total } ({ $percent }%)
+statistics-counts-total-cards = Kopā
+statistics-counts-new-cards = Jaunās
+statistics-counts-young-cards = Nenobriedušās
+statistics-counts-mature-cards = Nobriedušās
+statistics-counts-suspended-cards = Aizturētās
+statistics-counts-buried-cards = Apraktās
+statistics-counts-filtered-cards = Filtrētās
+statistics-counts-learning-cards = Apgūstamās
+statistics-counts-relearning-cards = Aizmirstās
+statistics-counts-title = Kartiņu skaits
+statistics-counts-separate-suspended-buried-cards = Atdalīt aizturētās/apraktās kartiņas
 
 ## Retention represents your actual retention from past reviews, in
 ## comparison to the "desired retention" setting of FSRS, which forecasts
@@ -101,11 +137,40 @@ statistics-counts-separate-suspended-buried-cards = Atdalīt atliktās/paslēpt�
 ## N.B. Stats cards may be very small on mobile devices and when the Stats
 ##      window is certain sizes.
 
-statistics-true-retention-fail = Atteice
+statistics-true-retention-title = Noturība
+statistics-true-retention-subtitle = Kartiņu sekmība (intervāls ≥ 1 diena).
+statistics-true-retention-tooltip = Ja izmantojat „FSRS”, noturībai vajadzētu būt tuvai vēlamajai. Lūdzu, ņemiet vērā, ka vienas dienas dati ir svārstīgi, tāpēc labāk apskatīt mēneša datus.
+statistics-true-retention-range = Diapazons
+statistics-true-retention-pass = Sekmīgi
+statistics-true-retention-fail = Nesekmīgi
+# This will usually be the same as statistics-counts-total-cards
+statistics-true-retention-total = Kopā
+statistics-true-retention-count = Skaits
+statistics-true-retention-retention = Noturība
+# This will usually be the same as statistics-counts-young-cards
+statistics-true-retention-young = Nenobriedušās
+# This will usually be the same as statistics-counts-mature-cards
+statistics-true-retention-mature = Nobriedušās
+statistics-true-retention-all = Visas
+statistics-true-retention-today = Šodien
+statistics-true-retention-yesterday = Vakar
+statistics-true-retention-week = Pagājušonedēļ
+statistics-true-retention-month = Pagājušomēnes
+statistics-true-retention-year = Pagājušogad
+statistics-true-retention-all-time = Visu laiku
+# If there are no reviews within a specific time period, the retention
+# percentage cannot be calculated and is displayed as "N/A."
+statistics-true-retention-not-applicable = Nav datu
 
 ##
 
-statistics-range-collection = krājums
+statistics-range-all-time = Viss
+statistics-range-1-year-history = pēdējos 12 mēnešos
+statistics-range-all-history = visa vēsture
+statistics-range-deck = kava
+statistics-range-collection = kolekcija
+statistics-range-search = Meklēt
+statistics-card-ease-title = Kartiņu vieglums
 statistics-intervals-subtitle = Aizkavē, līdz pārskatāmās kartītes tiek atkal parādītas.
 
 ## An amount of elapsed time, used in the graphs to show the amount of
