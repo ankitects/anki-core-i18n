@@ -36,26 +36,46 @@ sync-conflict-explanation =
     
     Kad visas ierīces būs sinhronizētas, turpmākās atkārtošanas un pievienotās kartiņas varēs apvienot automātiski.
 sync-conflict-explanation2 =
-    Ir nesaderība starp šajā ierīcē un AnkiWeb esošajām kavām. Jāizvēlas, kuru versiju paturēt:
+    Starp šīs ierīces un „AnkiWeb” kavām ir konflikts. Izvēlieties, kuru versiju paturēt:
     
-    - atlasīt **{ sync-download-from-ankiweb }**, lai aizvietotu šeit esošās kavas ar AnkiWeb versiju; tiks zaudētas jebkādas izmaiņas, kas tika veiktas šajā ierīcē pēc pēdējās sinhronizēšanas;
-    - atlasīt **{ sync-upload-to-ankiweb }**, lai pārrakstītu AnkiWeb versijas ar šajā ierīcē esošajām kavām un izdzēstu jebkādas AnkiWeb esošās izmaiņas.
+    - Atlasiet **{ sync-download-from-ankiweb }**, lai aizstātu šeit esošās kavas ar „AnkiWeb” versiju. Jūs zaudēsiet visas izmaiņas, ko veicāt šajā ierīcē kopš pēdējās sinhronizācijas.
+    - Atlasiet **{ sync-upload-to-ankiweb }**, lai pārrakstītu „AnkiWeb” versijas ar kavām no šīs ierīces un dzēstu visas izmaiņas „AnkiWeb”.
     
-    Tiklīdz nesaderība būs novērsta, sinhronizēšana darbosies kā ierasts.
+    Kad konflikts būs atrisināts, sinhronizācija darbosies kā parasti.
+sync-ankiweb-id-label = E-pasts:
+sync-password-label = Parole:
 sync-account-required =
     <h1>Nepieciešams konts</h1>
-    Ir nepieciešams bezmaksas konts, lai turētu savu krājumu vienādotu. Lūgums <a href="{ $link }">izveidot</a> kontu, tad zemāk ievadīt savu informāciju.
-sync-sanity-check-failed = Lūgums izmantot "Pārbaudīt datubāzi", tad sinhronizēt vēlreiz. Ja sarežģījumi turpinās, lūgums iestatījumu ekrānā veikt uzspiestu vienvirziena sinhronizēšanu.
+    Lai Jūsu kolekcija tiktu sinhronizēta, ir nepieciešams bezmaksas konts. Lūdzu, <a href="{ $link }">reģistrējieties</a> kontam un pēc tam ievadiet savu informāciju.
+sync-sanity-check-failed = Lūdzu, izmantojiet funkciju „Pārbaudīt datubāzi” un pēc tam sinhronizējiet vēlreiz. Ja problēmas turpinās, lūdzu, piespiedu kārtā veiciet vienvirziena sinhronizāciju iestatījumos.
+sync-clock-off = Neizdodas sinhronizēt – Jūsu pulkstenis nav iestatīts uz pareizo laiku.
 # “details” expands to a string such as “300.14 MB > 300.00 MB”
 sync-upload-too-large =
-    Krājuma datne ir pārāk liela, lai to nosūtītu AnkiWeb. Tās izmēru var
-    samazināt ar nevajadzīgo kavu noņemšanu (pēc izvēles pirms tam tās izgūstot)
-    un tad izmantot "Pārbaudīt datubāzi", lai samazinātu datnes lielumu. ({ $details })
-sync-ankihub-login-failed = Ar norādītajiem pieteikšanās datiem nevarēja pieteikties AnkiHub.
+    Kolekcijas fails ir pārāk liels, lai to nosūtītu uz „AnkiWeb”. Varat samazināt tā izmēru, noņemot visas nevēlamās kavas (piemēram, vispirms tās eksportējot) un pēc tam izmantojot funkciju „Pārbaudīt datubāzi”, lai samazinātu faila izmēru.
+    
+    { $details } (nesaspiests)
+sync-sign-in = Ieiet
+sync-ankihub-dialog-heading = „AnkiHub” pieteikšanās
+sync-ankihub-username-label = Lietotājvārds vai e-pasts:
+sync-ankihub-login-failed = Neizdodas pieslēgties „AnkiHub” ar ievadītajiem datiem.
+sync-ankihub-addon-installation = „AnkiHub” papildinājuma uzstādīšana
 
 ## Buttons
 
+sync-media-log-button = Multimēdiju vēsture
+sync-abort-button = Pārtraukt
+sync-download-from-ankiweb = Lejuplādēt no „AnkiWeb”
+sync-upload-to-ankiweb = Augšuplādēt uz „AnkiWeb”
+sync-cancel-button = Atcelt
 
 ## Normal sync progress
 
-sync-collection-complete = Krājuma vienādošana pabeigta.
+sync-downloading-from-ankiweb = Lejuplādē no „AnkiWeb”…
+sync-uploading-to-ankiweb = Augšuplādē uz „AnkiWeb”…
+sync-syncing = Sinhronizē…
+sync-checking = Pārbauda…
+sync-connecting = Savienojas…
+sync-added-updated-count = Pievienots/mainīts: { $up }↑ { $down }↓
+sync-log-in-button = Ieiet
+sync-log-out-button = Iziet
+sync-collection-complete = Kolekcijas sinhronizācija pabeigta.
