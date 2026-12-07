@@ -272,6 +272,10 @@ statistics-hours-reviews = 📊 { $reviews } atkārtojumi
 # the emoji depicts the graph displaying this number
 statistics-hours-correct-reviews = 📈 { $percent }% pareizi (no { $reviews })
 statistics-hours-title = Stundu sadalījums
+statistics-hours-subtitle = Atkārtojumu sekmība katrā dienas stundā.
+# shown when graph is empty
+statistics-no-data = NAV DATU
+statistics-calendar-title = Kalendārs
 
 ## An amount of elapsed time, used in the graphs to show the amount of
 ## time spent studying. For example, English would show "5s" for 5 seconds,
@@ -279,18 +283,65 @@ statistics-hours-title = Stundu sadalījums
 ##
 ## Please try to keep the text short, as longer text may get cut off.
 
-statistics-elapsed-time-seconds = { $amount } s
-statistics-elapsed-time-minutes = { $amount } m
-statistics-elapsed-time-hours = { $amount } h
-statistics-elapsed-time-days = { $amount } d
+statistics-elapsed-time-seconds = { $amount } sek.
+statistics-elapsed-time-minutes = { $amount } min
+statistics-elapsed-time-hours = { $amount } st.
+statistics-elapsed-time-days = { $amount } d.
 statistics-elapsed-time-months = { $amount } mēn.
-statistics-elapsed-time-years = { $amount } g
+statistics-elapsed-time-years = { $amount } g.
 
 ##
 
+statistics-average-for-days-studied = Vidēji par mācību dienām
+# This term is used in a variety of contexts to refers to the total amount of
+# items (e.g., cards, mature cards, etc) for a given period, rather than the
+# total of all existing items.
+statistics-total = Kopā
+statistics-days-studied = Mācību dienas
+statistics-average-answer-time-label = Vidējais atbildēšanas laiks
 statistics-average = Vidējais
+statistics-median-interval = Mediānas intervāls
+statistics-due-tomorrow = Rītdienai
+# This string, ‘Daily load,’ appears in the ‘Future due’ table and represents a
+# forecasted estimate of the number of cards expected to be reviewed daily in 
+# the future. Unlike the other strings in the table that display actual data 
+# derived from the current scheduling (e.g., ‘Average’, ‘Due tomorrow’),
+# ‘Daily load’ is a projection based on the given data.
+statistics-daily-load = Dienas slodze
+# eg 5 of 15 (33.3%)
+statistics-amount-of-total-with-percentage = { $amount }/{ $total } ({ $percent }%)
+statistics-average-over-period = Vidējais visā periodā
+statistics-reviews-per-day =
+    { $count ->
+        [zero] { $count } atkārtojumi dienā
+        [one] { $count } atkārtojums dienā
+       *[other] { $count } atkārtojumi dienā
+    }
+statistics-minutes-per-day =
+    { $count ->
+        [zero] { $count } minūtes dienā
+        [one] { $count } minūte dienā
+       *[other] { $count } minūtes dienā
+    }
+statistics-cards-per-day =
+    { $count ->
+        [zero] { $count } kartiņas dienā
+        [one] { $count } kartiņa dienā
+       *[other] { $count } kartiņas dienā
+    }
+statistics-median-ease = Mediānas viegluma pakāpe
+statistics-median-difficulty = Mediānas grūtības pakāpe
+statistics-average-retrievability = Vidējā atgūstamība
+statistics-estimated-total-knowledge = Aplēstais zināšanu apjoms
+statistics-save-pdf = Saglabāt kā „PDF”
+statistics-saved = Saglabāts.
+statistics-stats = statistika
 statistics-title = Statistika
 
 ## These strings are no longer used - you do not need to translate them if they
 ## are not already translated.
 
+statistics-average-stability = Vidējā stabilitāte
+statistics-average-interval = Vidējais intervāls
+statistics-average-ease = Vidējā viegluma pakāpe
+statistics-average-difficulty = Vidējā grūtības pakāpe

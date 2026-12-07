@@ -10,7 +10,7 @@ media-check-trash-count =
         [one] Atkritnes mape: { $count } datne, { $megs } MB
        *[other] Atkritnes mape: { $count } datnes, { $megs } MB
     }
-media-check-missing-count = Trūkst datņu: { $count }
+media-check-missing-count = Trūkst { $count } failu
 media-check-unused-count = Neizmantotas datnes: { $count }
 media-check-renamed-count = Pārdēvētas datnes: { $count }
 media-check-oversize-count = Virs 100 MB: { $count }
@@ -78,6 +78,6 @@ media-check-empty-trash = Iztukšot atkritni
 media-check-restore-trash = Atjaunot izdzēstās
 media-check-check-media-action = Pārbaudīt informācijas nesējus
 # a tag for notes with missing media files (must not contain whitespace)
-media-check-missing-media-tag = trūkst-informācijas-nesēji
+media-check-missing-media-tag = trūkstošā-multivide
 # add a tag to notes with missing media
-media-check-add-tag = Trūkst birkas
+media-check-add-tag = Trūkst birku
