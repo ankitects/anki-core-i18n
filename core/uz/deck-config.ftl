@@ -292,6 +292,9 @@ deck-config-which-deck = Qaysi dasta uçun parametrlarni körişni xohlaysiz?
 
 deck-config-updating-cards = Kartalar yangilanmoqda: { $current_cards_count }/{ $total_cards_count }...
 deck-config-invalid-parameters = Taqdim etilgan FSRS parametrlar yaroqsiz. Birlamçi parametrlardan foydalaniş uçun ularni böş qoldiring.
+deck-config-placeholder-parameters =
+    Birlamçi parametrlar
+    (FSRS sizning xotirangizga yaxşiroq moslaşişi uçun vaqti-vaqti bilan “{ deck-config-optimize-button }” tugmasini bosing.)
 deck-config-manual-parameter-edit-warning = Parametrlarni faqat “optimallaştiriş” tugmasi yordamida özgartiriş lozim. Ularni qölda tahrirlaş qat’iyan tavsiya etilmaydi.
 deck-config-not-enough-history = Bu amalni bajariş uçun takrorlaşlar tarixi yetarli emas.
 deck-config-must-have-400-reviews =
