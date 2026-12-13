@@ -49,6 +49,11 @@ editing-show-duplicates = Nusxalarni körsatiş
 editing-subscript = Satr osti
 editing-superscript = Satr usti
 editing-tags = Teglar
+editing-tag-count =
+    { $count ->
+        [one] { $count } ta teg
+       *[other] { $count } ta teg
+    }
 editing-tags-add = Teg qöşiş
 editing-tags-copy = Teglardan nusxa oliş
 editing-tags-remove = Teglarni olib taşlaş

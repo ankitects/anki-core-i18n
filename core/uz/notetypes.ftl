@@ -1,4 +1,6 @@
 notetypes-notetype = Qayd turi
+notetypes-choose-note-type = Qayd turini tanlaş
+notetypes-change-note-type-ctrlandn = Qayd turini özgartiriş (Ctrl+N)
 
 ## Default field names in newly created note types
 

@@ -40,7 +40,9 @@ preferences-theme-follow-system = Tizimga rioya qiliş
 preferences-theme-light = Yoruğ
 preferences-theme-dark = Qoronğu
 preferences-v3-scheduler = V3 rejalaştiruvçi
+preferences-updates = Yangilanişlar
 preferences-check-for-updates = Dastur yangilanişlarini tekşiriş
+preferences-check-for-addon-updates = Kengaytma yangilanişlarini tekşiriş
 preferences-ignore-accents-in-search = Qidiruvda diakritik belgilarni inobatga olmaslik (sekin işlaydi)
 preferences-backup-explanation =
     Anki vaqti-vaqti bilan kolleksiyangizni zaxiralab turadi. Zaxira nusxalari 2 kundan ortiq turgandan keyin,
@@ -82,6 +84,7 @@ preferences-ankihub-not-logged-in = Hozirda AnkiHubʼga kirmagansiz.
 preferences-ankiweb-intro = AnkiWeb bepul xizmat bölib, fleş-karta maʼlumotlarini qurilmalaringiz orasida sinxronlaş imkonini beradi. Qurilmangiz buzilsa yoki yöqolib qolsa, maʼlumotlarni qayta tiklaş imkonini beradi.
 preferences-ankihub-intro = AnkiHub boşqalar bilan birgalikda dasta tahrirlaş imkoniyati va qöşimça örganiş vositalarini taqdim etadi. Muayyan funksiyalarni işlatiş uçun pulli obuna talab qilinadi.
 preferences-third-party-description = Uçinçi tomon xizmatlari Anki bilan aloqasi yöq va Anki tomonidan qöllab-quvvatlanmagan. Uşbu xizmatlardan foydalaniş tölov talab qilişi mumkin.
+preferences-experimental-features-tab = Eksperimentlar
 
 ## URL scheme related
 
@@ -89,7 +92,7 @@ preferences-url-schemes = URL sxemalar
 preferences-url-scheme-prompt = Ruxsat etilgan URL sxemalar (böşliq bilan ajrating):
 preferences-url-scheme-warning =
     `{ $link }` ni oçişga uriniş bloklandi, bu xavfsizlik muammosi bölişi mumkin.
-
+    
     Agar siz dasta muallifiga işonsangiz va davom etişni istasangiz, `{ $scheme }` ni ruxsat etilgan URL sxemalaringizga qöşişingiz mumkin.
 preferences-url-scheme-allow-once = Bir martta ruxsat beriş
 preferences-url-scheme-always-allow = Har doim ruxsat beriş

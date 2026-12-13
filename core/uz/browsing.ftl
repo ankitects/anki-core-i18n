@@ -39,6 +39,22 @@ browsing-current-note-type = Joriy qayd turi:
 browsing-delete-notes = Qaydlarni öçiriş
 browsing-duplicate = nusxa
 browsing-ease = Osonlik
+# Button that clears the browse search
+browsing-empty-clear-search = Qidiruvni tozalaş
+# Title when the collection has no cards
+# $notes-mode is "yes" when browsing notes instead of cards
+browsing-empty-collection-title =
+    { $notes-mode ->
+        [yes] Hali qaydlar yöq
+       *[other] Hali kartalar yöq
+    }
+# Title when a valid search matches nothing
+# $notes-mode is "yes" when browsing notes instead of cards
+browsing-empty-no-match-title =
+    { $notes-mode ->
+        [yes] Uşbu qidiruv böyiça qaydlar topilmadi
+       *[other] Uşbu qidiruv böyiça kartalar topilmadi
+    }
 browsing-enter-tags-to-add = Qöşiş uçun teglarni kiriting:
 browsing-enter-tags-to-delete = Öçiriş uçun teglarni kiriting:
 browsing-filtered = (filtrlangan)
@@ -81,7 +97,14 @@ browsing-reposition = Örnini özgartiriş...
 browsing-reposition-new-cards = Yangi kartalar örnini özgartiriş
 browsing-reschedule = Qayta rejalaştiriş
 browsing-search-bar-hint = Kartalar/qaydlarni qidiriş (matn kiritib Enter bosing)
+browsing-search-facet-starters = Filtrlaş
 browsing-search-in = Quyidagida qidiriş:
+browsing-search-quick = Tez filtrlar
+browsing-search-quick-flagged = Bayroği bor
+browsing-search-quick-leeches = Yopişqoq kartalar
+browsing-search-suggestions = Tavsiyalar
+browsing-search-syntax-mode = Sintaksis rejimi
+browsing-search-text-match = “{ $query }” qidiriş
 browsing-search-within-formatting-slow = Formatlaş bilan qidiriş (sekin)
 browsing-select-deck = Dastani tanlaş
 browsing-selected-notes-only = Faqat tanlangan qaydlar
@@ -156,6 +179,20 @@ browsing-sidebar-due-today = Muddat
 browsing-sidebar-untagged = Tegi yöq
 browsing-sidebar-overdue = Muddati ötgan
 browsing-row-deleted = (öçirilgan)
+# Compact due text in browse card rows when a card is overdue or due today
+browsing-due-now = Hozir
+# Status chip label in browse card rows
+browsing-leech = Yopişqoq
+browsing-more-tags =
+    { $count ->
+        [one] yana { $count } ta teg
+       *[other] yana { $count } ta teg
+    }
+browsing-leech-lapses =
+    { $count ->
+        [one] Yopişqoq, { $count } ta unitiş
+       *[other] Yopişqoq, { $count } ta unitiş
+    }
 browsing-removed-unused-tags-count =
     { $count ->
         [one] { $count } ta işlatilmagan teg öçirildi.

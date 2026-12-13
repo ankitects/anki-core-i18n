@@ -74,7 +74,7 @@ deck-config-leech-threshold-tooltip = Takrorlaş kartasini yopişqoq sifatida be
 # See actions-suspend-card and scheduling-tag-only for the wording
 deck-config-leech-action-tooltip =
     `Faqat teg qöyiş`: qaydga 'leech' tegini qöşadi va qalqib çiquvçi xabar körsatadi.
-
+    
     `Kartani töxtatiş`: qaydga teg qöyişdan taşqari taşqari, kartani qölda töxtatişdan çiqarmaguningizça yaşiradi.
 
 ## Burying section
@@ -88,7 +88,7 @@ deck-config-bury-review-tooltip = Bitta qaydning boşqa `takrorlaş` kartalari k
 deck-config-bury-interday-learning-tooltip = Bitta qaydning boşqa, intervali 1 kundan ortiq bölgan, `örganiş` kartalari keyingi kunga qoldiriladimi.
 deck-config-bury-priority-tooltip =
     Anki kartalarni yiğganda, u birinçi navbatda kunlik kartalarini, söngra kunlararo kartalarini, söngra takrorlaş kartalarini va nihoyat yangi kartalarni töplaydi. Bu kömiş qanday işlaşiga taʼsir qiladi:
-
+    
     - Agar sizda barça kömiş parametrlari yoqilgan bölsa, uşbu röyxatda keladigan eng birinçi aloqador karta ko'rsatiladi. Masalan, yangi kartadan köra takrorlaş kartasi körsatiladi.
     - Röyxatdagi keyingi aloqador kartalar oldingi karta turlarini köma olmaydi. Misol uçun, agar yangi kartalarni kömişni öçirib qöysangiz va yangi kartani örgansangiz, u har qanday kunlararo örganiş yoki takrorlaş kartalarini kömmaydi va bir seansda aloqador takrorlaş va yangi kartalarni körişingiz mumkin.
 
@@ -96,33 +96,23 @@ deck-config-bury-priority-tooltip =
 
 deck-config-ordering-title = Körsatiş tartibi
 deck-config-new-gather-priority = Yangi kartalarni yiğiş tartibi
-deck-config-new-gather-priority-tooltip-2 =
-    `Dasta`: yuqoridan boşlab tartib böyiça, har bir içki dastadagi kartalarni yiğadi. Har bir içki dastadagi kartalar örni ösib boriş tartibida yiğiladi. Agar tanlangan dasta kunlik limitiga yetsa, barça içki dastalar tekşirilmay qolib yiğiş töxtatilişi mumkin. Bu tartib katta kolleksiyalarda eng tez işlaydi va yuqoriga yaqinroq bölgan dastalarga ustuvorlik berişga imkon beradi.
-
-    `Örni ösib boriş tartibi böyiça`: kartalar örni ösib boriş tartibi böyiça töplanadi (muddati #), bu odatda eng avval qöşilgan kartalar.
-
-    `Örni kamayib boriş tartibi böyiça`: kartalar örni kamayib boriş tartibi böyiça töplanadi (muddati #), bu odatda eng yanqinda qöşilgan kartalar.
-
-    `Tasodifiy qaydlar`: qaydlarni tasodifiy ravişda tanlaydi, söngra barça kartalarini yiğadi.
-
-    "Tasodifiy kartalar": kartalarni tasodifiy tartibda töplaydi.
 deck-config-new-card-sort-order = Yangi kartalar saralaş tartibi
 deck-config-new-card-sort-order-tooltip-2 =
     `Karta turi, keyin yig'iş tartibi böyiça`: karta turi raqami böyiça kartalarni körsatadi. Har bir karta turidagi kartalar ular yiğilgan tartibda körsatiladi. Agar aloqador kartalarni kömiş funksiyasi öçirilgan bo‘lsa, bu barça old→orqa kartalar orqa→old kartalardan oldin körsatilişini taʼminlaydi. Bu bitta qaydning barça kartalari, bir-biriga juda yaqin bölmagan holda, bir seansda körsatilişi uçun qöl keladi.
-
+    
     `Yiğiş tartibi`: kartalar qanday yiğilgan bölsa, xuddi şunday tartibda körsatiladi. Agar aloqador kartalarni kömiş funksiyasi öçirilgan bölsa, bu odatda barça qayd kartalari ketma-ket körsatilişiga olib keladi.
-
+    
     `Karta turi böyiça, söng tasodifiy`: kartalar karta turi raqami tartibida körsatiladi. Har bir karta turidagi kartalar tasodifiy tartibda körsatiladi. Agar aloqador kartalar bir-biriga juda yaqin körsatilişini istamasangiz, lekin kartalar tasodifiy tartibda körsatilişini xohlasangiz, bu tartib sizga qöl kelişi mumkin.
-
+    
     `Tasodify qaydlar, keyin karta turi böyiça`: qaydlarni tasodifiy ravişda tanlaydi, söngra barça kartalarini tartibi böyiça körsatadi.
-
+    
     `Tasodifiy`: kartalarni tasodifiy tartibda körsatadi.
 deck-config-new-review-priority = Yangi/takrorlaş tartibi
 deck-config-new-review-priority-tooltip = Takrorlaş kartalariga nisbatan yangi kartalar qaçon körsatilişi kerak.
 deck-config-interday-step-priority = Kunlararo örganiş/takrorlaş kartalar tartibi
 deck-config-interday-step-priority-tooltip =
     Bir kunlik çegarasidan kesib ötgan (qayta) örganilayotgan kartalar qaçon körsatilişi kerak.
-
+    
     Takrorlaş limiti har doim birinçi navbatda kunlararo örganiş kartalariga, keyin esa takrorlaş kartalariga qöllaniladi. Uşbu parametr yiğilgan kartalarning körsatiliş tartibini nazorat qiladi, lekin kunlararo örganiş kartalari har doim birinçi bölib yiğiladi.
 deck-config-review-sort-order = Takrorlanadiganlarni saralaş tartibi
 deck-config-review-sort-order-tooltip = Birlamçi tartib eng uzoq navbatda turgan kartalarga ustuvorlik beradi, şuning uçun agar sizda yiiğilib qolgan kartalar bölsa, eng uzoq navbatda turgan kartalar birinçi bölib körsatiladi. Agar muddati ötgan kartalarga bir neça kundan köproq vaqt ketadigan bölsa yoki kartalarni içki dasta tartibida körişni istasangiz, muqobil tartiblaş uslubi afzalroq bölişi mumkin.
@@ -270,7 +260,7 @@ deck-config-revert-button-tooltip = Bu sozlama birlamçi qiymatiga qaytarilsinmi
 ## These strings are shown via the Description button at the bottom of the
 ## overview screen.
 
-deck-config-description-new-handling = Anki 2.1.41+ qöllaş uslubi
+deck-config-description-new-handling2 = Markdown sifatida tahlil qiliş
 deck-config-description-new-handling-hint =
     Kirişni markdown sifatida qabul qiladi va HTML kiritişni tozalaydi. Yoqilganda tabriklar ekranida tavsif ham körsatiladi.
     Anki 2.1.40 va undan pastki versiyalarda Markdown matn sifatida körsatiladi.
@@ -302,13 +292,14 @@ deck-config-which-deck = Qaysi dasta uçun parametrlarni körişni xohlaysiz?
 
 deck-config-updating-cards = Kartalar yangilanmoqda: { $current_cards_count }/{ $total_cards_count }...
 deck-config-invalid-parameters = Taqdim etilgan FSRS parametrlar yaroqsiz. Birlamçi parametrlardan foydalaniş uçun ularni böş qoldiring.
+deck-config-manual-parameter-edit-warning = Parametrlarni faqat “optimallaştiriş” tugmasi yordamida özgartiriş lozim. Ularni qölda tahrirlaş qat’iyan tavsiya etilmaydi.
 deck-config-not-enough-history = Bu amalni bajariş uçun takrorlaşlar tarixi yetarli emas.
 deck-config-must-have-400-reviews =
     { $count ->
         [one] Faqat { $count } ta takrorlaş topildi. Uşbu amal uçun kamida 400 ta takrorlaşga ega bölişingiz kerak.
        *[other] Faqat { $count } ta takrorlaş topildi. Uşbu amal uçun kamida 400 ta takrorlaşga ega bölişingiz kerak.
     }
-# Numbers that control how aggressively the FSRS algorithm sçedules cards
+# Numbers that control how aggressively the FSRS algorithm schedules cards
 deck-config-weights = FSRS parametrlari
 deck-config-compute-optimal-weights = FSRS parametrlarini optimallaştiriş
 deck-config-optimize-button = Joriy andozani optimallaştiriş
@@ -328,34 +319,34 @@ deck-config-iterations = Iteratsiya: { $count }...
 deck-config-reschedule-cards-on-change = Kartalar özgarganda qayta rejalaştiriş
 deck-config-fsrs-tooltip =
     Butun kolleksiyaga taʼsir qiladi.
-
+    
     Free Spaced Repetition Scheduler (FSRS) Anki eski SuperMemo 2 (SM-2) algoritmiga muqobildir.
     Kartani unutiş ehtimolini aniqroq belgilagaş orqali, u oldingi bilan bir xil vaqt içida köproq materialni eslab qolişingizga yordam beradi. Bu sozlama barça andozalar tomonidan qöllaniladi.
 deck-config-desired-retention-tooltip = Birlamçi sifatida, Anki kartalarni qayta takrorlaş uçun kelganda ularni eslab qoliş ehtimoli 90% böliş maqsadida ularni rejalaştiradi. Agar uşbu qiymatni oşirsangiz, Anki ularni eslab qoliş ehtimolini oşiriş uçun kartalarni tez-tez körsatadi. Agar qiymatni kamaytirsangiz, Anki kartalarni kamroq körsatadi va siz ularni köpini unutasiz. Buni özgartirişda konservativ böling - yuqori qiymatlar sizning iş yukingizni sezilarli darajada oşiradi va pastroq qiymatlar köp materiallarni unutganingizda tuşkunlikka tuşurişi mumkin.
 deck-config-desired-retention-tooltip2 = Axborot oynasida körsatilgan iş yuki qiymatlari noaniq taxmindir. Köproq aniqlik uçun simulyatordan foydalaning.
 deck-config-historical-retention-tooltip =
     Takrorlaş tarixining bir qismi yöq bölsa, FSRS şu böşliqlarni töldirişi kerak. Birlamçi sifatida, siz eski takrorlaşlarni qilganingizda, materialning 90 foizini eslab qoldingiz deb hisoblaydi. Agar sizning eski eslab qoliş nisbatingiz sezilarli darajada  90% dan yuqori yoki past bölsa, uşbu parametrni özgartiriş FSRSga yetişmayotgan takrorlaşlarni yaxşiroq taxmin qilişga yordam beradi.
-
+    
     Takrorlaşlar tarixi ikki sababga köra töliq bölmasligi mumkin:
     1. Çunki siz 'şu sanadan oldin takrorlangan kartalar inobatga olinmasin' parametrini yoqgansiz.
     2. Joy böşatiş uçun oldingi takrorlaş jurnallarini öçirib taşlagansiz yoki boşqa SRS dasturidan material import qilgansiz.
-
+    
     Ikkinçisi juda kam uçraydi, şuning uçun siz birinçi variantni işlatmasangiz, ehtimol bu variantni sozlaşingiz şart emas.
 deck-config-weights-tooltip2 = FSRS parametrlari kartalar qanday rejalaştirilişiga taʼsir qiladi. Anki birlamçi parametrlar bilan boşlaydi. Uşbu andoza qöllanilgan dastalarda örganiş samaradorligingizga mos kelişi uçun parametrlarni optimallaştiriş uçun quyidagi parametrni işlatişingiz mumkin.
 deck-config-reschedule-cards-on-change-tooltip =
     Butun kolleksiyaga taʼsir qiladi va saqlanmaydi.
-
+    
     Uşbu parametr FSRS yoqilganda yoki parametrlar optimallaştirilganda kartalar muddati özgarişini nazorat qiladi. Birlamçi sifatida kartalar qayta rejalaştirilmaydi: kelajakdagi takrorlaşlar yangi rejalaştirişdan foydalanadi, ammo iş yukingiz darhol özgarmaydi. Qayta rejalaştiriş yoqilgan bölsa, kartalar muddatlari özgaradi.
 deck-config-reschedule-cards-warning =
     Siz istagan eslab qoliş nisbatingizga qarab, bu köp sonli kartalar muddatli bölib qolişiga olib kelişi mumkin, şuning uçun SM-2 dan birinçi marotaba ötişda tavsiya etilmaydi.
-
+    
     Uşbu parametrni kamdan-kam hollarda işlating, çunki u har bir kartangizga takrorlaş yozuvini qöşadi va kolleksiyangiz hajmini oşiradi.
 deck-config-ignore-before-tooltip-2 =
     Agar yoqilsa, taqdim etilgan sanadan oldin takrorlangan kartalar FSRS parametrlarini optimallaştirişda eʼtiborga olinmaydi.
     Agar siz boşqa birovning rejalaştiriş maʼlumotlarini import qilgan bölsangiz yoki javob tugmalaridan foydalaniş uslubingizni özgartirgan bölsangiz, bu sizga qöl kelişi mumkin.
 deck-config-compute-optimal-weights-tooltip2 =
     Optimallaştiriş tugmasini bosganingizda, FSRS takrorlaş tarixini tahlil qilib xotirangiz va örganayotgan kontentingiz uçun optimal parametrlarni yaratadi. Agar sizning dastalaringiz subʼyektiv qiyinçiligi jihatdan juda farqlansa, ularga alohida andoza belgilaş tavsiya etiladi, çunki oson dastalar va qiyin dastalar uçun parametrlar turli xil böladi. Parametrlarni tez-tez optimallaştirişning hojati yöq - bir neça oyda bir marta qilsangiz yetarli.
-
+    
     Birlamçi sifatida, parametrlar joriy andozadan foydalangan holda barça dastalarni takrorlaş tarixidan hisoblab çiqiladi. Parametrlarni optimallaştiriş uçun qaysi kartalar işlatilişini özgartirmoqçi bölsangiz, parametrlarni hisoblaşdan oldin ixtiyoriy ravişda qidiruvni sozlaşingiz mumkin.
 deck-config-please-save-your-changes-first = Avval özgartirişlaringizni saqlang.
 deck-config-workload-factor-change =
@@ -375,6 +366,7 @@ deck-config-checking-for-improvement = Yaxşilaş uçun tekşirilmoqda...
 deck-config-optimizing-preset = { $current_count }/{ $total_count } andoza optimallaştirilmoqda...
 deck-config-fsrs-must-be-enabled = Avval FSRS yoqilişi kerak.
 deck-config-fsrs-params-optimal = Joriy FSRS parametrlari optimal körinadi.
+deck-config-fsrs-confirm-save-and-optimize = Bu siz kiritgan boşqa barça özgarişlarni saqlaydi. Işonçingiz komilmi?
 deck-config-fsrs-params-no-reviews = Heç qanday takrorlaş yozuvi topilmadi. Uşbu andoza siz optimallaştirmoqçi bölgan barça dastalarga (şu jumladan içki dastalarga ham) örnatilganligiga işonç hosil qiling va qaytadan urinib köring.
 deck-config-wait-for-audio = Audioni kutiş
 deck-config-show-reminder = Eslatma körsatiş
@@ -403,9 +395,7 @@ deck-config-save-options-to-preset-confirm = Joriy andozadagi parametrlarni simu
 # to show the total number of cards that can be recalled or retrieved on a
 # specific date.
 deck-config-fsrs-simulator-radio-memorized = Yodlandi
-deck-config-fsrs-simulator-radio-ratio = Vaqt/yodanganlar nisbati
-# $time here is pre-formatted e.g. "10 Seconds"
-deck-config-fsrs-simulator-ratio-tooltip = Har bir kartani yodlaşga { $time } sarflandi
+deck-config-fsrs-simulator-radio-efficiency = Samaradorlik
 
 ## Messages related to the FSRS scheduler’s health check. The health check determines whether the correlation between FSRS predictions and your memory is good or bad. It can be optionally triggered as part of the "Optimize" function.
 
@@ -415,19 +405,23 @@ deck-config-health-check = Optimallaştirişda soğliqni tekşiriş
 deck-config-fsrs-bad-fit-warning =
     Soğliqni tekşiriş:
     Sizning xotirangizni tahmin qiliş FSRS uçun qiyin. Tavsiyalar:
-
+    
     - Yopişqoq kartalarni töxtatib turiş yoki qayta şakllantiring.
     - Javob tugmalaridan doimiy ravişda bir xil foydalaning. Yodda tutingki, "Qiyin" bu ötmaydigan baho emas, balki ötadigan bahodir.
     - Yodlaşdan oldin materialni tuşunib oling.
-
+    
     Agar siz uşbu tavsiyalarga amal qilsangiz, keyingi bir neça oy içida unumdorligingiz odatda yaxşilanadi.
-# Message box showing the result of the health çeck
+# Message box showing the result of the health check
 deck-config-fsrs-good-fit =
     Soğliqni tekşiriş:
     FSRS xotirangizga yaxşi moslaşa oladi.
 
 ## NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 
+deck-config-description-new-handling = Anki 2.1.41+ qöllaş uslubi
+deck-config-fsrs-simulator-radio-ratio = Vaqt/yodanganlar nisbati
+# $time here is pre-formatted e.g. "10 Seconds" 
+deck-config-fsrs-simulator-ratio-tooltip = Har bir kartani yodlaşga { $time } sarflandi
 deck-config-unable-to-determine-desired-retention = Minimal tavsiya etilgan eslab qoliş nisbatini aniqlab bölmadi.
 deck-config-predicted-minimum-recommended-retention = Minimal tavsiya etilgan eslab qoliş nisbati: { $num }
 deck-config-compute-minimum-recommended-retention = Minimal tavsiya etilgan eslab qoliş nisbati
@@ -449,15 +443,15 @@ deck-config-bury-if-new-review-or-interday = Agar yangi, takrorlaş yoki kunlara
 deck-config-bury-tooltip =
     Siblings are other cards from the same note (eg forward/reverse cards, or
     other cloze deletions from the same text).
-
+    
     When this option is off, multiple cards from the same note may be seen on the same
     day. When enabled, Anki will automatically *bury* siblings, hiding them until the next
     day. This option allows you to choose which kinds of cards may be buried when you answer
     one of their siblings.
-
+    
     When using the V3 scheduler, interday learning cards can also be buried. Interday
-
-
+    
+    
     learning cards are cards with a current learning step of one or more days.
     GROUP COMMENT NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 deck-config-seconds-to-show-question-tooltip =
@@ -469,8 +463,8 @@ deck-config-answer-action-tooltip =
 deck-config-wait-for-audio-tooltip = Javobni körsatiş yoki keyingi savolga ötişdan oldin audio tugaşini kutiş.
 deck-config-ignore-before-tooltip =
     If set, reviews before the provided date will be ignored when optimizing & evaluating FSRS parameters.
-
-
+    
+    
     This can be useful if you imported someone else's scheduling data, or have changed the way you use the answer buttons.
     GROUP COMMENT NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 deck-config-compute-optimal-retention-tooltip =
@@ -478,8 +472,8 @@ deck-config-compute-optimal-retention-tooltip =
     be able to retain in the given time frame. The estimated retention will greatly depend on your inputs, and
     if it significantly differs from 0.9, it's a sign that the time you've allocated each day is either too low
     or too high for the amount of cards you're trying to learn. This number can be useful as a reference, but it
-
-
+    
+    
     is not recommended to copy it into the desired retention field.
     GROUP COMMENT NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 deck-config-health-check-tooltip1 =
@@ -493,8 +487,8 @@ deck-config-predicted-optimal-retention = Minimal tavsiya etilgan eslab qoliş n
 deck-config-weights-tooltip =
     FSRS parameters affect how cards are scheduled. Anki will start with default parameters. Once
     you've accumulated 1000+ reviews, you can use the option below to optimize the parameters to best
-
-
+    
+    
     match your performance in decks using this preset.
     GROUP COMMENT NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 deck-config-compute-optimal-weights-tooltip =
@@ -503,11 +497,11 @@ deck-config-compute-optimal-weights-tooltip =
     If you have decks that vary wildly in difficulty, it is recommended to assign them separate presets, as
     the parameters for easy decks and hard decks will be different. There is no need to optimize your parameters
     frequently - once every few months is sufficient.
-
+    
     By default, parameters will be calculated from the review history of all decks using the current preset. You can
     optionally adjust the search before calculating the parameters, if you'd like to alter which cards are used for
-
-
+    
+    
     optimizing the parameters.
     GROUP COMMENT NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 deck-config-compute-optimal-retention-tooltip2 =
@@ -515,8 +509,8 @@ deck-config-compute-optimal-retention-tooltip2 =
     value that will lead to the most material learnt, in the least amount of time. This number can be used as a
     reference when deciding what to set your desired retention to. You may wish to choose a higher desired retention,
     if you’re willing to trade more study time for a greater recall rate. Setting your desired retention lower than
-
-
+    
+    
     the minimum is not recommended, as it will lead to more work without benefit.
     GROUP COMMENT NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 deck-config-compute-optimal-retention-tooltip3 =
@@ -525,8 +519,8 @@ deck-config-compute-optimal-retention-tooltip3 =
     this feature requires a minimum of 400+ reviews. The calculated number can serve as a reference when deciding what to
     set your desired retention to. You may wish to choose a higher desired retention, if you’re willing to trade more study
     time for a greater recall rate. Setting your desired retention lower than the minimum is not recommended, as it will
-
-
+    
+    
     lead to a higher workload, because of the high forgetting rate.
     GROUP COMMENT NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 deck-config-seconds-to-show-question-tooltip-2 = Avtomatik ilgarilaş yoqilgan bölsa, javobni körsatişdan oldin kutiş vaqti (soniyalarda). Öçiriş uçun 0 ga sozlang.

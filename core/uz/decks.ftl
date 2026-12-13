@@ -1,33 +1,46 @@
-decks-add-new-deck-ctrlandn = Yangi dasta qöşiş (Ctrl+N)
-decks-build = Quriş
+## In the options window of a filtered deck
+
+decks-limit-to = Çeklaş
 decks-cards-selected-by = karta tanlaş usuli
-decks-create-deck = Dasta yaratiş
-decks_create_even_if_empty = Böş bölsa ham, uşbu dastani yaratiş/yangilaş
-decks-custom-steps-in-minutes = Maxsus bosqişlar (daqiqalarda)
-decks-deck = Dasta
-decks-delete-deck = Dastani öçiriş
+decks-reschedule-cards-based-on-my-answers = Uşbu dastadagi javoblarim asosida kartalarni qayta rejalaştiriş
 decks-enable-second-filter = Ikkinçi filtrni yoqiş
+decks_create_even_if_empty = Böş bölsa ham, uşbu dastani yaratiş/yangilaş
+# e.g. "Delay for Again", "Delay for Hard", "Delay for Good"
+decks-delay-for-button = { $button } uçun keçikiş
+# The count of cards waiting to be reviewed
+decks-zero-minutes-hint = (0 = kartani asl dastasiga qaytariş)
+# filter is a noun here
 decks-filter = Filtr:
 decks-filter-2 = Filtr 2
+
+## column names on the main "Decks" window 
+
+decks-deck = Dasta
+decks-learn-header = Örganilmoqda
+decks-review-header = Muddatli
+
+##
+
+decks-unmovable-cards = Istisno qilingan kartalarni körsatiş
+decks-add-new-deck-ctrlandn = Yangi dasta qöşiş (Ctrl+N)
+decks-build = Quriş
+decks-create-deck = Dasta yaratiş
+decks-custom-steps-in-minutes = Maxsus bosqişlar (daqiqalarda)
+decks-delete-deck = Dastani öçiriş
+# a button that links to AnkiWeb for browsing shared decks
 decks-get-shared = Dasta yuklab oliş
+# import deck from file
 decks-import-file = Fayl import qiliş
-decks-limit-to = Çeklaş
 decks-minutes = daqiqa
 decks-new-deck-name = Yangi dasta nomi:
 decks-no-deck = [dasta yöq]
 decks-please-select-something = Bittasini tanlang.
 decks-repeat-failed-cards-after = Unutilgan kartalarni keçiktiriş vaqti
-# e.g. "Delay for Again", "Delay for Hard", "Delay for Good"
-decks-delay-for-button = { $button } uçun keçikiş
-decks-reschedule-cards-based-on-my-answers = Uşbu dastadagi javoblarim asosida kartalarni qayta rejalaştiriş
 decks-study = Örganiş
 decks-study-deck = Dastani örganiş
 decks-filtered-deck-search-empty = Taqdim etilgan qidiruvga heç qanday karta topilmadi. Baʼzi kartalar boşqa filtrlangan dastada bölgani sababli yoki töxtatib qöyilganligi sababli çiqarib taşlangan bölişi mumkin.
-decks-unmovable-cards = Istisno qilingan kartalarni körsatiş
-decks-learn-header = Örganilmoqda
-# The count of cards waiting to be reviewed
-decks-review-header = Muddatli
-decks-zero-minutes-hint = (0 = kartani asl dastasiga qaytariş)
+decks-choose-deck = Dasta tanlaş
+decks-target-deck-ctrlandd = Dastani tanlaş (Ctrl+D)
 
 ## Sort order of cards
 
@@ -47,9 +60,9 @@ decks-decreasing-intervals = Interval kamayib boriş tartibi böyiça
 decks-oldest-seen-first = Avval eng eskilar
 # Combobox entry: Sort the cards in random order
 decks-random = Tasodifiy
+# Combobox entry: Sort the cards by relative overdueness, in descending order (most overdue to least overdue)
+decks-relative-overdueness = Nisbiy muddati ötganligi böyiça
 
 ## These strings are no longer used - you do not need to translate them if they
 ## are not already translated.
 
-# Combobox entry: Sort the cards by relative overdueness, in descending order (most overdue to least overdue)
-decks-relative-overdueness = Nisbiy muddati ötganligi böyiça
