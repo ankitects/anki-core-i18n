@@ -39,6 +39,22 @@ browsing-current-note-type = Aktuell nottyp:
 browsing-delete-notes = Ta bort noter
 browsing-duplicate = dublett
 browsing-ease = Lätthet
+# Button that clears the browse search
+browsing-empty-clear-search = Rensa sökning
+# Title when the collection has no cards
+# $notes-mode is "yes" when browsing notes instead of cards
+browsing-empty-collection-title =
+    { $notes-mode ->
+        [yes] Inga noter än
+       *[other] Inga kort än
+    }
+# Title when a valid search matches nothing
+# $notes-mode is "yes" when browsing notes instead of cards
+browsing-empty-no-match-title =
+    { $notes-mode ->
+        [yes] Inga noter matchar denna sökning
+       *[other] Inga kort matchar denna sökning
+    }
 browsing-enter-tags-to-add = Skriv in etiketter att lägga till:
 browsing-enter-tags-to-delete = Skriv in vilka etiketter som skall tas bort
 browsing-filtered = (filtrerad)
@@ -81,7 +97,16 @@ browsing-reposition = Positionera om
 browsing-reposition-new-cards = Positionera om nya kort
 browsing-reschedule = Omplanera
 browsing-search-bar-hint = Sök kort/noter (skriv text, sedan tryck Enter)
+browsing-search-facet-starters = Filtrera efter
 browsing-search-in = Sök i:
+browsing-search-quick = Snabbfilter
+browsing-search-quick-flagged = Flaggade
+browsing-search-recent = Senaste
+# Shown above browse results when the current search is invalid
+browsing-search-results-unchanged = Resultaten oförändrade tills sökningen är giltig
+browsing-search-suggestions = Förslag
+browsing-search-syntax-mode = Syntaxläge
+browsing-search-text-match = Sök "{ $query }"
 browsing-search-within-formatting-slow = Sök inom formatering (långsamt)
 browsing-select-deck = Välj kortlek
 browsing-selected-notes-only = Endast markerade noter
@@ -156,6 +181,13 @@ browsing-sidebar-due-today = Förfaller idag
 browsing-sidebar-untagged = Utan etikett
 browsing-sidebar-overdue = Försenade
 browsing-row-deleted = (borttagen)
+# Compact due text in browse card rows when a card is overdue or due today
+browsing-due-now = Nu
+browsing-more-tags =
+    { $count ->
+        [one] 1 till tagg
+       *[other] { $count } till taggar
+    }
 browsing-removed-unused-tags-count =
     { $count ->
         [one] Tog bort { $count } oanvänd etikett.
