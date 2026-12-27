@@ -104,16 +104,19 @@ deck-config-bury-priority-tooltip =
 
 deck-config-ordering-title = Ordre d'Affichage
 deck-config-new-gather-priority = Ordre de collecte des nouvelles cartes
-deck-config-new-gather-priority-tooltip-2 =
-    `Paquet` : rassemble les cartes de chaque paquet dans l'ordre, en commençant par le haut. Les cartes de chaque paquet sont rassemblées par ordre croissant. Si la limite quotidienne du paquet choisi est atteinte, la collecte peut s'arrêter avant que tous les paquets aient été vérifiés. Cet ordre est le plus rapide pour les grandes collections, et permet de donner la priorité aux sous-paquets qui sont plus proches du sommet.
+deck-config-new-gather-priority-tooltip-3 =
+    `Paquet` : Rassemble les cartes de chaque paquet dans l'ordre, en commençant par le haut. Les cartes de chaque paquet sont rassemblées par ordre croissant. Si la limite quotidienne du paquet choisi est atteinte, la collecte peut s'arrêter avant que tous les paquets aient été vérifiés. Cet ordre est le plus rapide pour les grandes collections, et permet de donner la priorité aux sous-paquets qui sont plus proches du sommet.
     
-    `Ordre croissant` : rassemble les cartes par position croissante (échéance), c.à.d. généralement les plus anciennes ajoutées en premier.
+    `Paquet, puis notes aléatoires`: Comme `Notes aléatoires`, mais parcoure les sous-paquets dans l'ordre,
+    comme le fait `Paquet`, en sélectionnant des notes au hasard dans chaque sous-paquet et en rassemblant toutes leurs cartes.
     
-    `Ordre décroissant` : rassemble les cartes par position décroissante (échéance), c.à.d. généralement les plus récentes ajoutées en premier.
+    `Ordre croissant` : Rassemble les cartes par position croissante (échéance), c.à.d. généralement les plus anciennes ajoutées en premier.
     
-    `Notes aléatoires` : rassemble les cartes de notes choisies au hasard. Si l'enfouissement des cartes sœurs est désactivé, cela permet à toutes les cartes d'une même note d'apparaître dans une session (par ex. à la fois une carte recto->verso et une carte verso->recto)
+    `Ordre décroissant` : Rassemble les cartes par position décroissante (échéance), c.à.d. généralement les plus récentes ajoutées en premier.
     
-    `Cartes aléatoires` : rassemble les cartes complètement aléatoirement
+    `Notes aléatoires` : Rassemble les cartes de notes choisies au hasard. Si l'enfouissement des cartes sœurs est désactivé, cela permet à toutes les cartes d'une même note d'apparaître dans une session (par ex. à la fois une carte recto->verso et une carte verso->recto)
+    
+    `Cartes aléatoires` : Rassemble les cartes complètement aléatoirement
 deck-config-new-card-sort-order = Ordre de classement des nouvelles cartes
 deck-config-new-card-sort-order-tooltip-2 =
     `Par type de carte`: Affiche les cartes par ordre de numéro de type de carte. Si l'enfouissement des cartes sœurs est désactivé, ceci permet de s'assurer que toutes les cartes recto→verso seront vues avant les cartes verso→recto. C'est utile pour avoir toutes les cartes d'une même note présentées dans une même session, sans être trop rapprochées les unes des autres.
