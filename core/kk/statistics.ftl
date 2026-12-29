@@ -131,7 +131,7 @@ statistics-card-stability-title = Карта Тұрақтылығы
 statistics-card-stability-subtitle = Түсірілімі 90%-ға түсетін іркіліс.
 statistics-median-stability = Орташа тұрақтылық
 statistics-card-retrievability-title = Карта Түсірілімі
-statistics-card-ease-subtitle = Жеңілдік неғұрлым төмен, карта соғұрлым жиі кездеседі.
+statistics-card-ease-subtitle = Оңайлық неғұрлым төмен, карта соғұрлым жиі кездеседі.
 statistics-card-difficulty-subtitle2 = Қиындық неғұрлым жоғары, тұрақтылық соғұрлым баяу өседі.
 statistics-retrievability-subtitle = Бүгін картаны еске түсіру ықтималдығы.
 # eg "3 cards with 150-170% ease"
@@ -227,7 +227,7 @@ statistics-average-over-period = Мерізім орташасы
 statistics-reviews-per-day = { $count } қайталау/күн
 statistics-minutes-per-day = { $count } қайталау/күн
 statistics-cards-per-day = { $count } карта/күн
-statistics-median-ease = Орташа жеңілдік
+statistics-median-ease = Орташа оңайлық
 statistics-median-difficulty = Орташа қиындық
 statistics-average-retrievability = Орташа түсірілім
 statistics-estimated-total-knowledge = Жалпы білім шамасы
@@ -241,5 +241,5 @@ statistics-title = Статистика
 
 statistics-average-stability = Орташа тұрақтылық
 statistics-average-interval = Орташа аралық
-statistics-average-ease = Орташа жеңілдік
+statistics-average-ease = Орташа оңайлық
 statistics-average-difficulty = Орташа қиындық

@@ -133,19 +133,6 @@ deck-config-bury-priority-tooltip =
 
 deck-config-ordering-title = Көрсету Реті
 deck-config-new-gather-priority = Карталардың жиналған реті
-deck-config-new-gather-priority-tooltip-2 =
-    `Колода`: Карталарды жоғарғыдан бастап әр ішкі колодадан жинайды. Әр ішкі колодадан карталар
-    орын ретінің артуы бойынша жиналады. Егер таңдалған колоданың күндік шегі толса, барлық ішкі
-    колодалар тексерілмей тұрып жинау тоқтауы мүмкін. Бұл рет үлкен жинақтарда ең жылдам, әрі
-    жоғарыда тұрған ішкі колодаларға басымдық беруге мүмкіндік береді.
-    
-    `Арту бойынша`: Карталарды орын нөмірінің арту ретімен (мерзім #) жинайды — әдетте ең ерте қосылғандар алдымен.
-    
-    `Кему бойынша`: Карталарды орын нөмірінің кему ретімен (мерзім #) жинайды — әдетте ең соңғы қосылғандар алдымен.
-    
-    `Кездейсоқ жазбалар`: Жазбаларды кездейсоқ таңдап, сол жазбаға тиесілі барлық карталарды жинайды.
-    
-    `Кездейсоқ карталар`: Карталарды кездейсоқ ретпен жинайды.
 deck-config-new-card-sort-order = Жаңа карта жинау реті
 deck-config-new-card-sort-order-tooltip-2 =
     `Карта түрі, сосын жиналу реті`: Карталарды карта түрінің нөмірі бойынша көрсетеді.
@@ -228,9 +215,9 @@ deck-config-sort-order-ascending-intervals = Аралықтардың өсуі
 # Sort the cards by the interval, in descending order (longest to shortest).
 deck-config-sort-order-descending-intervals = Аралыұтардың кемуі
 # Sort the cards by ease, in ascending order (lowest to highest ease).
-deck-config-sort-order-ascending-ease = Жеңілдіктің өсуі
+deck-config-sort-order-ascending-ease = Оңайлықтың өсуі
 # Sort the cards by ease, in descending order (highest to lowest ease).
-deck-config-sort-order-descending-ease = Жеңілдіктің кемуі
+deck-config-sort-order-descending-ease = Оңайлықтың кемуі
 # Sort the cards by difficulty, in ascending order (easiest to hardest).
 deck-config-sort-order-ascending-difficulty = Алдымен оңай карталар
 # Sort the cards by difficulty, in descending order (hardest to easiest).
@@ -289,7 +276,7 @@ deck-config-maximum-interval-tooltip =
     Қайталау картсы күте алатын шекті күн саны. Қайталау шектеуге жеткенде
     `Қиын`, `Жақсы`, `Оңай` түгел бірдей аралық береді.
     Бұл аралық неғұрлым қысқа, жүктемеңіз соғұрлым жоғары.
-deck-config-starting-ease-tooltip = Жаңа карталардың жеңілдік көбейткіші. Әдетте `Жақсы` түймесі жаңадан оқылған картаға бұрынғы шегерілімнен 2.5 есе үлкен шегерілім береді.
+deck-config-starting-ease-tooltip = Жаңа карталардың оңайлық көбейткіші. Әдетте `Жақсы` түймесі жаңадан оқылған картаға бұрынғы шегерілімнен 2.5 есе үлкен шегерілім береді.
 deck-config-easy-bonus-tooltip =
     `Оңай` дегенде қайталау картасының аралығына қолданылатын қосымша
     көбейткіш.
@@ -344,7 +331,6 @@ deck-config-revert-button-tooltip = Осы баптауды қалпына ке�
 ## These strings are shown via the Description button at the bottom of the
 ## overview screen.
 
-deck-config-description-new-handling = Anki 2.1.41+ қолдауы
 deck-config-description-new-handling-hint =
     Енгізілген мәтінді Markdown ретінде өңдейді және HTML кодын
     тазартады. Қосылғанда, сипаттама құттықтау экранында да көрсетіледі.
@@ -487,9 +473,6 @@ deck-config-save-options-to-preset-confirm = Ағымдағы қалыптағы
 # to show the total number of cards that can be recalled or retrieved on a
 # specific date.
 deck-config-fsrs-simulator-radio-memorized = Жатталған
-deck-config-fsrs-simulator-radio-ratio = Уақыт / Жатталған арасалмағы
-# $time here is pre-formatted e.g. "10 Seconds" 
-deck-config-fsrs-simulator-ratio-tooltip = Жатталған картаға { $time }
 
 ## Messages related to the FSRS scheduler’s health check. The health check determines whether the correlation between FSRS predictions and your memory is good or bad. It can be optionally triggered as part of the "Optimize" function.
 
@@ -512,6 +495,10 @@ deck-config-fsrs-good-fit =
 
 ## NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 
+deck-config-description-new-handling = Anki 2.1.41+ қолдауы
+deck-config-fsrs-simulator-radio-ratio = Уақыт / Жатталған арасалмағы
+# $time here is pre-formatted e.g. "10 Seconds" 
+deck-config-fsrs-simulator-ratio-tooltip = Жатталған картаға { $time }
 deck-config-unable-to-determine-desired-retention = Unable to determine a minimum recommended retention.
 deck-config-predicted-minimum-recommended-retention = Minimum recommended retention: { $num }
 deck-config-compute-minimum-recommended-retention = Minimum recommended retention
