@@ -123,21 +123,6 @@ deck-config-bury-priority-tooltip =
 
 deck-config-ordering-title = Pořadí zobrazování
 deck-config-new-gather-priority = Pořadí nabírání nových karet
-deck-config-new-gather-priority-tooltip-2 =
-    `Balíček`: nabírá karty z každého balíčku v pořadí, začíná z vrchu. Karty z každého balíčku jsou
-    nabírány ve vzestupném pořadí. Jestliže se dosáhne denního limitu vybraného balíčku, nabírání 
-    karet se může zastavit dříve, než byly prověřeny všechny balíčky. Toto řazení je nejrychlejší pro
-    velké kolekce a umožňuje upřednostňovat podřízené balíčky, které jsou výše.
-    
-    `Umístění vzestupně`: nabírá karty podle pozice (ke zkoušení) vzestupně, což je obvykle
-    nejstarší přidané jako první.
-    
-    `Umístění sestupně`: nabírá karty podle pozice (ke zkoušení) sestupně, což je obvykle
-    nejnovější přidané jako první.
-    
-    `Poznámky náhodně`: vybírá poznámky náhodně, poté nabere všechny jejich karty.
-    
-    `Karty náhodně`: nabírá karty zcela náhodně.
 deck-config-new-card-sort-order = Pořadí řazení nových karet
 deck-config-new-card-sort-order-tooltip-2 =
     `Typ karty, poté pořadí nabrání`: Zobrazuje karty v pořadí podle čísla typu karty. 
@@ -452,6 +437,7 @@ deck-config-checking-for-improvement = Hledají se vylepšení...
 deck-config-optimizing-preset = Optimalizuje se předvolba { $current_count }/{ $total_count }...
 deck-config-fsrs-must-be-enabled = Nejdříve musí být povoleno FSRS.
 deck-config-fsrs-params-optimal = FSRS parametry se nyní zdají být optimální.
+deck-config-fsrs-confirm-save-and-optimize = Tím se uloží všechny ostatní změny, které jste provedli. Opravdu chcete pokračovat?
 deck-config-fsrs-params-no-reviews = Nebyla nalezena žádná opakování. Ujistěte se, že je toto předvolba přiřazena ke všem balíčkům (včetně podřízených balíčků), které chcete optimalizovat, a zkuste to znovu.
 deck-config-wait-for-audio = Čekat na zvukovou stopu
 deck-config-show-reminder = Zobrazit upomínku
