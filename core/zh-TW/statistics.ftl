@@ -62,7 +62,7 @@ statistics-reviews = { $reviews } 次複習
 # cards that can be recalled or retrieved on a specific date.
 statistics-memorized = 記住了 { $memorized } 張卡片
 statistics-today-title = 今天
-statistics-today-again-count = 按下「重來」的次數：
+statistics-today-again-count = 回答「重來」次數：
 statistics-today-type-counts = 新學習：{ $learnCount } 張 ‧ 複習：{ $reviewCount } 張 ‧ 重新學習：{ $relearnCount } 張 ‧ 篩選學習：{ $filteredCount } 張
 statistics-today-no-cards = 今天尚未學習任何卡片
 statistics-today-no-mature-cards = 今天沒有學習熟練卡片
@@ -141,13 +141,13 @@ statistics-card-ease-tooltip =
     }
 statistics-card-difficulty-tooltip =
     { $cards ->
-       *[other] 有 { $cards } 張難度為 { $percent } 的卡片
+       *[other] 難度 { $percent }：{ $cards } 張卡片
     }
 statistics-retrievability-tooltip =
     { $cards ->
-       *[other] 有 { $cards } 張留存機率為 { $percent } 的卡片
+       *[other] 留存機率 { $percent }：{ $cards } 張卡片
     }
-statistics-future-due-title = 將來到期
+statistics-future-due-title = 未來到期
 statistics-future-due-subtitle = 未來複習數量
 statistics-added-title = 新增
 statistics-added-subtitle = 新增卡片的數量
@@ -184,19 +184,19 @@ statistics-intervals-title = 複習間隔
 statistics-intervals-subtitle = 卡片下次複習前的延遲
 statistics-intervals-day-range =
     { $cards ->
-       *[other] 有 { $cards } 張間隔為 { $daysStart }~{ $daysEnd } 天的卡片
+       *[other] 間隔 { $daysStart }~{ $daysEnd } 天：{ $cards } 張卡片
     }
 statistics-intervals-day-single =
     { $cards ->
-       *[other] 有 { $cards } 張間隔為 { $day } 天的卡片
+       *[other] 間隔 { $day } 天：{ $cards } 張卡片
     }
 statistics-stability-day-range =
     { $cards ->
-       *[other] 有 { $cards } 張穩固期為 { $daysStart }~{ $daysEnd } 天的卡片
+       *[other] 穩固期 { $daysStart }~{ $daysEnd } 天：{ $cards } 張卡片
     }
 statistics-stability-day-single =
     { $cards ->
-       *[other] 有 { $cards } 張穩固期為 { $day } 天的卡片
+       *[other] 穩固期 { $day } 天：{ $cards } 張卡片
     }
 # hour range, eg "From 14:00-15:00"
 statistics-hours-range = { $hourStart }:00~{ $hourEnd }:00
