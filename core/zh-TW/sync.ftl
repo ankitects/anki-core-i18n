@@ -36,10 +36,10 @@ sync-conflict-explanation =
     
     所有裝置都同步後，未來的複習及新增的卡片即可自動合併。
 sync-conflict-explanation2 =
-    此裝置上的牌組與 AnkiWeb 有衝突。必須選取要保留的版本：
+    此裝置上的牌組與 AnkiWeb 有衝突。必須選擇要保留的版本：
     
-    - **{ sync-download-from-ankiweb }**：使用 AnkiWeb 上的版本來取代這裡的牌組。在此裝置上一次同步過後所做的任何更動都將遺失。
-    - **{ sync-upload-to-ankiweb }**：使用此裝置上的牌組來覆寫 AnkiWeb 上的版本，並刪除 AnkiWeb 上的所有更動。
+    - **{ sync-download-from-ankiweb }**：保留 AnkiWeb 上的版本，取代此裝置上的牌組。上一次同步後，你在此裝置上所做的任何更動都將遺失。
+    - **{ sync-upload-to-ankiweb }**：保留此裝置上的牌組，覆寫 AnkiWeb 上的版本，並刪除 AnkiWeb 上的所有更動。
 sync-ankiweb-id-label = 電子郵件：
 sync-password-label = 密碼：
 sync-account-required =
