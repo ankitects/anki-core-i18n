@@ -150,12 +150,20 @@ statistics-range-all-history = celá história
 statistics-range-deck = balíček
 statistics-range-collection = kolekcia
 statistics-range-search = Hľadať
+statistics-card-difficulty-title = Náročnosť kartičky
 statistics-card-stability-title = Stabilita kartičky
 statistics-card-stability-subtitle = Čas za ktorý šanca na pamätanie kartičky spadne na 90%.
 statistics-median-stability = Medián stability
 statistics-card-retrievability-title = Zapamätanie kartičky
-statistics-card-difficulty-subtitle2 = Čím vyššia obtiažnosť, tým pomalšie bude stabilita stúpať.
+statistics-card-difficulty-subtitle2 = Čím vyššia náročnosť, tým pomalšie bude stabilita stúpať.
 statistics-retrievability-subtitle = Pravdepodobnosť spomenutia si na kartičku dnes.
+statistics-card-difficulty-tooltip =
+    { $cards ->
+        [one] { $cards } kartička s { $percent } náročnosťou
+        [few] { $cards } kartičky s { $percent } náročnosťou
+        [many] { $cards } kartičiek s { $percent } náročnosťou
+       *[other] { $cards } kartičiek s { $percent } náročnosťou
+    }
 statistics-future-due-title = Predpoveď
 statistics-future-due-subtitle = Počet opakovaní v budúcnosti.
 statistics-added-title = Pridané

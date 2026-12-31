@@ -27,6 +27,7 @@ preferences-you-can-restore-backups-via-fileswitch = Môžete obnoviť zo záloh
 preferences-ignore-accents-in-search = Ignorovať diakritiku v hľadaní (pomalšie)
 preferences-appearance = Vzhľad
 preferences-review = Opakovať
+preferences-browsing = Prehliadanie
 preferences-network-timeout = Sieťový časový limit
 
 ## URL scheme related

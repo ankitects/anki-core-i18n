@@ -12,6 +12,7 @@ notetypes-back-extra-field = Dodatočná zadná strana.
 notetypes-basic-name = Základný
 notetypes-basic-reversed-name = Základný (plus obrátená karta)
 notetypes-basic-optional-reversed-name = Základný (plus voliteľná obrátená karta)
+notetypes-basic-type-answer-name = Základný (plus dopísať odpoveď)
 notetypes-cloze-name = Doplňovačka
 
 ## Default card template names
