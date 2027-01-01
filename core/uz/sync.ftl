@@ -32,7 +32,7 @@ sync-conflict-explanation =
     
     Yuklab olişni tanlasangiz, Anki kolleksiyani AnkiWebʼdan oladi va uşbu qurilmadagi oxirgi sinxronlaşdan keyingi barça özgarişlaringiz yöqoladi.
     
-    Yuklaşni tanlasangiz, Anki uşbu qurilmadagi maʼlumotlarini AnkiWebʼga yuboradi va AnkiWebʼda kutilayotgan har qanday özgarişlar yöqoladi.
+    Yuklab qöyişni tanlasangiz, Anki uşbu qurilmadagi maʼlumotlarini AnkiWebʼga yuboradi va AnkiWebʼda kutilayotgan har qanday özgarişlar yöqoladi.
     
     Barça qurilmalar sinxronlanganidan söng, kelajakdagi takrorlaşlar va qöşilgan kartalar avtomatik ravişda birlaştirilişi mumkin.
 sync-conflict-explanation2 =
@@ -65,13 +65,13 @@ sync-ankihub-addon-installation = AnkiHub kengaytmasini örnatiş
 sync-media-log-button = Media fayllar jurnali
 sync-abort-button = Töxtatiş
 sync-download-from-ankiweb = AnkiWebʼdan yuklab oliş
-sync-upload-to-ankiweb = AnkiWebʼga yuklaş
+sync-upload-to-ankiweb = AnkiWebʼga yuklab qöyiş
 sync-cancel-button = Bekor qiliş
 
 ## Normal sync progress
 
 sync-downloading-from-ankiweb = AnkiWebʼdan yuklab olinmoqda...
-sync-uploading-to-ankiweb = AnkiWebʼga yuklanmoqda...
+sync-uploading-to-ankiweb = AnkiWebʼga yuklab qöyilmoqda...
 sync-syncing = Sinxronlanmoqda...
 sync-checking = Tekşirilmoqda...
 sync-connecting = Ulanilmoqda...
