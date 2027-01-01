@@ -25,7 +25,7 @@ media-check-missing-header = Quyidagi fayllarga kartalar orqali murojaat qilinga
 media-check-unused-header = Quyidagi fayllar media jildida topildi, lekin heç qaysi kartada işlatilmagan:
 media-check-template-references-field-header =
     Media/LaTeX teglarida { "{{Field}}" } havolalaridan foydalanganingizda Anki foydalanilgan fayllarni aniqlay olmaydi. Media/LaTeX teglari alohida qaydlarga joylaştirilişi kerak.
-
+    
     Havola qilayotgan şablonlar:
 
 ## Shown once for each file
@@ -47,7 +47,7 @@ media-check-checked = { $count } tekşirildi...
 
 ## Deleting unused media
 
-media-check-delete-unused-confirm = Işlatilmagan media fayllar öçirilsinmi?
+media-check-delete-unused-confirm = Işlatilmagan media fayllar öçirib taşlansinmi?
 media-check-files-remaining =
     { $count ->
         [one] { $count } ta fayl qoldi.
@@ -55,11 +55,11 @@ media-check-files-remaining =
     }
 media-check-delete-unused-complete =
     { $count ->
-        [one] { $count } ta fayl çiqitdonga köçirildi.
-       *[other] { $count } ta fayl çiqitdonga köçirildi.
+        [one] { $count } ta fayl öçirib taşlandi.
+       *[other] { $count } ta fayl öçirib taşlandi.
     }
 media-check-trash-emptied = Çiqitdon jildi böş.
-media-check-trash-restored = Öçirilgan fayllar media jildiga qaytarildi.
+media-check-trash-restored = Öçirib taşlangan fayllar media jildiga qaytarildi.
 
 ## Rendering LaTeX
 
@@ -67,12 +67,12 @@ media-check-all-latex-rendered = Barça LaTeX hosil qilindi.
 
 ## Buttons
 
-media-check-delete-unused = Işlatilmaganlarni öçiriş
+media-check-delete-unused = Işlatilmaganlarni öçirib taşlaş
 media-check-render-latex = LaTeXʼni hosil qiliş
 # button to permanently delete media files from the trash folder
 media-check-empty-trash = Çiqitdonni böşatiş
 # button to move deleted files from the trash back into the media folder
-media-check-restore-trash = Öçirilganlarni qaytariş
+media-check-restore-trash = Öçirib taşlanganlarni qaytariş
 media-check-check-media-action = Media fayllarni tekşiriş
 # a tag for notes with missing media files (must not contain whitespace)
 media-check-missing-media-tag = missing-media

@@ -4,7 +4,7 @@
 ## Media synchronization
 
 sync-media-added-count = Qöşildi: { $up }↑ { $down }↓
-sync-media-removed-count = Öçirildi: { $up }↑ { $down }↓
+sync-media-removed-count = Öçirib taşlandi: { $up }↑ { $down }↓
 sync-media-checked-count = Tekşirildi: { $count }
 sync-media-starting = Media fayllarni sinxronlaş boşlanmoqda...
 sync-media-complete = Media fayllar sinxronlandi.
@@ -13,7 +13,7 @@ sync-media-aborting = Media fayllarni sinxronlaş töxtatilmoqda...
 sync-media-aborted = Media fayllarni sinxronlaş töxtatildi.
 # Shown in the sync log to indicate media syncing will not be done, because it
 # was previously disabled by the user in the preferences screen.
-sync-media-disabled = Media fayllarni sinxronolaş öçirilgan.
+sync-media-disabled = Media fayllarni sinxronolaş öçirib qöyilgan.
 # Title of the screen that shows syncing progress history
 sync-media-log-title = Media fayllar sinxronlaş jurnali
 

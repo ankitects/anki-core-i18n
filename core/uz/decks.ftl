@@ -26,7 +26,7 @@ decks-add-new-deck-ctrlandn = Yangi dasta qöşiş (Ctrl+N)
 decks-build = Quriş
 decks-create-deck = Dasta yaratiş
 decks-custom-steps-in-minutes = Maxsus bosqişlar (daqiqalarda)
-decks-delete-deck = Dastani öçiriş
+decks-delete-deck = Dastani öçirib taşlaş
 # a button that links to AnkiWeb for browsing shared decks
 decks-get-shared = Dasta yuklab oliş
 # import deck from file

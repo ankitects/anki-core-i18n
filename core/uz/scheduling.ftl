@@ -144,7 +144,7 @@ scheduling-starting-ease = Boşlanğiç osonlik
 scheduling-steps-in-minutes = Bosqiçlar (daqiqalarda)
 scheduling-steps-must-be-numbers = Bosqiçlar son bölişi kerak.
 scheduling-tag-only = Faqat teg qöyiş
-scheduling-the-default-configuration-cant-be-removed = Birlamçi konfiguratsiyani öçiribi bölmaydi.
+scheduling-the-default-configuration-cant-be-removed = Birlamçi konfiguratsiyani öçirib taşlab bölmaydi.
 scheduling-your-changes-will-affect-multiple-decks = Özgartirişlaringiz bir neçta dastaga taʼsir qiladi. Agar faqat joriy dastani özgartirmoqçi bölsangiz, avval yangi parametrlar guruhini qöşing.
 scheduling-deck-updated =
     { $count ->

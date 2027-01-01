@@ -12,8 +12,8 @@ database-check-card-last-review-time-empty =
     }
 database-check-missing-templates =
     { $count ->
-        [one] Şabloni yöq { $count } ta karta öçirildi.
-       *[other] Şabloni yöq { $count } ta karta öşirildi.
+        [one] Şabloni yöq { $count } ta karta öçirib taşlandi.
+       *[other] Şabloni yöq { $count } ta karta öçirib taşlandi.
     }
 database-check-field-count =
     { $count ->
@@ -27,13 +27,13 @@ database-check-new-card-high-due =
     }
 database-check-card-missing-note =
     { $count ->
-        [one] { $count } ta qaydsiz karta öçirildi.
-       *[other] { $count } ta qaydsiz karta öçirildi.
+        [one] { $count } ta qaydsiz karta öçirib taşlandi.
+       *[other] { $count } ta qaydsiz karta öçirib taşlandi.
     }
 database-check-duplicate-card-ords =
     { $count ->
-        [one] Şabloni takrorlangan { $count } ta karta öçirildi.
-       *[other] Şabloni takrorlangan { $count } ta karta öçirildi.
+        [one] Şabloni takrorlangan { $count } ta karta öçirib taşlandi.
+       *[other] Şabloni takrorlangan { $count } ta karta öçirib taşlandi.
     }
 database-check-missing-decks =
     { $count ->

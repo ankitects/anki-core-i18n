@@ -9,7 +9,7 @@ importing-appeared-twice-in-file = Faylda ikki marta körindi: { $val }
 importing-by-default-anki-will-detect-the = Birlamçi sifatida, Anki tab, vergul va şu kabi maydonlarni ajratuvçi belgini aniqlaydi. Agar Anki belgini notöğri aniqlasa, uni şu yerga kiritişingiz mumkin. Tabni ifodalaş uçun \t dan foydalaning.
 importing-cannot-merge-notetypes-of-different-kinds =
     Böşliqni töldiriş qayd turlarini oddiy qayd turlari bilan birlaştirib bölmaydi.
-    Faylni "{ importing-merge-notetypes }" öçirilgan holda import qilişingiz mumkin.
+    Faylni "{ importing-merge-notetypes }" öçirib qöyilgan holda import qilişingiz mumkin.
 importing-change = Özgartiriş
 importing-colon = Ikki nuqta
 importing-comma = Vergul
@@ -38,10 +38,10 @@ importing-mapped-to-tags = <b>Teglarga</b> moslaştirilgan
 importing-merge-notetypes = Qayd turlarini birlaştiriş
 importing-merge-notetypes-help =
     Belgilangan bölsa va siz yoki dasta muallifi qayd turi sxemasini özgartirgan bölsa, Anki ikkala versiyani ham saqlaş örniga ikkita versiyani birlaştiradi.
-
+    
     Qayd turi sxemasini özgartiriş bu maydonlar yoki şablonlarni qöşiş, olib taşlaş yoki tartibini özgartiriş yoki tartiblaş maydonini özgartirişni anglatadi.
     Qarama-qarşi misol sifatida, mavjud şablonning old tomonini özgartiriş sxemani özgartir<b>ma</b>ydi.
-
+    
     Ogohlantiriş: Bu bir tomonlama sinxronlaşni talab qiladi va mavjud qaydlarni özgartirilgan deb belgilaşi mumkin.
 importing-mnemosyne-20-deck-db = Mnemosyne 2.0 dasta (*.db)
 importing-multicharacter-separators-are-not-supported-please = Köp belgili ajratgiçlar qöllab-quvvatlanmaydi. Faqat bitta belgi kiriting.
@@ -57,7 +57,7 @@ importing-with-deck-configs = Har qanday dasta andozalarini import qiliş
 importing-updates = Yangilanişlar
 importing-include-reviews-help =
     Agar yoqilsa, dasta ulaşuvçining avvalgi takrorlaşlari ham import qilinadi.
-
+    
     Aks holda, barça kartalar yangi kartalar sifatida import qilinadi va har qanday "leech" yoki "marked" teglar olib taşlanadi.
 importing-with-deck-configs-help =
     Agar yoqilsa, dasta ulaşuvçining har qanday dasta parametrlari ham import qilinadi.
@@ -82,7 +82,7 @@ importing-text-separated-by-tabs-or-semicolons = Tab yoki nuqta vergullar bilan 
 importing-the-first-field-of-the-note = Qayd turining birinçi maydoni moslaştirilgan bölişi kerak.
 importing-the-provided-file-is-not-a = Berilgan file yaroqli .apkg fayl emas.
 importing-this-file-does-not-appear-to = Bu fayl yaroqli .apkg fayli emas. Agar siz AnkiWebʻdan yuklab olingan faylda uşbu xatoga duç kelsangiz, yuklab oliş muvaffaqiyatsiz bölgan bölişi mumkin. Qayta urinib köring va agar muammo davom etsa, boşqa brauzer bilan qayta urinib köring.
-importing-this-will-delete-your-existing-collection = Bu sizning mavjud kolleksiyangizni öçiradi va uni import qilayotgan fayldagi maʻlumotlar bilan almaştiradi. Işonçingiz komilmi?
+importing-this-will-delete-your-existing-collection = Bu sizning mavjud kolleksiyangizni öçirib taşlaydi va uni import qilayotgan fayldagi maʻlumotlar bilan almaştiradi. Işonçingiz komilmi?
 importing-unable-to-import-from-a-readonly = Faqat öqiş uçun fayldan import qilib bölmadi.
 importing-unknown-file-format = Nomaʼlum fayl formati.
 importing-update-existing-notes-when-first-field = Birinçi maydoni mos kelsa mavjud qaydlarni yangilaş
@@ -204,20 +204,20 @@ importing-note-skipped-due-to-missing-deck = Qayd ötkazib yuborildi, çunki uni
 importing-note-skipped-due-to-empty-first-field = Qayd ötkazib yuborildi, çunki uni birinçi maydoni böş edi
 importing-field-separator-help =
     Matn faylidagi maydonlarni ajratuvçi belgi. Maydonlar töğri ajratilganligini tekşiriş uçun namunadan foydalanişingiz mumkin.
-
+    
     Şuni esda tutingki, agar bu belgi biron bir maydonda paydo bölsa, maydon CSV standartiga muvofiq körsatilişi kerak. LibreOffice kabi elektron jadval dasturlari buni avtomatik ravişda bajaradi.
-
+    
     Agar matn fayli fayl sarlavhasida körsatilgan ajratgiçdan foydalanişga majbur qilsa, uni özgartirib bölmaydi.
     Agar fayl sarlavhasi mavjud bölmasa, Anki qaysi ajratgiç işlatilganini aniqlaşga harakat qiladi.
-importing-allow-html-in-fields-help = Agar faylda HTML formatlaşi mavjud bölsa, buni yoqing. Masalan, agar faylda '&lt;br&gt;' qatori bölsa, u sizning kartangizda qator uzilişi sifatida paydo böladi. Aks holda, uşbu parametr öçirilgan bölsa, '&lt;br&gt;' harflari körsatiladi.
+importing-allow-html-in-fields-help = Agar faylda HTML formatlaşi mavjud bölsa, buni yoqing. Masalan, agar faylda '&lt;br&gt;' qatori bölsa, u sizning kartangizda qator uzilişi sifatida paydo böladi. Aks holda, uşbu parametr öçirib qöyilgan bölsa, '&lt;br&gt;' harflari körsatiladi.
 importing-notetype-help =
     Yangi import qilingan qaydlar uşbu qayd turida böladi va faqat uşbu turdagi qaydlar yangilanadi.
-
+    
     Moslaştiriş vositasi yordamida fayldagi qaysi maydonlar qaysi qayd turidagi maydonlarga mos kelişini sozlaşingiz mumkin.
 importing-deck-help = Import qilingan kartalar bu dastaga joylaştiriladi.
 importing-existing-notes-help =
     Import qilingan qayd mavjud qaydga mos kelsa nima qiliş kerak.
-
+    
     - `{ importing-update }`: Mavjud qaydni yangilaş.
     - `{ importing-preserve }`: Heçnima qilmaslik.
     - `{ importing-duplicate }`: Yangi qayd yaratiş.

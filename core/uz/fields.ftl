@@ -1,5 +1,5 @@
 fields-add-field = Maydon qöşiş
-fields-delete-field-from = { $val } dan maydon öçirilsinmi?
+fields-delete-field-from = { $val } dan maydon öçirib taşlansinmi?
 fields-editing-font = Muharrir şrifti
 fields-field = Maydon:
 fields-field-name = Maydon nomi:
@@ -20,4 +20,4 @@ fields-name-invalid-letter = Maydon nomida :, ", { "{" } yoki { "}" } bölmaslig
 # If enabled, the field is not included when searching for 'text', 're:text' and so on,
 # but is when searching for a specific field, eg 'field:text'.
 fields-exclude-from-search = Maydon belgilanmagan qidiruvlardan çiqarib taşlaş (sekin işlaydi)
-fields-field-is-required = Bu majburiy maydon va uni öçirib bölmaydi.
+fields-field-is-required = Bu majburiy maydon va uni öçirib taşlab bölmaydi.

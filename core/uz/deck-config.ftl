@@ -98,9 +98,9 @@ deck-config-ordering-title = Körsatiş tartibi
 deck-config-new-gather-priority = Yangi kartalarni yiğiş tartibi
 deck-config-new-card-sort-order = Yangi kartalar saralaş tartibi
 deck-config-new-card-sort-order-tooltip-2 =
-    `Karta turi, keyin yig'iş tartibi böyiça`: karta turi raqami böyiça kartalarni körsatadi. Har bir karta turidagi kartalar ular yiğilgan tartibda körsatiladi. Agar aloqador kartalarni kömiş funksiyasi öçirilgan bo‘lsa, bu barça old→orqa kartalar orqa→old kartalardan oldin körsatilişini taʼminlaydi. Bu bitta qaydning barça kartalari, bir-biriga juda yaqin bölmagan holda, bir seansda körsatilişi uçun qöl keladi.
+    `Karta turi, keyin yig'iş tartibi böyiça`: karta turi raqami böyiça kartalarni körsatadi. Har bir karta turidagi kartalar ular yiğilgan tartibda körsatiladi. Agar aloqador kartalarni kömiş funksiyasi öçirib qöyilgan bo‘lsa, bu barça old→orqa kartalar orqa→old kartalardan oldin körsatilişini taʼminlaydi. Bu bitta qaydning barça kartalari, bir-biriga juda yaqin bölmagan holda, bir seansda körsatilişi uçun qöl keladi.
     
-    `Yiğiş tartibi`: kartalar qanday yiğilgan bölsa, xuddi şunday tartibda körsatiladi. Agar aloqador kartalarni kömiş funksiyasi öçirilgan bölsa, bu odatda barça qayd kartalari ketma-ket körsatilişiga olib keladi.
+    `Yiğiş tartibi`: kartalar qanday yiğilgan bölsa, xuddi şunday tartibda körsatiladi. Agar aloqador kartalarni kömiş funksiyasi öçirib qöyilgan bölsa, bu odatda barça qayd kartalari ketma-ket körsatilişiga olib keladi.
     
     `Karta turi böyiça, söng tasodifiy`: kartalar karta turi raqami tartibida körsatiladi. Har bir karta turidagi kartalar tasodifiy tartibda körsatiladi. Agar aloqador kartalar bir-biriga juda yaqin körsatilişini istamasangiz, lekin kartalar tasodifiy tartibda körsatilişini xohlasangiz, bu tartib sizga qöl kelişi mumkin.
     
@@ -185,9 +185,9 @@ deck-config-stop-timer-on-answer-tooltip =
 ## Auto Advance section
 
 deck-config-seconds-to-show-question = Savolni körsatiliş vaqti (soniyalarda)
-deck-config-seconds-to-show-question-tooltip-3 = Avtomatik ilgarilaş yoqilganda, savol amalini qöllaşdan oldin kutiş kerak bölgan vaqt (soniyalarda). Öçiriş uçun 0 ga örnating.
+deck-config-seconds-to-show-question-tooltip-3 = Avtomatik ilgarilaş yoqilganda, savol amalini qöllaşdan oldin kutiş kerak bölgan vaqt (soniyalarda). Öçirib qöyiş uçun 0 etib örnating.
 deck-config-seconds-to-show-answer = Javobni körsatiş vaqti (soniyalarda)
-deck-config-seconds-to-show-answer-tooltip-2 = Avtomatik ilgarilaş yoqilganda, javob amalini qöllaşdan oldin kutiş kerak bölgan vaqt (soniyalarda). Öçiriş uçun 0 ga örnating.
+deck-config-seconds-to-show-answer-tooltip-2 = Avtomatik ilgarilaş yoqilganda, javob amalini qöllaşdan oldin kutiş kerak bölgan vaqt (soniyalarda). Öçirib qöyiş uçun 0 etib örnating.
 deck-config-question-action-show-answer = Javobini köriş
 deck-config-question-action-show-reminder = Eslatma körsatiş
 deck-config-question-action = Savoldan keyingi amal
@@ -246,9 +246,9 @@ deck-config-clone-group = Andozani nusxalaş
 
 ## Removing
 
-deck-config-remove-group = Andozani öçiriş
+deck-config-remove-group = Andozani öçirib taşlaş
 deck-config-will-require-full-sync = Söralgan özgariş bir tomonlama sinxronlaşni talab etadi. Agar boşqa qurilmada özgarişlar kiritgan bölsangiz va ularni hali bu qurilmaga sinxronlamagan bölsangiz, davom etişdan sinxronlang.
-deck-config-confirm-remove-name = { $name } öçirilsinmi?
+deck-config-confirm-remove-name = { $name } öçirib taşlansinmi?
 
 ## Other Buttons
 
@@ -526,7 +526,7 @@ deck-config-compute-optimal-retention-tooltip3 =
     
     lead to a higher workload, because of the high forgetting rate.
     GROUP COMMENT NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
-deck-config-seconds-to-show-question-tooltip-2 = Avtomatik ilgarilaş yoqilgan bölsa, javobni körsatişdan oldin kutiş vaqti (soniyalarda). Öçiriş uçun 0 ga sozlang.
+deck-config-seconds-to-show-question-tooltip-2 = Avtomatik ilgarilaş yoqilgan bölsa, javobni körsatişdan oldin kutiş vaqti (soniyalarda). Öçirib qöyiş uçun 0 ga sozlang.
 deck-config-invalid-weights = Birlamçi parametrlardan foydalaniş uçun parametrlar böş qolişi yoki vergul bilan ajratilgan 17 raqamdan iborat bölişi kerak.
 deck-config-fsrs-on-all-clients = Iltimos, barça Anki mijozlaringiz Anki(Mobile) 23.10+ yoki AnkiDroid 2.17+ ekanligiga işonç hosil qiling. Mijozlaringizdan birining versiyasi eskiroq bölsa, FSRS töğri işlamaydi.
 deck-config-optimize-all-tip = "Saqlaş" yonidagi pastga oçiladigan tugmani bosib, barça andozalarni bir vaqtning özida optimallaştirişingiz mumkin.

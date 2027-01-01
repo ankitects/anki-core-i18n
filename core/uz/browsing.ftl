@@ -1,7 +1,7 @@
 browsing-add-notes = Qayd qöşiş...
 browsing-add-tags2 = Teg qöşiş...
 browsing-add-to-selected-notes = Tanlangan qaydlarga qöşiş
-browsing-remove-from-selected-notes = Tanlangan qaydlardan öçiriş
+browsing-remove-from-selected-notes = Tanlangan qaydlardan öçirib taşlaş
 browsing-addon = Kengaytma
 browsing-all-fields = Barça maydonlar
 browsing-answer = Javob
@@ -17,13 +17,13 @@ browsing-card-list = Kartalar röyxati
 browsing-cards-cant-be-manually-moved-into = Kartalarni filtrlangan dastaga qölda köçirib bölmaydi.
 browsing-cards-deleted =
     { $count ->
-        [one] { $count } ta karta öçirildi.
-       *[other] { $count } ta karta öçirildi.
+        [one] { $count } ta karta öçirib taşlandi.
+       *[other] { $count } ta karta öçirib taşlandi.
     }
 browsing-cards-deleted-with-deckname =
     { $count ->
-        [one] { $deck_name } dastasidan { $count } ta karta öçirildi.
-       *[other] { $deck_name } dastasidan { $count } ta karta öçirildi.
+        [one] { $deck_name } dastasidan { $count } ta karta öçirib taşlandi.
+       *[other] { $deck_name } dastasidan { $count } ta karta öçirib taşlandi.
     }
 browsing-change-deck = Dastasini özgartiriş
 browsing-change-deck2 = Dastasini özgartiriş...
@@ -31,12 +31,12 @@ browsing-change-note-type = Qayd turini özgartiriş
 # Action in a context menu (right mouse-click on a card type)
 browsing-change-note-type2 = Qayd turini özgartiriş...
 browsing-change-notetype = Qayd turini özgartiriş
-browsing-clear-unused-tags = Işlatilmagan teglarni öçiriş
+browsing-clear-unused-tags = Işlatilmagan teglarni öçirib taşlaş
 browsing-confirm-saved-search-overwrite = { $name } nomli saqlangan qidiruv allaqaçon mavjud. Uni almaştirmoqçimisiz?
 browsing-created = Yaratildi
 browsing-current-deck = Joriy dasta
 browsing-current-note-type = Joriy qayd turi:
-browsing-delete-notes = Qaydlarni öçiriş
+browsing-delete-notes = Qaydlarni öçirib taşlaş
 browsing-duplicate = nusxa
 browsing-ease = Osonlik
 # Button that clears the browse search
@@ -56,7 +56,7 @@ browsing-empty-no-match-title =
        *[other] Uşbu qidiruv böyiça kartalar topilmadi
     }
 browsing-enter-tags-to-add = Qöşiş uçun teglarni kiriting:
-browsing-enter-tags-to-delete = Öçiriş uçun teglarni kiriting:
+browsing-enter-tags-to-delete = Öçirib taşlaş uçun teglarni kiriting:
 browsing-filtered = (filtrlangan)
 browsing-find = <b>Topiş</b>:
 browsing-find-and-replace = Topiş va almaştiriş
@@ -91,7 +91,7 @@ browsing-question = Savol
 browsing-queue-bottom = Navbat oxiri: { $val }
 browsing-queue-top = Navbat boşi: { $val }
 browsing-randomize-order = Tasodifiy tartib
-browsing-remove-tags = Teglarni öçiriş...
+browsing-remove-tags = Teglarni öçirib taşlaş...
 browsing-replace-with = <b>Quyidagi bilan almaştiriş</b>:
 browsing-reposition = Örnini özgartiriş...
 browsing-reposition-new-cards = Yangi kartalar örnini özgartiriş
@@ -120,8 +120,8 @@ browsing-suspended = Töxtatilgan
 browsing-tag-duplicates = Nusxalarni teglaş
 browsing-tag-rename-warning-empty = Qaydsiz teg nomini özgartira olmaysiz.
 browsing-target-field = Nişondagi maydon:
-browsing-toggle-bury = Kömişni yoqiş/öçiriş
-browsing-toggle-showing-cards-notes = Kartalar/qaydlar yoqiş/öçiriş
+browsing-toggle-bury = Kömiş/qaytariş
+browsing-toggle-showing-cards-notes = Kartalar yoki qaydlar
 browsing-toggle-mark = Belgi qöyiş/öçiriş
 browsing-toggle-suspend = Töxtatişni yoqiş/öçiriş
 browsing-treat-input-as-regular-expression = Kiritişni muntazam ifoda sifatida qabul qiliş
@@ -178,7 +178,7 @@ browsing-sidebar-rescheduled = Qayta rejalaştirildi
 browsing-sidebar-due-today = Muddat
 browsing-sidebar-untagged = Tegi yöq
 browsing-sidebar-overdue = Muddati ötgan
-browsing-row-deleted = (öçirilgan)
+browsing-row-deleted = (öçirib taşlangan)
 # Compact due text in browse card rows when a card is overdue or due today
 browsing-due-now = Hozir
 # Status chip label in browse card rows
@@ -195,8 +195,8 @@ browsing-leech-lapses =
     }
 browsing-removed-unused-tags-count =
     { $count ->
-        [one] { $count } ta işlatilmagan teg öçirildi.
-       *[other] { $count } ta işlatilmagan teg öçirildi.
+        [one] { $count } ta işlatilmagan teg öçirib taşlandi.
+       *[other] { $count } ta işlatilmagan teg öçirib taşlandi.
     }
 browsing-changed-new-position =
     { $count ->
