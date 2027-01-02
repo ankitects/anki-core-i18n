@@ -49,6 +49,13 @@ editing-show-duplicates = Zobrazit duplikáty
 editing-subscript = Dolní index
 editing-superscript = Horní index
 editing-tags = Štítky
+editing-tag-count =
+    { $count ->
+        [one] { $count } štítek
+        [few] { $count } štítky
+        [many] { $count } štítku
+       *[other] { $count } štítků
+    }
 editing-tags-add = Přidat štítek
 editing-tags-copy = Kopírovat štítky
 editing-tags-remove = Odstranit štítky

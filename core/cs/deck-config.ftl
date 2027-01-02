@@ -123,6 +123,18 @@ deck-config-bury-priority-tooltip =
 
 deck-config-ordering-title = Pořadí zobrazování
 deck-config-new-gather-priority = Pořadí nabírání nových karet
+deck-config-new-gather-priority-tooltip-3 =
+    `Balíček`: nabírá karty z každého podřízeného balíčku v pořadí, začíná z vrchu. Karty z každého podřízeného balíčku jsou nabírány ve vzestupném pořadí. Jestliže se dosáhne denního limitu vybraného balíčku, nabírání karet se může zastavit dříve, než byly prověřeny všechny podřízené balíčky. Toto řazení je nejrychlejší pro velké kolekce a umožňuje upřednostňovat podřízené balíčky, které jsou výše.
+    
+    `Balíček, poté poznámky náhodně`: Podobně jako `Poznámky náhodně`, ale prochází podřízené balíčky v pořadí, stejně jako `Balíček`, přičemž v každém podřízeném balíčku vybírá poznámky náhodně a nabírá všechny jejich karty.
+    
+    `Umístění vzestupně`: nabírá karty podle pozice (ke zkoušení) vzestupně, což obvykle znamená, že nejstarší karty nabere jako první.
+    
+    `Umístění sestupně`: nabírá karty podle pozice (ke zkoušení) sestupně, což obvykle znamená, že nejnovější karty nabere jako první.
+    
+    `Poznámky náhodně`: vybírá poznámky náhodně, poté nabere všechny jejich karty.
+    
+    `Karty náhodně`: nabírá karty zcela náhodně.
 deck-config-new-card-sort-order = Pořadí řazení nových karet
 deck-config-new-card-sort-order-tooltip-2 =
     `Typ karty, poté pořadí nabrání`: Zobrazuje karty v pořadí podle čísla typu karty. 
@@ -356,6 +368,7 @@ deck-config-invalid-parameters = Zadané parametry FSRS jsou neplatné. Ponechte
 deck-config-placeholder-parameters =
     Výchozí parametry
     (Pravidelně spouštějte „{ deck-config-optimize-button }“, aby se FSRS mohlo lépe přizpůsobit vaší paměti)
+deck-config-manual-parameter-edit-warning = Parametry by se měly měnit pouze pomocí tlačítka Optimalizovat. Jejich ruční editace se důrazně nedoporučuje.
 deck-config-not-enough-history = K provedení této operace není dostatečná historie opakování.
 deck-config-must-have-400-reviews =
     { $count ->

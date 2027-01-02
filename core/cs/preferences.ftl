@@ -82,10 +82,20 @@ preferences-shortcut-placeholder = Vypnete zadáním nepoužívané klávesy neb
 preferences-third-party-services = Služby třetích stran
 preferences-ankihub-not-logged-in = V současné době nejste přihlášen k AnkiHub.
 preferences-ankiweb-intro = AnkiWeb je bezplatná služba, která vám umožní synchronizovat vaše data kartiček ve všech vašich zařízeních a poskytuje způsob, jak data obnovit, pokud se vaše zařízení rozbije nebo ztratí.
+preferences-ankihub-intro = AnkiHub umožňuje společnou úpravu balíčků a nabízí další studijní nástroje. Pro přístup k určitým funkcím je nutné placené předplatné.
+preferences-third-party-description = Služby třetích stran nejsou s Anki nijak spojeny a Anki je nijak nepodporuje. Využívání těchto služeb může být zpoplatněno.
 preferences-experimental-features-tab = Experimenty
 
 ## URL scheme related
 
+preferences-url-schemes = URL schémata
+preferences-url-scheme-prompt = Povolená URL schémata (odděleny mezerou):
+preferences-url-scheme-warning =
+    Byl zablokován pokus o otevření `{ $link }`, který může představovat bezpečnostní riziko.
+    
+    Pokud autorovi balíčku důvěřujete a chcete pokračovat, můžete přidat `{ $scheme }` do seznamu povolených URL schémat.
+preferences-url-scheme-allow-once = Povolit jednou
+preferences-url-scheme-always-allow = Povolit vždy
 
 ## NO NEED TO TRANSLATE. This text is no longer used by Anki, and will be removed in the future.
 
