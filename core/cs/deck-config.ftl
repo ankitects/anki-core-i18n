@@ -27,7 +27,7 @@ deck-config-review-limit-tooltip =
 deck-config-limit-deck-v3 =
     Při studování balíčku, který má podřízené balíčky, limity nastavené pro každý 
     podřízený balíček řídí maximální počet karet nabraných z daného balíčku. 
-    Zvolené limity balíčků řídí celkový počet karet, které se zobrazí.
+    Limity zvoleného balíčku řídí celkový počet karet, které se zobrazí.
 deck-config-limit-new-bound-by-reviews =
     Limit opakování ovlivní limit nových karet. Například, jestliže je limit opakování 
     nastaven na 200, a čeká vás 190 opakování, bude zobrazeno maximálně 10 nových 

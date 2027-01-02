@@ -47,6 +47,42 @@ studying-type-answer-unknown-field = Napište odpověd: neznámé pole { $val }
 studying-unbury = Zrušit přeskočení
 studying-what-would-you-like-to-unbury = U čeho byste chtěli zrušit přeskočení?
 studying-you-havent-recorded-your-voice-yet = Zatím jste nezaznamenali svůj hlas.
+studying-card-studied-in-minute =
+    { $cards ->
+        [one]
+            { $minutes ->
+                [one] { "{ $cards } karta studována { $minutes } minutu" }
+                [few] { "{ $cards } karta studována { $minutes } minuty" }
+                [many] { "{ $cards } karta studována { $minutes } minuty" }
+               *[other] { "{ $cards } karta studována { $minutes } minut" }
+            }
+        [few]
+            { $minutes ->
+                [one] { "{ $cards } karty studovány { $minutes } minutu" }
+                [few] { "{ $cards } karty studovány { $minutes } minuty" }
+                [many] { "{ $cards } karty studovány { $minutes } minuty" }
+               *[other] { "{ $cards } karty studovány { $minutes } minut" }
+            }
+        [many]
+            { $minutes ->
+                [one] { "{ $cards } karty studována { $minutes } minutu" }
+                [few] { "{ $cards } karty studována { $minutes } minuty" }
+                [many] { "{ $cards } karty studována { $minutes } minuty" }
+               *[other] { "{ $cards } karty studována { $minutes } minut" }
+            }
+       *[other]
+            { $minutes ->
+                [one] { "{ $cards } karet studováno { $minutes } minutu" }
+                [few] { "{ $cards } karet studováno { $minutes } minuty" }
+                [many] { "{ $cards } karet studováno { $minutes } minuty" }
+               *[other] { "{ $cards } karet studováno { $minutes } minut" }
+            }
+    }
+studying-question-time-elapsed = Čas otázky vypršel
+studying-answer-time-elapsed = Čas odpovědi vypršel
+
+## OBSOLETE; you do not need to translate this
+
 studying-card-studied-in =
     { $count ->
         [one] naučena { $count } karta
@@ -59,5 +95,3 @@ studying-minute =
         [few] { $count } minuty.
        *[other] { $count } minut.
     }
-studying-question-time-elapsed = Čas otázky vypršel
-studying-answer-time-elapsed = Čas odpovědi vypršel

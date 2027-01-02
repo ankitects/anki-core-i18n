@@ -49,6 +49,7 @@ sync-account-required =
     Pro synchronizaci vaši kolekce je vyžadován účet (dostupný zdarma). <a href="{ $link }">Zaregistrujte si</a> účet a pak zadejte své údaje níže.
 sync-sanity-check-failed = Prosím použijte funkci Zkontrolovat databázi, poté synchronizujte znovu. Jestliže problém přetrvává, prosím vynuťte úplnou synchronizaci na obrazovce předvolby.
 sync-clock-off = Nelze synchronizovat - vaše hodiny nemají nastaveny správný čas.
+# “details” expands to a string such as “300.14 MB > 300.00 MB”
 sync-upload-too-large =
     Soubor s vaší kolekcí je příliš velký, než aby se dal poslat na AnkiWeb. Můžete ho 
     zmenšit tak, že odstraníte nechtěné balíčky (nejdříve si je můžete exportovat) a poté 
@@ -56,6 +57,7 @@ sync-upload-too-large =
 sync-sign-in = Přihlásit se
 sync-ankihub-dialog-heading = Přihlášení AnkiHub
 sync-ankihub-username-label = Uživatelské jméno nebo email:
+sync-ankihub-login-failed = Pomocí zadaných přihlašovacích údajů se nelze přihlásit do AnkiHubu.
 
 ## Buttons
 
